@@ -19,6 +19,10 @@
 
 **回归**
 
+安装测试依赖示例：`python -m pip install playwright`。默认使用已安装的 Microsoft Edge；已有 Chrome 时可给两个检查脚本传 `--channel chrome`。
+
+[游戏版本与数据更新说明](DATA-UPDATES.md)包含城堡毛皮的实际数据来源、维护入口和正反用例。
+
 构建本身不需要浏览器或第三方包。浏览器回归使用 Python Playwright 和本机 Edge（可在检查脚本中指定 Chrome）。运行 `python tools/compare_pages.py` 将两份独立 HTML 复制到空目录，断网比对恢复的脚本、数据、样式、初始 DOM 和两个视图中的每个可达建筑等级。迁移验收时可以重复传入 `--reference <旧版.html>`。有意修改功能后，以更新后的预期和真实操作为准，只要求同一次构建的两版保持一致。
 
 运行 `python tools/check_ui.py` 实点桌面与窄屏的目录、分级搜索、比较、供货、条件和反查返回。旧版仅用作可选对照。本地构建与在线 Release 独立；发布时再从已验证的 dist 选择附件。

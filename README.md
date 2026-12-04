@@ -2,9 +2,9 @@
 
 在《十字军之王 III》中规划领地时，用这份中文离线工作台查区划、建筑和商品供货。可以先看某栋建筑升一级能多得什么，也可以从想要的效果反查哪些建筑能提供它。
 
-**[下载轻量离线版 HTML](https://github.com/apo-so/ck3-domain-workbench/releases/latest/download/CK3-Domain-Workbench.html)** · [发行记录](https://github.com/apo-so/ck3-domain-workbench/releases)
+**[下载轻量离线版 HTML](https://github.com/apo-so/ck3-domain-workbench/releases/latest/download/CK3-Domain-Workbench.html)** · [下载完整版](https://github.com/apo-so/ck3-domain-workbench/releases/latest/download/CK3-Domain-Workbench-full.html) · [接手开发](BUILDING.md) · [发行记录](https://github.com/apo-so/ck3-domain-workbench/releases)
 
-下载后双击 `CK3-Domain-Workbench.html`，用近期版本的 Edge 或 Chrome 打开即可。首次发行包为 2.63 MB，数据和界面都在同一个文件里，断网也能使用。
+下载后双击 `CK3-Domain-Workbench.html`，用近期版本的 Edge 或 Chrome 打开即可。轻量版约 2.63 MB，数据和界面都在同一个文件里，断网也能使用。
 
 ![磨轮匠的建造条件、两档采矿税和石料供货](assets/grindstone.png)
 
@@ -27,3 +27,5 @@
 ## 从源码构建
 
 在仓库根目录运行 `python build.py` 或双击 `build.cmd`，即可同时生成完整版和轻量版。[构建、数据入口与回归说明](BUILDING.md)
+
+[游戏版本与数据更新](DATA-UPDATES.md)提供从原版定义追到界面试算的城堡毛皮禁令案例，以及升级到新 Build 时的核对顺序。

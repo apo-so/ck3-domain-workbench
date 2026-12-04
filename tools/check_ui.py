@@ -2,11 +2,37 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def check_castle_furs(page):
+    page.goto(page.url.split("#")[0] + "#v1/castle/1/rules")
+    preset = page.locator("#preset")
+    if not preset.is_visible():
+        page.get_by_role("button", name="编辑条件", exact=True).click()
+    preset.select_option("french")
+    rite = page.locator('select[data-group="dietary_restrictions"]')
+    results = page.locator("#scenarioResults")
+    fur = results.locator(".need").filter(has=page.get_by_role("heading", name="毛皮", exact=True))
+    for doctrine, active in (("", True), ("禁止杀生", False), ("允许鱼类", True), ("", True)):
+        if doctrine:
+            rite.select_option(label=doctrine)
+        else:
+            rite.select_option("")
+        expect(fur).to_have_count(1 if active else 0)
+        used = results.locator(".used").inner_text()
+        assert ("毛皮" in used) == active, used
+        if active:
+            assert re.search(r"毛皮\s*5\b", used), used
+        totals = results.locator(".totals").inner_text()
+        prestige = re.search(r"持有者 · 威望\s*(\+[\d.]+)／月", totals)
+        assert prestige and prestige[1] == ("+0.04" if active else "+0.02"), totals
+        assert re.search(r"毛皮售价\s*\+0.5%", totals), totals
 
 
 def run(page, file):
@@ -45,6 +71,8 @@ def run(page, file):
     expect(page.locator("dialog[open]")).to_be_visible()
     page.go_back()
     expect(title).to_have_text("圣饰门楼 II")
+
+    check_castle_furs(page)
 
     open_route("#v1/court/5/rules")
     page.locator("select[id^=fill-]").first.select_option("4")
