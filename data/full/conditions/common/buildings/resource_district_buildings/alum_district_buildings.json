@@ -1,0 +1,508 @@
+{
+  "minor_alum_mine_1": {
+    "name": "小型明矾矿井",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 3,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为明矾；不满足（已建有该建筑等级或更高等级：矿井）",
+        "line": 6,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_alum",
+                "line": 7,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 7,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "mine_tier_1",
+                "line": 9,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 8,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 16,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "minor_alum_mine_2": {
+    "name": "小型明矾矿井 II",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 45,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：勘探）",
+        "line": 48,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_early_medieval_trigger",
+            "v": "yes",
+            "line": 49,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 625,
+            "trigger": "building_mineral_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 53,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "minor_alum_mine_3": {
+    "name": "小型明矾矿井 III",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 81,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 84,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_high_medieval_trigger",
+            "v": "yes",
+            "line": 85,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 628,
+            "trigger": "building_mineral_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 89,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "alum_apothecary_1": {
+    "name": "明矾药剂坊",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 120,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；明矾的实际产量高于0",
+        "line": 123,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 124,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_alum",
+                "line": 126,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 127,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 125,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 132,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "alum_apothecary_2": {
+    "name": "明矾药剂坊 II",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 180,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 183,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 184,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 185,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 189,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "alum_apothecary_3": {
+    "name": "明矾药剂坊 III",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 238,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 241,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 242,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 243,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 247,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "alum_apothecary_4": {
+    "name": "明矾药剂坊 IV",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 296,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 299,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 300,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 301,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 305,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "alum_apothecary_5": {
+    "name": "明矾药剂坊 V",
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 354,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 357,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 358,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 359,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 363,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

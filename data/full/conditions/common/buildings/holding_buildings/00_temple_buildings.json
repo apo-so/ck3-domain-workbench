@@ -1,0 +1,3092 @@
+{
+  "temple_01": {
+    "name": "神殿",
+    "path": "common/buildings/holding_buildings/00_temple_buildings.txt",
+    "line": 18,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "先取本地块的男爵领头衔，再检查该头衔所对应的地块：只有同时属于原版此处所指定的「撒哈拉」范围、地形为沙漠或沙漠山地、且是脚本列出的 19 处走廊地块之一时，这项才排除建造候选。不是所有撒哈拉地块或所有沙漠都禁建。 此外，地产持有者不得实行曼荼罗制；这是对持有者政体的限制，不是对地块信仰的限制。",
+        "line": 732,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "barony_cannot_construct_holding",
+            "v": "no",
+            "line": 733,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_mandala",
+                    "line": 735,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 735,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 734,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 240,
+            "trigger": "barony_cannot_construct_holding"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 330,
+            "trigger": "world_africa_sahara"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（不满足（该对象的文化：所检查的文化须具备该规则（原版赋予来源：热忱的神殿建造者））），则（不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为部落）））；前述分支均不适用时（该对象的文化：所检查的文化须具备该规则（原版赋予来源：热忱的神殿建造者））；该地产持有者本人不能带有「立志的建筑师」角色修正。原版日本年度事件的一项选项可给选择者施加 3 年；这不是地块或持有者信仰限制，也不是所有重建事件均施加。；不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：游牧制））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为游牧聚落））；不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：牧民））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为牧民营地））",
+        "line": 739,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "tribals_can_into_temples",
+                            "line": 744,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 743,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 742,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 741,
+                "op": "="
+              },
+              {
+                "k": "building_requirement_tribal",
+                "v": "no",
+                "line": 748,
+                "op": "="
+              },
+              {
+                "k": "building_requirement_tribal_holding_in_county",
+                "v": "yes",
+                "line": 749,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 740,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "tribals_can_into_temples",
+                    "line": 753,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 752,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 751,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_character_modifier",
+                    "v": "tgp_rebuilder_modifier",
+                    "line": 756,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 756,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 756,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_nomad",
+            "v": "no",
+            "line": 757,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_nomad_holding_in_county",
+            "v": "yes",
+            "line": 758,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_herder",
+            "v": "no",
+            "line": 759,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_herder_holding_in_county",
+            "v": "yes",
+            "line": 760,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 51,
+            "trigger": "building_requirement_herder"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 57,
+            "trigger": "building_requirement_herder_holding_in_county"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 35,
+            "trigger": "building_requirement_nomad"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 41,
+            "trigger": "building_requirement_nomad_holding_in_county"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 25,
+            "trigger": "building_requirement_tribal_holding_in_county"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 917,
+            "trigger": "herder_government:government_is_herder"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1943,
+            "trigger": "tradition_fervent_temple_builders:tribals_can_into_temples"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "作用对象：伯爵领持有者 条件：地方主义和宗教狂热两种倾向分别检查；先检查该持有者的封臣。 结果：伯爵领持有者 是好感的指向对象，不把伯爵领持有者与男爵领持有者互换。 边界：倾向存在检查明确。循环体内直接出现倾向键，未写独立 limit，不能凭静态确认所有受领者均通过该倾向过滤。；作用对象：该地产区划 条件：伯爵领持有者身有建筑誓言修饰，且该地产区划存在。仅在本级源码确有调用。 结果：连续发起三次随机建造调用。 边界：不承诺新增三栋、随机结果、槽位、可建名单或某个指定建筑。此处不是建筑誓言的解锁门槛汇编。；作用对象：宗族威望→伯爵领持有者的宗族；虔诚/威望→伯爵领持有者；热忱→其信仰 条件：检查伯爵领持有者的文化；宗族效果还须其宗族存在。 结果：首建依文化分支调整宗族威望与角色虔诚，宗教热忱按文化选不同幅度；另一文化参数可给持有者威望。 边界：静态证实分支角色与目标，未读取存档或验证实际发放。；作用对象：伯爵领持有者 条件：有传奇功能，游戏规则不是仅历史传奇，且没有同类个人圣洁种子。 结果：按虔诚等级影响随机机会，随机成功才创建圣洁传奇种子并发提示。 边界：不把存在调用或多条虔诚加值记录解释为种子/提示必得。；作用对象：省份所有者，非统一代称的完工者 条件：须存在承诺对象变量；目标存活且与省份所有者同信仰，再按领主/封臣承诺标记分开。 结果：按标记尝试发各自承诺完成事件；目标死亡或改为不同信仰时清理失效变量。 边界：不把事件接收对象指派给承诺对象；不保证任何选项或后续奖励。；作用对象：伯爵领持有者 条件：具恶魔折磨修饰时先处理该修饰；符合基督教相关角色条件且未登记首次祝圣时走另一分支。 结果：前项移除折磨并给精神充盈；后项保存所在伯爵领并安排两天后的祝圣事件。 边界：两分支独立，事件触发不等同已经祝圣。 本条仍有原版结算细节待核，以上不是实测到账。",
+        "line": 1602,
+        "complete": false,
+        "unknownKeys": [
+          "add",
+          "add_dynasty_prestige",
+          "add_opinion",
+          "add_piety",
+          "add_prestige",
+          "any_vassal",
+          "build_random_district_building",
+          "chance",
+          "change_fervor",
+          "change_spiritual_fulfillment",
+          "chronicle",
+          "county.holder.dynasty",
+          "county.holder.piety_level",
+          "create_legend_seed",
+          "custom_tooltip",
+          "days",
+          "desc",
+          "district",
+          "every_vassal",
+          "exists",
+          "faith",
+          "has_character_flag",
+          "has_character_modifier",
+          "has_game_rule",
+          "has_personal_legend_seed",
+          "id",
+          "is_alive",
+          "left_icon",
+          "location",
+          "modifier",
+          "pam_secular_faith_christian_actor_trigger",
+          "properties",
+          "province_owner",
+          "quality",
+          "random",
+          "religion",
+          "remove_character_modifier",
+          "remove_variable",
+          "root.county",
+          "scope:owner_of_province",
+          "send_interface_toast",
+          "target",
+          "title",
+          "trigger_event",
+          "type",
+          "value",
+          "var:promised_to_build_temple",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "save_scope_as",
+            "v": "temple_location",
+            "line": 1603,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_character_modifier",
+                        "v": "pam_sf_demon_torment_modifier",
+                        "line": 1607,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1607,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "type",
+                        "v": "event_toast_effect_good",
+                        "line": 1609,
+                        "op": "="
+                      },
+                      {
+                        "k": "title",
+                        "v": "pam_sf_demon_torment_lifted_toast",
+                        "line": 1610,
+                        "op": "="
+                      },
+                      {
+                        "k": "left_icon",
+                        "v": "this",
+                        "line": 1611,
+                        "op": "="
+                      },
+                      {
+                        "k": "remove_character_modifier",
+                        "v": "pam_sf_demon_torment_modifier",
+                        "line": 1612,
+                        "op": "="
+                      },
+                      {
+                        "k": "change_spiritual_fulfillment",
+                        "v": "major_spiritual_fulfillment_value",
+                        "line": 1613,
+                        "op": "="
+                      }
+                    ],
+                    "k": "send_interface_toast",
+                    "v": "{",
+                    "line": 1608,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1606,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "pam_secular_faith_christian_actor_trigger",
+                        "v": "yes",
+                        "line": 1618,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "has_character_flag",
+                            "v": "pam_sf_first_church_consecrated",
+                            "line": 1619,
+                            "op": "="
+                          }
+                        ],
+                        "k": "NOT",
+                        "v": "{",
+                        "line": 1619,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1617,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "save_scope_as",
+                        "v": "pam_sf_consecrated_county",
+                        "line": 1621,
+                        "op": "="
+                      }
+                    ],
+                    "k": "root.county",
+                    "v": "{",
+                    "line": 1621,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "id",
+                        "v": "pam_secular_faith_events.0020",
+                        "line": 1624,
+                        "op": "="
+                      },
+                      {
+                        "k": "days",
+                        "v": "2",
+                        "line": 1625,
+                        "op": "="
+                      }
+                    ],
+                    "k": "trigger_event",
+                    "v": "{",
+                    "line": 1623,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1616,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 1604,
+            "op": "?="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "renown_from_temple_construction",
+                        "line": 1632,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 1631,
+                    "op": "="
+                  },
+                  {
+                    "k": "exists",
+                    "v": "county.holder.dynasty",
+                    "line": 1634,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1630,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_dynasty_prestige",
+                    "v": "major_dynasty_prestige_value",
+                    "line": 1636,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.dynasty",
+                "v": "{",
+                "line": 1636,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1629,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "extra_piety_from_temple_construction",
+                        "line": 1641,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 1640,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1639,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_piety",
+                    "v": "omega_piety_gain",
+                    "line": 1644,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder",
+                "v": "{",
+                "line": 1644,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1638,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "add_piety",
+                    "v": "massive_piety_gain",
+                    "line": 1647,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder",
+                "v": "{",
+                "line": 1647,
+                "op": "?="
+              }
+            ],
+            "k": "else",
+            "v": "{",
+            "line": 1646,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "more_fervor_on_church_construction",
+                        "line": 1652,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 1651,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1650,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "notable_fervor_gain",
+                        "line": 1657,
+                        "op": "="
+                      },
+                      {
+                        "k": "desc",
+                        "v": "fervor_gain_built_temple_holding",
+                        "line": 1658,
+                        "op": "="
+                      }
+                    ],
+                    "k": "change_fervor",
+                    "v": "{",
+                    "line": 1656,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.faith",
+                "v": "{",
+                "line": 1655,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1649,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "trivial_fervor_gain",
+                        "line": 1665,
+                        "op": "="
+                      },
+                      {
+                        "k": "desc",
+                        "v": "fervor_gain_built_temple_holding",
+                        "line": 1666,
+                        "op": "="
+                      }
+                    ],
+                    "k": "change_fervor",
+                    "v": "{",
+                    "line": 1664,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.faith",
+                "v": "{",
+                "line": 1663,
+                "op": "="
+              }
+            ],
+            "k": "else",
+            "v": "{",
+            "line": 1662,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "prestige_from_temple_construction",
+                        "line": 1673,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 1672,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1671,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_prestige",
+                    "v": "massive_prestige_gain",
+                    "line": 1676,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder",
+                "v": "{",
+                "line": 1676,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1670,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_dlc_feature",
+                        "v": "legends",
+                        "line": 1682,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder",
+                    "v": "{",
+                    "line": 1682,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_game_rule",
+                            "v": "historical_legends_only",
+                            "line": 1685,
+                            "op": "="
+                          },
+                          {
+                            "k": "has_personal_legend_seed",
+                            "v": "holy",
+                            "line": 1686,
+                            "op": "="
+                          }
+                        ],
+                        "k": "NOR",
+                        "v": "{",
+                        "line": 1684,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder",
+                    "v": "{",
+                    "line": 1683,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1681,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "10",
+                        "line": 1692,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "c": [
+                              {
+                                "k": "county.holder.piety_level",
+                                "v": "high_piety_level",
+                                "line": 1694,
+                                "op": ">="
+                              }
+                            ],
+                            "k": "limit",
+                            "v": "{",
+                            "line": 1694,
+                            "op": "="
+                          },
+                          {
+                            "k": "add",
+                            "v": "15",
+                            "line": 1695,
+                            "op": "="
+                          }
+                        ],
+                        "k": "if",
+                        "v": "{",
+                        "line": 1693,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "c": [
+                              {
+                                "k": "county.holder.piety_level",
+                                "v": "max_piety_level",
+                                "line": 1698,
+                                "op": ">="
+                              }
+                            ],
+                            "k": "limit",
+                            "v": "{",
+                            "line": 1698,
+                            "op": "="
+                          },
+                          {
+                            "k": "add",
+                            "v": "25",
+                            "line": 1699,
+                            "op": "="
+                          }
+                        ],
+                        "k": "if",
+                        "v": "{",
+                        "line": 1697,
+                        "op": "="
+                      }
+                    ],
+                    "k": "chance",
+                    "v": "{",
+                    "line": 1691,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "type",
+                            "v": "msg_legend_seed_created",
+                            "line": 1704,
+                            "op": "="
+                          },
+                          {
+                            "k": "title",
+                            "v": "holy_seed_toast",
+                            "line": 1705,
+                            "op": "="
+                          },
+                          {
+                            "k": "left_icon",
+                            "v": "root.barony",
+                            "line": 1706,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "type",
+                                "v": "holy",
+                                "line": 1708,
+                                "op": "="
+                              },
+                              {
+                                "k": "quality",
+                                "v": "famed",
+                                "line": 1709,
+                                "op": "="
+                              },
+                              {
+                                "k": "chronicle",
+                                "v": "saintly_building",
+                                "line": 1710,
+                                "op": "="
+                              },
+                              {
+                                "c": [
+                                  {
+                                    "k": "location",
+                                    "v": "prev",
+                                    "line": 1712,
+                                    "op": "="
+                                  },
+                                  {
+                                    "k": "religion",
+                                    "v": "this.religion",
+                                    "line": 1713,
+                                    "op": "="
+                                  },
+                                  {
+                                    "k": "faith",
+                                    "v": "this.faith",
+                                    "line": 1714,
+                                    "op": "="
+                                  }
+                                ],
+                                "k": "properties",
+                                "v": "{",
+                                "line": 1711,
+                                "op": "="
+                              }
+                            ],
+                            "k": "create_legend_seed",
+                            "v": "{",
+                            "line": 1707,
+                            "op": "="
+                          }
+                        ],
+                        "k": "send_interface_toast",
+                        "v": "{",
+                        "line": 1703,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder",
+                    "v": "{",
+                    "line": 1702,
+                    "op": "="
+                  }
+                ],
+                "k": "random",
+                "v": "{",
+                "line": 1690,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1680,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "exists",
+                        "v": "province_owner",
+                        "line": 1726,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1725,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "save_scope_as",
+                        "v": "owner_of_province",
+                        "line": 1729,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "c": [
+                              {
+                                "c": [
+                                  {
+                                    "k": "exists",
+                                    "v": "var:promised_to_build_temple",
+                                    "line": 1734,
+                                    "op": "="
+                                  },
+                                  {
+                                    "c": [
+                                      {
+                                        "k": "is_alive",
+                                        "v": "yes",
+                                        "line": 1736,
+                                        "op": "="
+                                      },
+                                      {
+                                        "k": "faith",
+                                        "v": "scope:owner_of_province.faith",
+                                        "line": 1737,
+                                        "op": "="
+                                      }
+                                    ],
+                                    "k": "var:promised_to_build_temple",
+                                    "v": "{",
+                                    "line": 1735,
+                                    "op": "="
+                                  },
+                                  {
+                                    "k": "has_character_flag",
+                                    "v": "promised_liege_temple",
+                                    "line": 1739,
+                                    "op": "="
+                                  }
+                                ],
+                                "k": "limit",
+                                "v": "{",
+                                "line": 1733,
+                                "op": "="
+                              },
+                              {
+                                "k": "trigger_event",
+                                "v": "vassal.1010",
+                                "line": 1741,
+                                "op": "="
+                              }
+                            ],
+                            "k": "if",
+                            "v": "{",
+                            "line": 1732,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "c": [
+                                  {
+                                    "k": "exists",
+                                    "v": "var:promised_to_build_temple",
+                                    "line": 1745,
+                                    "op": "="
+                                  },
+                                  {
+                                    "c": [
+                                      {
+                                        "k": "is_alive",
+                                        "v": "yes",
+                                        "line": 1747,
+                                        "op": "="
+                                      },
+                                      {
+                                        "k": "faith",
+                                        "v": "scope:owner_of_province.faith",
+                                        "line": 1748,
+                                        "op": "="
+                                      }
+                                    ],
+                                    "k": "var:promised_to_build_temple",
+                                    "v": "{",
+                                    "line": 1746,
+                                    "op": "="
+                                  },
+                                  {
+                                    "k": "has_character_flag",
+                                    "v": "promised_vassal_temple",
+                                    "line": 1750,
+                                    "op": "="
+                                  }
+                                ],
+                                "k": "limit",
+                                "v": "{",
+                                "line": 1744,
+                                "op": "="
+                              },
+                              {
+                                "k": "trigger_event",
+                                "v": "vassal.1110",
+                                "line": 1752,
+                                "op": "="
+                              }
+                            ],
+                            "k": "if",
+                            "v": "{",
+                            "line": 1743,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "c": [
+                                  {
+                                    "k": "exists",
+                                    "v": "var:promised_to_build_temple",
+                                    "line": 1758,
+                                    "op": "="
+                                  },
+                                  {
+                                    "c": [
+                                      {
+                                        "c": [
+                                          {
+                                            "k": "is_alive",
+                                            "v": "no",
+                                            "line": 1760,
+                                            "op": "="
+                                          }
+                                        ],
+                                        "k": "var:promised_to_build_temple",
+                                        "v": "{",
+                                        "line": 1760,
+                                        "op": "="
+                                      },
+                                      {
+                                        "k": "faith",
+                                        "v": "scope:owner_of_province.faith",
+                                        "line": 1761,
+                                        "op": "!="
+                                      }
+                                    ],
+                                    "k": "OR",
+                                    "v": "{",
+                                    "line": 1759,
+                                    "op": "="
+                                  }
+                                ],
+                                "k": "limit",
+                                "v": "{",
+                                "line": 1757,
+                                "op": "="
+                              },
+                              {
+                                "k": "remove_variable",
+                                "v": "promised_to_build_temple",
+                                "line": 1764,
+                                "op": "="
+                              }
+                            ],
+                            "k": "if",
+                            "v": "{",
+                            "line": 1756,
+                            "op": "="
+                          }
+                        ],
+                        "k": "scope:owner_of_province",
+                        "v": "{",
+                        "line": 1731,
+                        "op": "="
+                      }
+                    ],
+                    "k": "province_owner",
+                    "v": "{",
+                    "line": 1728,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1724,
+                "op": "="
+              }
+            ],
+            "k": "hidden_effect",
+            "v": "{",
+            "line": 1723,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 1774,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 1773,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 1776,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1772,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_construction",
+                    "line": 1778,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 1781,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 1783,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_construction_opinion",
+                                "line": 1784,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 1782,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 1780,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 1779,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1771,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 1792,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 1791,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 1794,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1790,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "zealot_vassal_approves_holding_construction",
+                    "line": 1796,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 1799,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 1801,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "zealot_approves_temple_construction_opinion",
+                                "line": 1802,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 1800,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 1798,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 1797,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1789,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 1770,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_character_modifier",
+                            "v": "oath_of_buildings",
+                            "line": 1814,
+                            "op": "="
+                          }
+                        ],
+                        "k": "county.holder",
+                        "v": "{",
+                        "line": 1813,
+                        "op": "="
+                      },
+                      {
+                        "k": "exists",
+                        "v": "holding_district",
+                        "line": 1816,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1812,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "save_scope_as",
+                        "v": "oath_holding_district",
+                        "line": 1818,
+                        "op": "="
+                      }
+                    ],
+                    "k": "holding_district",
+                    "v": "{",
+                    "line": 1818,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1819,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1819,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1820,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1820,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1821,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1821,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1811,
+                "op": "="
+              }
+            ],
+            "k": "hidden_effect",
+            "v": "{",
+            "line": 1810,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1939,
+            "trigger": "tradition_fervent_temple_builders:more_fervor_on_church_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1940,
+            "trigger": "tradition_fervent_temple_builders:prestige_from_temple_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 1069,
+            "trigger": "tradition_religious_patronage:extra_piety_from_temple_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 1070,
+            "trigger": "tradition_religious_patronage:renown_from_temple_construction"
+          }
+        ]
+      }
+    ]
+  },
+  "temple_02": {
+    "name": "神殿 II",
+    "path": "common/buildings/holding_buildings/00_temple_buildings.txt",
+    "line": 1898,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；地产持有者：不满足（政体须具备该规则（原版赋予来源：曼荼罗制））",
+        "line": 2607,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 2608,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_mandala",
+                    "line": 2610,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2610,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2609,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地产持有者不能有「立志的建筑师」角色修正。通常需中世纪早期；具备「热忱的神殿建造者」相应传统规则时，不另要求时代。以上时代均包括更晚时代。",
+        "line": 2613,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_character_modifier",
+                    "v": "tgp_rebuilder_modifier",
+                    "line": 2614,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 2614,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 2614,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "temple_next_level",
+                            "line": 2619,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 2618,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 2617,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 2616,
+                "op": "="
+              },
+              {
+                "k": "building_holding_early_medieval_trigger",
+                "v": "yes",
+                "line": 2623,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 2615,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "temple_next_level",
+                    "line": 2627,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 2626,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 2625,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 734,
+            "trigger": "building_holding_early_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1942,
+            "trigger": "tradition_fervent_temple_builders:temple_next_level"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "当该完工分支满足时：神殿或神殿城塞升级完工，调用前先检查付款者是否实行曼荼罗制。该付款者须仍在世，脚本发出增加 150 虔诚的指令。如果该伯爵领持有者不是独立统治者，且也实行曼荼罗制，脚本另向其发出增加 75 虔诚的指令。外层有付款者作用域门槛，不保证无付款者也触发；两个对象可能相同，到账、叠加未实测。 作用对象：当前男爵领持有者 条件：地方主义和宗教狂热两种倾向分别检查；先检查该持有者的封臣。 结果：当前男爵领持有者 是好感的指向对象，不把伯爵领持有者与男爵领持有者互换。 边界：倾向存在检查明确。循环体内直接出现倾向键，未写独立 limit，不能凭静态确认所有受领者均通过该倾向过滤。；作用对象：宗族威望→伯爵领持有者的宗族；虔诚/威望→伯爵领持有者；热忱→其信仰 条件：检查伯爵领持有者的文化；宗族效果还须其宗族存在。 结果：对应文化可令伯爵领持有者所属宗族增加宗族威望、其信仰增加热忱。 边界：静态证实分支角色与目标，未读取存档或验证实际发放。；作用对象：显式完工角色 条件：本级在完工角色作用域检查曼荼罗政体后才进帮助函数。 结果：帮助函数还核角色存活及对当前伯爵领的关系，并按通天分支处理虔诚。 边界：不按伯爵领持有者替换外层角色；个体当前是否满足需存档。 本条仍有原版结算细节待核，以上不是实测到账。",
+        "line": 3475,
+        "complete": false,
+        "unknownKeys": [
+          "add_dynasty_prestige",
+          "add_opinion",
+          "any_vassal",
+          "change_fervor",
+          "county.holder.dynasty",
+          "custom_tooltip",
+          "desc",
+          "every_vassal",
+          "exists",
+          "mandala_upgraded_temple_holding_effect",
+          "modifier",
+          "scope:character",
+          "target",
+          "value",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "renown_from_temple_construction",
+                        "line": 3479,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 3478,
+                    "op": "="
+                  },
+                  {
+                    "k": "exists",
+                    "v": "county.holder.dynasty",
+                    "line": 3481,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 3477,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_dynasty_prestige",
+                    "v": "medium_dynasty_prestige_value",
+                    "line": 3483,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.dynasty",
+                "v": "{",
+                "line": 3483,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 3476,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "more_fervor_on_church_construction",
+                        "line": 3488,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 3487,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 3486,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "small_fervor_gain",
+                        "line": 3493,
+                        "op": "="
+                      },
+                      {
+                        "k": "desc",
+                        "v": "fervor_gain_upgraded_temple_holding_culture_parameter",
+                        "line": 3494,
+                        "op": "="
+                      }
+                    ],
+                    "k": "change_fervor",
+                    "v": "{",
+                    "line": 3492,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.faith",
+                "v": "{",
+                "line": 3491,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 3485,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 3502,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 3501,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 3504,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 3500,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 3506,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 3509,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 3511,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 3512,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 3510,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 3508,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 3507,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 3499,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 3520,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 3519,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 3522,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 3518,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "zealot_vassal_approves_holding_upgrade",
+                    "line": 3524,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 3527,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 3529,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "zealot_approves_temple_upgrade_opinion",
+                                "line": 3530,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 3528,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 3526,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 3525,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 3517,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 3498,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_mandala",
+                        "line": 3538,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 3538,
+                    "op": "="
+                  },
+                  {
+                    "k": "mandala_upgraded_temple_holding_effect",
+                    "v": "yes",
+                    "line": 3539,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 3537,
+                "op": "="
+              }
+            ],
+            "k": "scope:character",
+            "v": "{",
+            "line": 3536,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1939,
+            "trigger": "tradition_fervent_temple_builders:more_fervor_on_church_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 1070,
+            "trigger": "tradition_religious_patronage:renown_from_temple_construction"
+          }
+        ]
+      }
+    ]
+  },
+  "temple_03": {
+    "name": "神殿 III",
+    "path": "common/buildings/holding_buildings/00_temple_buildings.txt",
+    "line": 3611,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；地产持有者：不满足（政体须具备该规则（原版赋予来源：曼荼罗制））",
+        "line": 4318,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 4319,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_mandala",
+                    "line": 4321,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 4321,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 4320,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地产持有者不能有「立志的建筑师」角色修正。通常需中世纪盛期；具备该传统规则时，中世纪早期即可。以上时代均包括更晚时代。",
+        "line": 4324,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_character_modifier",
+                    "v": "tgp_rebuilder_modifier",
+                    "line": 4325,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 4325,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 4325,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "temple_next_level",
+                            "line": 4330,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 4329,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 4328,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 4327,
+                "op": "="
+              },
+              {
+                "k": "building_holding_high_medieval_trigger",
+                "v": "yes",
+                "line": 4334,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 4326,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "building_holding_early_medieval_trigger",
+                "v": "yes",
+                "line": 4337,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 4336,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 734,
+            "trigger": "building_holding_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 737,
+            "trigger": "building_holding_high_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1942,
+            "trigger": "tradition_fervent_temple_builders:temple_next_level"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "当该完工分支满足时：神殿或神殿城塞升级完工，调用前先检查付款者是否实行曼荼罗制。该付款者须仍在世，脚本发出增加 150 虔诚的指令。如果该伯爵领持有者不是独立统治者，且也实行曼荼罗制，脚本另向其发出增加 75 虔诚的指令。外层有付款者作用域门槛，不保证无付款者也触发；两个对象可能相同，到账、叠加未实测。 作用对象：当前男爵领持有者 条件：地方主义和宗教狂热两种倾向分别检查；先检查该持有者的封臣。 结果：当前男爵领持有者 是好感的指向对象，不把伯爵领持有者与男爵领持有者互换。 边界：倾向存在检查明确。循环体内直接出现倾向键，未写独立 limit，不能凭静态确认所有受领者均通过该倾向过滤。；作用对象：宗族威望→伯爵领持有者的宗族；虔诚/威望→伯爵领持有者；热忱→其信仰 条件：检查伯爵领持有者的文化；宗族效果还须其宗族存在。 结果：对应文化可令伯爵领持有者所属宗族增加宗族威望、其信仰增加热忱。 边界：静态证实分支角色与目标，未读取存档或验证实际发放。；作用对象：显式完工角色 条件：本级在完工角色作用域检查曼荼罗政体后才进帮助函数。 结果：帮助函数还核角色存活及对当前伯爵领的关系，并按通天分支处理虔诚。 边界：不按伯爵领持有者替换外层角色；个体当前是否满足需存档。 本条仍有原版结算细节待核，以上不是实测到账。",
+        "line": 5184,
+        "complete": false,
+        "unknownKeys": [
+          "add_dynasty_prestige",
+          "add_opinion",
+          "any_vassal",
+          "change_fervor",
+          "county.holder.dynasty",
+          "custom_tooltip",
+          "desc",
+          "every_vassal",
+          "exists",
+          "mandala_upgraded_temple_holding_effect",
+          "modifier",
+          "scope:character",
+          "target",
+          "value",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "renown_from_temple_construction",
+                        "line": 5188,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 5187,
+                    "op": "="
+                  },
+                  {
+                    "k": "exists",
+                    "v": "county.holder.dynasty",
+                    "line": 5190,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 5186,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_dynasty_prestige",
+                    "v": "medium_dynasty_prestige_value",
+                    "line": 5192,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.dynasty",
+                "v": "{",
+                "line": 5192,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 5185,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "more_fervor_on_church_construction",
+                        "line": 5197,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 5196,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 5195,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "small_fervor_gain",
+                        "line": 5202,
+                        "op": "="
+                      },
+                      {
+                        "k": "desc",
+                        "v": "fervor_gain_upgraded_temple_holding_culture_parameter",
+                        "line": 5203,
+                        "op": "="
+                      }
+                    ],
+                    "k": "change_fervor",
+                    "v": "{",
+                    "line": 5201,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.faith",
+                "v": "{",
+                "line": 5200,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 5194,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 5211,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 5210,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 5213,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 5209,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 5215,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 5218,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 5220,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 5221,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 5219,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 5217,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 5216,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 5208,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 5229,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 5228,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 5231,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 5227,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "zealot_vassal_approves_holding_upgrade",
+                    "line": 5233,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 5236,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 5238,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "zealot_approves_temple_upgrade_opinion",
+                                "line": 5239,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 5237,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 5235,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 5234,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 5226,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 5207,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_mandala",
+                        "line": 5247,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 5247,
+                    "op": "="
+                  },
+                  {
+                    "k": "mandala_upgraded_temple_holding_effect",
+                    "v": "yes",
+                    "line": 5248,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 5246,
+                "op": "="
+              }
+            ],
+            "k": "scope:character",
+            "v": "{",
+            "line": 5245,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1939,
+            "trigger": "tradition_fervent_temple_builders:more_fervor_on_church_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 1070,
+            "trigger": "tradition_religious_patronage:renown_from_temple_construction"
+          }
+        ]
+      }
+    ]
+  },
+  "temple_04": {
+    "name": "神殿 IV",
+    "path": "common/buildings/holding_buildings/00_temple_buildings.txt",
+    "line": 5316,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；地产持有者：不满足（政体须具备该规则（原版赋予来源：曼荼罗制））",
+        "line": 6027,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 6028,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_mandala",
+                    "line": 6030,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 6030,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 6029,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地产持有者不能有「立志的建筑师」角色修正。通常需中世纪晚期；具备该传统规则时，中世纪盛期即可。以上时代均包括更晚时代。",
+        "line": 6033,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_character_modifier",
+                    "v": "tgp_rebuilder_modifier",
+                    "line": 6034,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 6034,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 6034,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "temple_next_level",
+                            "line": 6039,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 6038,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 6037,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 6036,
+                "op": "="
+              },
+              {
+                "k": "building_holding_late_medieval_trigger",
+                "v": "yes",
+                "line": 6043,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 6035,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "building_holding_high_medieval_trigger",
+                "v": "yes",
+                "line": 6046,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 6045,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 737,
+            "trigger": "building_holding_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 740,
+            "trigger": "building_holding_late_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1942,
+            "trigger": "tradition_fervent_temple_builders:temple_next_level"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "当该完工分支满足时：神殿或神殿城塞升级完工，调用前先检查付款者是否实行曼荼罗制。该付款者须仍在世，脚本发出增加 150 虔诚的指令。如果该伯爵领持有者不是独立统治者，且也实行曼荼罗制，脚本另向其发出增加 75 虔诚的指令。外层有付款者作用域门槛，不保证无付款者也触发；两个对象可能相同，到账、叠加未实测。 作用对象：当前男爵领持有者 条件：地方主义和宗教狂热两种倾向分别检查；先检查该持有者的封臣。 结果：当前男爵领持有者 是好感的指向对象，不把伯爵领持有者与男爵领持有者互换。 边界：倾向存在检查明确。循环体内直接出现倾向键，未写独立 limit，不能凭静态确认所有受领者均通过该倾向过滤。；作用对象：宗族威望→伯爵领持有者的宗族；虔诚/威望→伯爵领持有者；热忱→其信仰 条件：检查伯爵领持有者的文化；宗族效果还须其宗族存在。 结果：对应文化可令伯爵领持有者所属宗族增加宗族威望、其信仰增加热忱。 边界：静态证实分支角色与目标，未读取存档或验证实际发放。；作用对象：显式完工角色 条件：本级在完工角色作用域检查曼荼罗政体后才进帮助函数。 结果：帮助函数还核角色存活及对当前伯爵领的关系，并按通天分支处理虔诚。 边界：不按伯爵领持有者替换外层角色；个体当前是否满足需存档。 本条仍有原版结算细节待核，以上不是实测到账。",
+        "line": 6875,
+        "complete": false,
+        "unknownKeys": [
+          "add_dynasty_prestige",
+          "add_opinion",
+          "any_vassal",
+          "change_fervor",
+          "county.holder.dynasty",
+          "custom_tooltip",
+          "desc",
+          "every_vassal",
+          "exists",
+          "mandala_upgraded_temple_holding_effect",
+          "modifier",
+          "scope:character",
+          "target",
+          "value",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "renown_from_temple_construction",
+                        "line": 6879,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 6878,
+                    "op": "="
+                  },
+                  {
+                    "k": "exists",
+                    "v": "county.holder.dynasty",
+                    "line": 6881,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 6877,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_dynasty_prestige",
+                    "v": "medium_dynasty_prestige_value",
+                    "line": 6883,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.dynasty",
+                "v": "{",
+                "line": 6883,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 6876,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "more_fervor_on_church_construction",
+                        "line": 6888,
+                        "op": "="
+                      }
+                    ],
+                    "k": "county.holder.culture",
+                    "v": "{",
+                    "line": 6887,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 6886,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "value",
+                        "v": "small_fervor_gain",
+                        "line": 6893,
+                        "op": "="
+                      },
+                      {
+                        "k": "desc",
+                        "v": "fervor_gain_upgraded_temple_holding_culture_parameter",
+                        "line": 6894,
+                        "op": "="
+                      }
+                    ],
+                    "k": "change_fervor",
+                    "v": "{",
+                    "line": 6892,
+                    "op": "="
+                  }
+                ],
+                "k": "county.holder.faith",
+                "v": "{",
+                "line": 6891,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 6885,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 6902,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 6901,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 6904,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 6900,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 6906,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 6909,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 6911,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 6912,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 6910,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 6908,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 6907,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 6899,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 6920,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 6919,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 6922,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 6918,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "zealot_vassal_approves_holding_upgrade",
+                    "line": 6924,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "zealot",
+                            "line": 6928,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 6930,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "zealot_approves_temple_upgrade_opinion",
+                                "line": 6931,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 6929,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 6927,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 6926,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 6917,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 6898,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_mandala",
+                        "line": 6939,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 6939,
+                    "op": "="
+                  },
+                  {
+                    "k": "mandala_upgraded_temple_holding_effect",
+                    "v": "yes",
+                    "line": 6940,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 6938,
+                "op": "="
+              }
+            ],
+            "k": "scope:character",
+            "v": "{",
+            "line": 6937,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 1939,
+            "trigger": "tradition_fervent_temple_builders:more_fervor_on_church_construction"
+          },
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 1070,
+            "trigger": "tradition_religious_patronage:renown_from_temple_construction"
+          }
+        ]
+      }
+    ]
+  }
+}

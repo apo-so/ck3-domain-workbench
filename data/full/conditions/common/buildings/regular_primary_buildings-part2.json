@@ -1,0 +1,250 @@
+{
+  "pb_military_01": {
+    "name": "训练场",
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1001,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：兵营）",
+        "line": 1003,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_recruitment_tribal_trigger",
+            "v": "yes",
+            "line": 1004,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 708,
+            "trigger": "building_recruitment_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1009,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1010,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pb_military_02": {
+    "name": "训练场 II",
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1071,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1076,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1077,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：家兵）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 1091,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_recruitment_early_medieval_trigger",
+            "v": "yes",
+            "line": 1092,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 1093,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 711,
+            "trigger": "building_recruitment_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      }
+    ]
+  },
+  "pb_military_03": {
+    "name": "训练场 III",
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1143,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1148,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1149,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：兵士；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 1163,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_men_at_arms",
+                "line": 1164,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 1164,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 1165,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      }
+    ]
+  },
+  "pb_military_04": {
+    "name": "训练场 IV",
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1215,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1220,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1221,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：常备军）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 1235,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_recruitment_late_medieval_trigger",
+            "v": "yes",
+            "line": 1236,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 1237,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 714,
+            "trigger": "building_recruitment_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      }
+    ]
+  }
+}

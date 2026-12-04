@@ -1,0 +1,2144 @@
+{
+  "olive_groves_1": {
+    "name": "橄榄园",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为橄榄油；不满足（已建有该建筑等级或更高等级：橄榄园）",
+        "line": 4,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_oil",
+                "line": 5,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 5,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "oil_resource_building_1",
+                "line": 7,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 6,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 14,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_groves_2": {
+    "name": "橄榄园 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 43,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为橄榄油；不满足（已建有该建筑等级或更高等级：橄榄园）",
+        "line": 46,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_oil",
+                "line": 47,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 47,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "oil_resource_building_1",
+                "line": 49,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 48,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）",
+        "line": 52,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 53,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 57,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_groves_3": {
+    "name": "橄榄园 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 85,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为橄榄油；不满足（已建有该建筑等级或更高等级：橄榄园）",
+        "line": 88,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_oil",
+                "line": 89,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 89,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "oil_resource_building_1",
+                "line": 91,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 90,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 94,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 95,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 99,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_1": {
+    "name": "橄榄园",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 126,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为橄榄油",
+        "line": 129,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_oil",
+                "line": 130,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 130,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：轮作）",
+        "line": 132,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_tribal_trigger",
+            "v": "yes",
+            "line": 133,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 590,
+            "trigger": "building_farmed_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 137,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_2": {
+    "name": "橄榄园 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 179,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：轮作）",
+        "line": 182,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_tribal_trigger",
+            "v": "yes",
+            "line": 183,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 590,
+            "trigger": "building_farmed_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 185,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_3": {
+    "name": "橄榄园 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 222,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 225,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 226,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 227,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 229,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_4": {
+    "name": "橄榄园 IV",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 268,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 271,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 272,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 273,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 277,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_5": {
+    "name": "橄榄园 V",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 314,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 320,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 321,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 322,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 326,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_6": {
+    "name": "橄榄园 VI",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 365,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 368,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 369,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 370,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 374,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_7": {
+    "name": "橄榄园 VII",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 411,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 414,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 415,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 416,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 420,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_8": {
+    "name": "橄榄园 VIII",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 457,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 460,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 461,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 462,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 464,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_9": {
+    "name": "橄榄园 IX",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 503,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 506,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 507,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 508,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 510,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_resource_building_10": {
+    "name": "橄榄园 X",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 549,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 552,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 553,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 554,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 556,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_soapworks_1": {
+    "name": "肥皂作坊",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 594,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 597,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 598,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 602,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_soapworks_2": {
+    "name": "肥皂作坊 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 636,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 639,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 640,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 641,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 645,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_soapworks_3": {
+    "name": "肥皂作坊 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 680,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 683,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 684,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 685,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 689,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_soapworks_4": {
+    "name": "肥皂作坊 IV",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 724,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 727,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 728,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 729,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 733,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_soapworks_5": {
+    "name": "肥皂作坊 V",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 768,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 771,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 772,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 773,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 777,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_mill_1": {
+    "name": "橄榄磨坊",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 811,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 814,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 815,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 819,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_mill_2": {
+    "name": "橄榄磨坊 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 855,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 858,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 859,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 860,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 864,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_mill_3": {
+    "name": "橄榄磨坊 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 901,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 904,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 905,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 906,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 910,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_mill_4": {
+    "name": "橄榄磨坊 IV",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 947,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 950,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 951,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 952,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 956,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "olive_mill_5": {
+    "name": "橄榄磨坊 V",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 993,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 996,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 997,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 998,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1002,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_apothecary_1": {
+    "name": "油膏药师",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1038,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1041,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1042,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1046,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_apothecary_2": {
+    "name": "油膏药师 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1091,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1094,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1095,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1096,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1100,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_apothecary_3": {
+    "name": "油膏药师 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1146,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1149,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1150,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1151,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1155,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_apothecary_4": {
+    "name": "油膏药师 IV",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1201,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1204,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1205,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1206,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1210,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_apothecary_5": {
+    "name": "油膏药师 V",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1256,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1259,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1260,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1261,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1265,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_waxworks_1": {
+    "name": "蜡烛匠铺",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1310,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1313,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1314,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1318,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_waxworks_2": {
+    "name": "蜡烛匠铺 II",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1352,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1355,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1356,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1357,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1361,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_waxworks_3": {
+    "name": "蜡烛匠铺 III",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1396,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1399,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1400,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1401,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1405,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_waxworks_4": {
+    "name": "蜡烛匠铺 IV",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1440,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1443,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1444,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1445,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1449,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oil_waxworks_5": {
+    "name": "蜡烛匠铺 V",
+    "path": "common/buildings/resource_district_buildings/oil_district_buildings.txt",
+    "line": 1484,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1487,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1488,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1489,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1493,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

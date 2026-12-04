@@ -1,0 +1,2990 @@
+{
+  "millet_fields_1": {
+    "name": "小型粟田",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟；不满足（已建有该建筑等级或更高等级：粟田）",
+        "line": 4,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 5,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 5,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "millet_resource_building_1",
+                "line": 7,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 6,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：轮作",
+        "line": 11,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_crop_rotation",
+                "line": 12,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 12,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 19,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_fields_2": {
+    "name": "小型粟田 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 54,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟；不满足（已建有该建筑等级或更高等级：粟田）",
+        "line": 57,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 58,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 58,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "millet_resource_building_1",
+                "line": 60,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 59,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）",
+        "line": 64,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 65,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 72,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_fields_3": {
+    "name": "小型粟田 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 106,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟；不满足（已建有该建筑等级或更高等级：粟田）",
+        "line": 109,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 110,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 110,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "millet_resource_building_1",
+                "line": 112,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 116,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 117,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 124,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_1": {
+    "name": "粟田",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 157,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟",
+        "line": 161,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 162,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 162,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 165,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_2": {
+    "name": "粟田 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 216,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟",
+        "line": 219,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 220,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 220,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 230,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_3": {
+    "name": "粟田 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 275,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 278,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 279,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 280,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 287,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_4": {
+    "name": "粟田 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 332,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 335,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 336,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 337,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 340,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_5": {
+    "name": "粟田 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 385,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 388,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 389,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 390,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 393,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_6": {
+    "name": "粟田 VI",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 439,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 442,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 443,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 444,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 447,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_7": {
+    "name": "粟田 VII",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 492,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 495,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 496,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 497,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 500,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_8": {
+    "name": "粟田 VIII",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 545,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 548,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 549,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 550,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 557,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_9": {
+    "name": "粟田 IX",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 602,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 605,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 606,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 607,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 610,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_resource_building_10": {
+    "name": "粟田 X",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 655,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 658,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 659,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 660,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 663,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "double_cropping_1": {
+    "name": "双季耕作田",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 708,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 711,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 712,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 717,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "double_cropping_2": {
+    "name": "双季耕作田 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 758,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 761,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 762,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 763,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 769,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "double_cropping_3": {
+    "name": "双季耕作田 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 809,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 812,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 813,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 814,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 820,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "double_cropping_4": {
+    "name": "双季耕作田 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 860,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 863,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 864,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 865,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 871,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "double_cropping_5": {
+    "name": "双季耕作田 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 911,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 914,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 915,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 916,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 922,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sorghum_stalk_builder_1": {
+    "name": "秫秸搭建师",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 961,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 964,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 965,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 970,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sorghum_stalk_builder_2": {
+    "name": "秫秸搭建师 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1016,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1019,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1020,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1021,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1027,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sorghum_stalk_builder_3": {
+    "name": "秫秸搭建师 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1074,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1077,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1078,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1079,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1085,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sorghum_stalk_builder_4": {
+    "name": "秫秸搭建师 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1132,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1135,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1136,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1137,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1143,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sorghum_stalk_builder_5": {
+    "name": "秫秸搭建师 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1190,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1193,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1194,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1195,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1201,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_distillery_1": {
+    "name": "粟米蒸馏坊",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1247,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1250,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1251,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1252,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1253,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1253,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1253,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1259,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_distillery_2": {
+    "name": "粟米蒸馏坊 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1307,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1310,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1311,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1312,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1313,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1313,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1313,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1319,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_distillery_3": {
+    "name": "粟米蒸馏坊 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1368,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1371,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1372,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1373,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1374,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1374,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1374,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1380,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_distillery_4": {
+    "name": "粟米蒸馏坊 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1429,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1432,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1433,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1434,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1435,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1435,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1435,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1441,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_distillery_5": {
+    "name": "粟米蒸馏坊 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1490,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1493,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1494,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1495,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1496,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1496,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1496,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1502,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fodder_stores_1": {
+    "name": "饲料储备",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1550,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1553,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1554,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1559,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fodder_stores_2": {
+    "name": "饲料储备 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1605,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1608,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1609,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1610,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1616,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fodder_stores_3": {
+    "name": "饲料储备 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1663,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1666,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1667,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1668,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1674,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fodder_stores_4": {
+    "name": "饲料储备 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1721,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1724,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1725,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1726,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1732,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fodder_stores_5": {
+    "name": "饲料储备 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1779,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1782,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1783,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1784,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1790,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_brewery_1": {
+    "name": "小米酿酒坊",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1836,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1857,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1858,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1858,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1858,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1862,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_brewery_2": {
+    "name": "小米酿酒坊 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1907,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1928,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1929,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1930,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1930,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1930,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1934,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_brewery_3": {
+    "name": "小米酿酒坊 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 1980,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2001,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 2002,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 2003,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 2003,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 2003,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2007,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_brewery_4": {
+    "name": "小米酿酒坊 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2053,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2074,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 2075,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 2076,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 2076,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 2076,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2080,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_brewery_5": {
+    "name": "小米酿酒坊 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2126,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2147,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 2148,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 2149,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 2149,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 2149,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2153,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_granaries_1": {
+    "name": "小米粮仓",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2198,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2201,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2202,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2206,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_granaries_2": {
+    "name": "小米粮仓 II",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2236,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 2239,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2240,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2241,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2245,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_granaries_3": {
+    "name": "小米粮仓 III",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2276,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2279,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2280,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2281,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2285,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_granaries_4": {
+    "name": "小米粮仓 IV",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2316,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2319,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2320,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2321,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2325,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_granaries_5": {
+    "name": "小米粮仓 V",
+    "path": "common/buildings/resource_district_buildings/millet_district_buildings.txt",
+    "line": 2356,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2359,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2360,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2361,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2365,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,2206 @@
+{
+  "pb_military_01": {
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1001,
+    "name": "训练场",
+    "costs": [
+      {
+        "line": 1006,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 2,
+            "key": "district_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "district_tier_1_cost",
+        "currency": "gold",
+        "value": 50
+      }
+    ],
+    "days": {
+      "line": 1002,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/district_values.txt",
+          "line": 22,
+          "key": "district_tier_1_construction_time"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "district_tier_1_construction_time",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1007,
+        "resolution": "scalar-alias",
+        "name": "征召兵",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2128,
+            "key": "normal_building_levy_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 518,
+            "key": "normal_levy_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 45,
+            "key": "normal_levy_base"
+          }
+        ],
+        "key": "levy",
+        "raw": "normal_building_levy_tier_1",
+        "value": 75
+      },
+      {
+        "line": 1014,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1077,
+            "key": "low_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 803,
+            "key": "@low_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 131,
+            "key": "low_damage_mult_base"
+          }
+        ],
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_1",
+        "value": 0.025
+      },
+      {
+        "line": 1015,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1117,
+            "key": "low_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 843,
+            "key": "@low_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 144,
+            "key": "low_toughness_mult_base"
+          }
+        ],
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_1",
+        "value": 0.025
+      },
+      {
+        "line": 1019,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 97,
+            "key": "military_primary_province_size_baseline_tier_1"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "military_primary_province_size_baseline_tier_1",
+        "value": 10
+      },
+      {
+        "line": 1020,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 1021,
+        "resolution": "scalar-alias",
+        "name": "民政税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1666,
+            "key": "poor_building_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          }
+        ],
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_tier_1",
+        "value": 0.1
+      }
+    ],
+    "extra": [
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 1029,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1030,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1028,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1038,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1039,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1040,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1041,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1032,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1033,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "war_horse_military_need",
+            "l": 1034,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "imported_war_horses",
+            "l": 1035,
+            "k": "culture_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1034,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 54,
+              "key": "war_horse_military_need"
+            },
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "war_horse_military_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "song_horse_shortage",
+            "l": 1046,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1047,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1045,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1055,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1056,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1057,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1058,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1049,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1050,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "song_horse_need",
+            "l": 1051,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "song_horse_shortage",
+            "l": 1052,
+            "k": "culture_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1051,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 69,
+              "key": "song_horse_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "song_horse_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1003,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1009,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1024,
+        "key": "type_icon"
+      },
+      {
+        "line": 1026,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pb_military_02": {
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1071,
+    "name": null,
+    "costs": [
+      {
+        "line": 1073,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 3,
+            "key": "district_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "district_tier_2_cost",
+        "currency": "gold",
+        "value": 100
+      }
+    ],
+    "days": {
+      "line": 1072,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/district_values.txt",
+          "line": 23,
+          "key": "district_tier_2_construction_time"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "district_tier_2_construction_time",
+      "value": 240
+    },
+    "base": [
+      {
+        "line": 1074,
+        "resolution": "scalar-alias",
+        "name": "征召兵",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2129,
+            "key": "normal_building_levy_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 519,
+            "key": "normal_levy_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 518,
+            "key": "normal_levy_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 45,
+            "key": "normal_levy_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          }
+        ],
+        "key": "levy",
+        "raw": "normal_building_levy_tier_2",
+        "value": 125
+      },
+      {
+        "line": 1081,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1078,
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 804,
+            "key": "@low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 803,
+            "key": "low_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 131,
+            "key": "low_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_2",
+        "value": 0.05
+      },
+      {
+        "line": 1082,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1118,
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 844,
+            "key": "@low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 843,
+            "key": "low_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 144,
+            "key": "low_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_2",
+        "value": 0.05
+      },
+      {
+        "line": 1086,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 98,
+            "key": "military_primary_province_size_baseline_tier_2"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "military_primary_province_size_baseline_tier_2",
+        "value": 30
+      },
+      {
+        "line": 1087,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 1088,
+        "resolution": "scalar-alias",
+        "name": "民政税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1667,
+            "key": "poor_building_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_tier_2",
+        "value": 0.2
+      }
+    ],
+    "extra": [
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 1099,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1100,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1098,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1109,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1110,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1111,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1112,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1102,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1103,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "war_horse_military_need",
+            "l": 1104,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "imported_war_horses",
+            "l": 1105,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1106,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1106,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1104,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 54,
+              "key": "war_horse_military_need"
+            },
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "war_horse_military_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "song_horse_shortage",
+            "l": 1117,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1118,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1116,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1127,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1128,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1129,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1130,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1120,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1121,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "song_horse_need",
+            "l": 1122,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "song_horse_shortage",
+            "l": 1123,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1124,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1124,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1122,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 69,
+              "key": "song_horse_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "song_horse_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1076,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1091,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1096,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pb_military_03": {
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1143,
+    "name": null,
+    "costs": [
+      {
+        "line": 1145,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 4,
+            "key": "district_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "district_tier_3_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 1144,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/district_values.txt",
+          "line": 24,
+          "key": "district_tier_3_construction_time"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "district_tier_3_construction_time",
+      "value": 300
+    },
+    "base": [
+      {
+        "line": 1146,
+        "resolution": "scalar-alias",
+        "name": "征召兵",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2130,
+            "key": "normal_building_levy_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 520,
+            "key": "normal_levy_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 519,
+            "key": "normal_levy_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 518,
+            "key": "normal_levy_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 45,
+            "key": "normal_levy_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          }
+        ],
+        "key": "levy",
+        "raw": "normal_building_levy_tier_3",
+        "value": 175
+      },
+      {
+        "line": 1153,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1079,
+            "key": "low_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 805,
+            "key": "@low_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 804,
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 803,
+            "key": "low_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 131,
+            "key": "low_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_3",
+        "value": 0.075
+      },
+      {
+        "line": 1154,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1119,
+            "key": "low_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 845,
+            "key": "@low_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 844,
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 843,
+            "key": "low_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 144,
+            "key": "low_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_3",
+        "value": 0.075
+      },
+      {
+        "line": 1158,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 99,
+            "key": "military_primary_province_size_baseline_tier_3"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "military_primary_province_size_baseline_tier_3",
+        "value": 30
+      },
+      {
+        "line": 1159,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 1160,
+        "resolution": "scalar-alias",
+        "name": "民政税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1668,
+            "key": "poor_building_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_tier_3",
+        "value": 0.3
+      }
+    ],
+    "extra": [
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 1171,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1172,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1170,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1181,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1182,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1183,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1184,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1174,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1175,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "war_horse_military_need",
+            "l": 1176,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "imported_war_horses",
+            "l": 1177,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1178,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1178,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1176,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 54,
+              "key": "war_horse_military_need"
+            },
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "war_horse_military_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "song_horse_shortage",
+            "l": 1189,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1190,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1188,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1199,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1200,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1201,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1202,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1192,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1193,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "song_horse_need",
+            "l": 1194,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "song_horse_shortage",
+            "l": 1195,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1196,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1196,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1194,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 69,
+              "key": "song_horse_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "song_horse_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1148,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1163,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1168,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pb_military_04": {
+    "path": "common/buildings/regular_primary_buildings.txt",
+    "line": 1215,
+    "name": null,
+    "costs": [
+      {
+        "line": 1217,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 5,
+            "key": "district_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "district_tier_4_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 1216,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/district_values.txt",
+          "line": 25,
+          "key": "district_tier_4_construction_time"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "district_tier_4_construction_time",
+      "value": 360
+    },
+    "base": [
+      {
+        "line": 1218,
+        "resolution": "scalar-alias",
+        "name": "征召兵",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2131,
+            "key": "normal_building_levy_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 521,
+            "key": "normal_levy_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 520,
+            "key": "normal_levy_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 519,
+            "key": "normal_levy_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 518,
+            "key": "normal_levy_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 45,
+            "key": "normal_levy_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 52,
+            "key": "normal_levy_scale_addition_per_tier"
+          }
+        ],
+        "key": "levy",
+        "raw": "normal_building_levy_tier_4",
+        "value": 225
+      },
+      {
+        "line": 1225,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1080,
+            "key": "low_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 806,
+            "key": "@low_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 805,
+            "key": "low_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 804,
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 803,
+            "key": "low_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 131,
+            "key": "low_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 137,
+            "key": "low_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_4",
+        "value": 0.1
+      },
+      {
+        "line": 1226,
+        "resolution": "scalar-alias",
+        "name": "驻扎兵士坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1120,
+            "key": "low_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 846,
+            "key": "@low_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 845,
+            "key": "low_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 844,
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 843,
+            "key": "low_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 144,
+            "key": "low_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 150,
+            "key": "low_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_4",
+        "value": 0.1
+      },
+      {
+        "line": 1230,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 100,
+            "key": "military_primary_province_size_baseline_tier_4"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "military_primary_province_size_baseline_tier_4",
+        "value": 30
+      },
+      {
+        "line": 1231,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 1232,
+        "resolution": "scalar-alias",
+        "name": "民政税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1669,
+            "key": "poor_building_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_tier_4",
+        "value": 0.4
+      }
+    ],
+    "extra": [
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 1241,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1242,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1240,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1251,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1252,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1253,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1254,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1244,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1245,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "war_horse_military_need",
+            "l": 1246,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "imported_war_horses",
+            "l": 1247,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1248,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1248,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1246,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 54,
+              "key": "war_horse_military_need"
+            },
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "war_horse_military_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "song_horse_shortage",
+            "l": 1259,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1260,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1258,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1269,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1270,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_light_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1271,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          },
+          {
+            "line": 1272,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵坚韧",
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 55,
+                "key": "imported_horses_cavalry_mult"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_toughness_mult",
+            "raw": "imported_horses_cavalry_mult",
+            "value": 0.03
+          }
+        ],
+        "line": 1262,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1263,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "song_horse_need",
+            "l": 1264,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "song_horse_shortage",
+            "l": 1265,
+            "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1266,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1266,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1264,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 69,
+              "key": "song_horse_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "song_horse_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1220,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1235,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  }
+}

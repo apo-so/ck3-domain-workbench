@@ -1,0 +1,6703 @@
+{
+  "beehives_1": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 2,
+    "name": "蜂箱",
+    "costs": [
+      {
+        "line": 24,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 3,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 27,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1289,
+            "key": "minor_honey_output_1"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "minor_honey_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 31,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 30,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 29,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 35,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 34,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 33,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 5,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 12,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 15,
+        "key": "is_enabled"
+      },
+      {
+        "line": 19,
+        "key": "show_disabled"
+      },
+      {
+        "line": 21,
+        "key": "can_construct"
+      },
+      {
+        "line": 38,
+        "key": "on_complete"
+      },
+      {
+        "line": 42,
+        "key": "next_building"
+      },
+      {
+        "line": 43,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "beehives_2": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 54,
+    "name": null,
+    "costs": [
+      {
+        "line": 77,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 55,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 80,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1290,
+            "key": "minor_honey_output_2"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "minor_honey_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 84,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 83,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 82,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 88,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 87,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 86,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 57,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 64,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 68,
+        "key": "is_enabled"
+      },
+      {
+        "line": 72,
+        "key": "show_disabled"
+      },
+      {
+        "line": 74,
+        "key": "can_construct"
+      },
+      {
+        "line": 91,
+        "key": "on_complete"
+      },
+      {
+        "line": 95,
+        "key": "next_building"
+      }
+    ]
+  },
+  "beehives_3": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 106,
+    "name": null,
+    "costs": [
+      {
+        "line": 129,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 107,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 132,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1291,
+            "key": "minor_honey_output_3"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "minor_honey_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 136,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 135,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 134,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 140,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 139,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 138,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 109,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 116,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 120,
+        "key": "is_enabled"
+      },
+      {
+        "line": 124,
+        "key": "show_disabled"
+      },
+      {
+        "line": 126,
+        "key": "can_construct"
+      },
+      {
+        "line": 143,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "honey_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 157,
+    "name": "养蜂场",
+    "costs": [
+      {
+        "line": 174,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 158,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 177,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 178,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 212,
+            "key": "tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_1_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 182,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 181,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 180,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 186,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 185,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 184,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 189,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 190,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 191,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 188,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 198,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 196,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 197,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 195,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 161,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 165,
+        "key": "is_enabled"
+      },
+      {
+        "line": 169,
+        "key": "show_disabled"
+      },
+      {
+        "line": 171,
+        "key": "can_construct"
+      },
+      {
+        "line": 201,
+        "key": "on_complete"
+      },
+      {
+        "line": 205,
+        "key": "next_building"
+      },
+      {
+        "line": 206,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "honey_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 217,
+    "name": null,
+    "costs": [
+      {
+        "line": 232,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 218,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 235,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 236,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 213,
+            "key": "tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_2_main_resource",
+        "value": 105
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 240,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 239,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 238,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 244,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 243,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 242,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 247,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 248,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 249,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 246,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 255,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 253,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 254,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 252,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 220,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 223,
+        "key": "is_enabled"
+      },
+      {
+        "line": 227,
+        "key": "show_disabled"
+      },
+      {
+        "line": 229,
+        "key": "can_construct"
+      },
+      {
+        "line": 258,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 269,
+    "name": null,
+    "costs": [
+      {
+        "line": 276,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 270,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 279,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 280,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 214,
+            "key": "tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_3_main_resource",
+        "value": 150
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 284,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 283,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 282,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 288,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 287,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 286,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 291,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 292,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 293,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 290,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 304,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 302,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 303,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 301,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 271,
+        "key": "show_disabled"
+      },
+      {
+        "line": 273,
+        "key": "can_construct"
+      },
+      {
+        "line": 296,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 307,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 318,
+    "name": null,
+    "costs": [
+      {
+        "line": 335,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 319,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 338,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 339,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 215,
+            "key": "tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_4_main_resource",
+        "value": 195
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 343,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 342,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 341,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 347,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 346,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 345,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 350,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 351,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 352,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 349,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 358,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 356,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 357,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 355,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 321,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 326,
+        "key": "is_enabled"
+      },
+      {
+        "line": 330,
+        "key": "show_disabled"
+      },
+      {
+        "line": 332,
+        "key": "can_construct"
+      },
+      {
+        "line": 361,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 372,
+    "name": "养蜂场 V",
+    "costs": [
+      {
+        "line": 385,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 373,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 388,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 389,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 216,
+            "key": "tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_5_main_resource",
+        "value": 240
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 393,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 392,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 391,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 397,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 396,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 395,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 400,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 401,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 402,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 399,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 408,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 406,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 407,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 405,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 375,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 380,
+        "key": "show_disabled"
+      },
+      {
+        "line": 382,
+        "key": "can_construct"
+      },
+      {
+        "line": 411,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 422,
+    "name": null,
+    "costs": [
+      {
+        "line": 435,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 423,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 438,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 439,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 217,
+            "key": "tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_6_main_resource",
+        "value": 285
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 443,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 442,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 441,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 447,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 446,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 445,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 450,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 451,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 452,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 449,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 458,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 456,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 457,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 455,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 425,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 430,
+        "key": "show_disabled"
+      },
+      {
+        "line": 432,
+        "key": "can_construct"
+      },
+      {
+        "line": 461,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 472,
+    "name": null,
+    "costs": [
+      {
+        "line": 485,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 473,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 488,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 489,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 218,
+            "key": "tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_7_main_resource",
+        "value": 330
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 493,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 492,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 491,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 497,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 496,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 495,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 500,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 501,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 502,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 499,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 508,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 506,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 507,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 505,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 475,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 480,
+        "key": "show_disabled"
+      },
+      {
+        "line": 482,
+        "key": "can_construct"
+      },
+      {
+        "line": 511,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 522,
+    "name": null,
+    "costs": [
+      {
+        "line": 535,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 523,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 538,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 539,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 219,
+            "key": "tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_8_main_resource",
+        "value": 375
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 543,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 377,
+                "key": "resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 542,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 541,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 547,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 16,
+                "key": "resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 546,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 545,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 550,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 551,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 552,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 549,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 558,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 556,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 557,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 555,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 525,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 530,
+        "key": "show_disabled"
+      },
+      {
+        "line": 532,
+        "key": "can_construct"
+      },
+      {
+        "line": 561,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 572,
+    "name": null,
+    "costs": [
+      {
+        "line": 580,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 573,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 583,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 584,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 220,
+            "key": "tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_9_main_resource",
+        "value": 420
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 588,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 378,
+                "key": "resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 587,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 586,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 592,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 17,
+                "key": "resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income_tribal",
+            "value": 0.45
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 591,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 590,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 595,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 596,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 597,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 594,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 603,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 601,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 602,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 600,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 575,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 606,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 617,
+    "name": "养蜂场 X",
+    "costs": [
+      {
+        "line": 630,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 618,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 633,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 634,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 221,
+            "key": "tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_honey_production_add",
+        "raw": "tier_10_main_resource",
+        "value": 465
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 638,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 379,
+                "key": "resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 637,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 636,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 642,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 18,
+                "key": "resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 641,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 640,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 645,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 646,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 647,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 644,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 655,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 653,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 654,
+            "k": "trade_good_honey_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 652,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 620,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 625,
+        "key": "show_disabled"
+      },
+      {
+        "line": 627,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "honey_apothecary_1": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 669,
+    "name": "蜂蜜药剂坊",
+    "costs": [
+      {
+        "line": 683,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 670,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 687,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1294,
+                "key": "honey_apothecary_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 686,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 685,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 691,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 285,
+                "key": "honey_apothecary_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 690,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 689,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 699,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1299,
+                "key": "medicaments_output_from_honey_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_honey_per_level",
+            "value": 10
+          },
+          {
+            "line": 703,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 702,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1300,
+                "key": "monthly_tax_per_medicament_from_honey_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level",
+            "value": 0.05
+          },
+          {
+            "line": 707,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 706,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 290,
+                "key": "monthly_tax_per_medicament_from_honey_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 694,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 695,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 696,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 696,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 672,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 675,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 678,
+        "key": "show_disabled"
+      },
+      {
+        "line": 680,
+        "key": "can_construct"
+      },
+      {
+        "line": 712,
+        "key": "on_complete"
+      },
+      {
+        "line": 716,
+        "key": "next_building"
+      },
+      {
+        "line": 718,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "honey_apothecary_2": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 731,
+    "name": null,
+    "costs": [
+      {
+        "line": 747,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 732,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 751,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1295,
+                "key": "honey_apothecary_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 750,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 749,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 755,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 286,
+                "key": "honey_apothecary_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 754,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 753,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 765,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1299,
+                "key": "medicaments_output_from_honey_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_honey_per_level",
+            "value": 10
+          },
+          {
+            "line": 769,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 768,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1300,
+                "key": "monthly_tax_per_medicament_from_honey_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level",
+            "value": 0.05
+          },
+          {
+            "line": 773,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 772,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 290,
+                "key": "monthly_tax_per_medicament_from_honey_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 758,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 759,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 760,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 762,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 762,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 760,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 734,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 735,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 739,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 742,
+        "key": "show_disabled"
+      },
+      {
+        "line": 744,
+        "key": "can_construct"
+      },
+      {
+        "line": 778,
+        "key": "on_complete"
+      },
+      {
+        "line": 782,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_apothecary_3": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 796,
+    "name": null,
+    "costs": [
+      {
+        "line": 812,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 797,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 816,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1296,
+                "key": "honey_apothecary_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 815,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 814,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 820,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 287,
+                "key": "honey_apothecary_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 819,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 818,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 830,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1299,
+                "key": "medicaments_output_from_honey_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_honey_per_level",
+            "value": 10
+          },
+          {
+            "line": 834,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 833,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1300,
+                "key": "monthly_tax_per_medicament_from_honey_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level",
+            "value": 0.05
+          },
+          {
+            "line": 838,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 837,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 290,
+                "key": "monthly_tax_per_medicament_from_honey_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 823,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 824,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 825,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 827,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 827,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 825,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 799,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 800,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 804,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 807,
+        "key": "show_disabled"
+      },
+      {
+        "line": 809,
+        "key": "can_construct"
+      },
+      {
+        "line": 843,
+        "key": "on_complete"
+      },
+      {
+        "line": 847,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_apothecary_4": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 861,
+    "name": null,
+    "costs": [
+      {
+        "line": 877,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 862,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 881,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1297,
+                "key": "honey_apothecary_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 880,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 879,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 885,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 288,
+                "key": "honey_apothecary_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 884,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 883,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 895,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1299,
+                "key": "medicaments_output_from_honey_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_honey_per_level",
+            "value": 10
+          },
+          {
+            "line": 899,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 898,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1300,
+                "key": "monthly_tax_per_medicament_from_honey_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level",
+            "value": 0.05
+          },
+          {
+            "line": 903,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 902,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 290,
+                "key": "monthly_tax_per_medicament_from_honey_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 888,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 889,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 890,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 892,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 892,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 890,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 864,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 865,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 869,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 872,
+        "key": "show_disabled"
+      },
+      {
+        "line": 874,
+        "key": "can_construct"
+      },
+      {
+        "line": 908,
+        "key": "on_complete"
+      },
+      {
+        "line": 912,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_apothecary_5": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 926,
+    "name": "蜂蜜药剂坊 V",
+    "costs": [
+      {
+        "line": 942,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 927,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 946,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1298,
+                "key": "honey_apothecary_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 945,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 944,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 950,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 289,
+                "key": "honey_apothecary_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_apothecary_income_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 949,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 948,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 960,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1299,
+                "key": "medicaments_output_from_honey_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_honey_per_level",
+            "value": 10
+          },
+          {
+            "line": 964,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 963,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1300,
+                "key": "monthly_tax_per_medicament_from_honey_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level",
+            "value": 0.05
+          },
+          {
+            "line": 968,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 967,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 290,
+                "key": "monthly_tax_per_medicament_from_honey_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_honey_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 953,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 954,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 955,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 957,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 957,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 955,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 929,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 930,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 934,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 937,
+        "key": "show_disabled"
+      },
+      {
+        "line": 939,
+        "key": "can_construct"
+      },
+      {
+        "line": 973,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "honey_waxworks_1": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 989,
+    "name": "蜂蜡作坊",
+    "costs": [
+      {
+        "line": 1003,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 990,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1006,
+        "resolution": "scalar-alias",
+        "name": "低于基准值的聚居地规模月度变化",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1302,
+            "key": "honey_wax_size_growth_tier_1"
+          }
+        ],
+        "key": "monthly_province_size_change_when_below_baseline_add",
+        "raw": "honey_wax_size_growth_tier_1",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1015,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1014,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1307,
+                "key": "honey_wax_artisan_income_per_honey_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need",
+            "value": 0.05
+          },
+          {
+            "line": 1019,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1018,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 291,
+                "key": "honey_wax_artisan_income_per_honey_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1009,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1010,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1011,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1011,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 992,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 995,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 998,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1000,
+        "key": "can_construct"
+      },
+      {
+        "line": 1024,
+        "key": "on_complete"
+      },
+      {
+        "line": 1028,
+        "key": "next_building"
+      },
+      {
+        "line": 1029,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "honey_waxworks_2": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1039,
+    "name": null,
+    "costs": [
+      {
+        "line": 1055,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1040,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1058,
+        "resolution": "scalar-alias",
+        "name": "低于基准值的聚居地规模月度变化",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1303,
+            "key": "honey_wax_size_growth_tier_2"
+          }
+        ],
+        "key": "monthly_province_size_change_when_below_baseline_add",
+        "raw": "honey_wax_size_growth_tier_2",
+        "value": 0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1069,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1068,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1307,
+                "key": "honey_wax_artisan_income_per_honey_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need",
+            "value": 0.05
+          },
+          {
+            "line": 1073,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1072,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 291,
+                "key": "honey_wax_artisan_income_per_honey_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1061,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1062,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1063,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1065,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1065,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1063,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1042,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1043,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1047,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1050,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1052,
+        "key": "can_construct"
+      },
+      {
+        "line": 1078,
+        "key": "on_complete"
+      },
+      {
+        "line": 1082,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_waxworks_3": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1092,
+    "name": null,
+    "costs": [
+      {
+        "line": 1108,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1093,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1111,
+        "resolution": "scalar-alias",
+        "name": "低于基准值的聚居地规模月度变化",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1304,
+            "key": "honey_wax_size_growth_tier_3"
+          }
+        ],
+        "key": "monthly_province_size_change_when_below_baseline_add",
+        "raw": "honey_wax_size_growth_tier_3",
+        "value": 0.03
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1122,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1121,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1307,
+                "key": "honey_wax_artisan_income_per_honey_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need",
+            "value": 0.05
+          },
+          {
+            "line": 1126,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1125,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 291,
+                "key": "honey_wax_artisan_income_per_honey_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1114,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1115,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1116,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1118,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1118,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1116,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1095,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1096,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1100,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1103,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1105,
+        "key": "can_construct"
+      },
+      {
+        "line": 1131,
+        "key": "on_complete"
+      },
+      {
+        "line": 1135,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_waxworks_4": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1145,
+    "name": null,
+    "costs": [
+      {
+        "line": 1161,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1146,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1164,
+        "resolution": "scalar-alias",
+        "name": "低于基准值的聚居地规模月度变化",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1305,
+            "key": "honey_wax_size_growth_tier_4"
+          }
+        ],
+        "key": "monthly_province_size_change_when_below_baseline_add",
+        "raw": "honey_wax_size_growth_tier_4",
+        "value": 0.04
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1175,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1174,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1307,
+                "key": "honey_wax_artisan_income_per_honey_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need",
+            "value": 0.05
+          },
+          {
+            "line": 1179,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1178,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 291,
+                "key": "honey_wax_artisan_income_per_honey_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1167,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1168,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1169,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1171,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1171,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1169,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1148,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1149,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1153,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1156,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1158,
+        "key": "can_construct"
+      },
+      {
+        "line": 1184,
+        "key": "on_complete"
+      },
+      {
+        "line": 1188,
+        "key": "next_building"
+      }
+    ]
+  },
+  "honey_waxworks_5": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1198,
+    "name": "蜂蜡作坊 V",
+    "costs": [
+      {
+        "line": 1214,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1199,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1217,
+        "resolution": "scalar-alias",
+        "name": "低于基准值的聚居地规模月度变化",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1306,
+            "key": "honey_wax_size_growth_tier_5"
+          }
+        ],
+        "key": "monthly_province_size_change_when_below_baseline_add",
+        "raw": "honey_wax_size_growth_tier_5",
+        "value": 0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1228,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1227,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1307,
+                "key": "honey_wax_artisan_income_per_honey_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need",
+            "value": 0.05
+          },
+          {
+            "line": 1232,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1231,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 291,
+                "key": "honey_wax_artisan_income_per_honey_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "honey_wax_artisan_income_per_honey_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1220,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1221,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1222,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1224,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1224,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1222,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1201,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1202,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1206,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1209,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1211,
+        "key": "can_construct"
+      },
+      {
+        "line": 1237,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "mead_brewery_1": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1250,
+    "name": "蜜酒酿酒坊",
+    "costs": [
+      {
+        "line": 1265,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1252,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1283,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_honey_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1268,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 455,
+                "key": "brewery_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1267,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1266,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1272,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 42,
+                "key": "brewery_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1271,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1270,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1276,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_culture_modifier",
+            "key": "popular_opinion_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "brewery_popular_opinion",
+            "l": 1275,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1274,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1280,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_rite_modifier",
+            "key": "popular_opinion_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "ritual_brewing_popular_opinion",
+            "l": 1279,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1278,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1290,
+            "resolution": "scalar-alias",
+            "name": "啤酒生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 460,
+                "key": "brewery_output_per_level"
+              }
+            ],
+            "key": "trade_good_beer_production_add",
+            "raw": "brewery_output_per_level",
+            "value": 10
+          },
+          {
+            "line": 1294,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1293,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 462,
+                "key": "monthly_tax_per_beer_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level",
+            "value": 0.05
+          },
+          {
+            "line": 1298,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1297,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 47,
+                "key": "monthly_tax_per_beer_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1285,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1286,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1287,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1287,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1253,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1256,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1262,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1263,
+        "key": "can_construct"
+      },
+      {
+        "line": 1302,
+        "key": "on_complete"
+      },
+      {
+        "line": 1304,
+        "key": "next_building"
+      },
+      {
+        "line": 1305,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "mead_brewery_2": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1318,
+    "name": null,
+    "costs": [
+      {
+        "line": 1334,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1320,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1352,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_honey_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1337,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 456,
+                "key": "brewery_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1336,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1335,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1341,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 43,
+                "key": "brewery_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1340,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1339,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1345,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_culture_modifier",
+            "key": "popular_opinion_add",
+            "raw": "2",
+            "value": 2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "brewery_popular_opinion",
+            "l": 1344,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1343,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1349,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_rite_modifier",
+            "key": "popular_opinion_add",
+            "raw": "2",
+            "value": 2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "ritual_brewing_popular_opinion",
+            "l": 1348,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1347,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1361,
+            "resolution": "scalar-alias",
+            "name": "啤酒生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 460,
+                "key": "brewery_output_per_level"
+              }
+            ],
+            "key": "trade_good_beer_production_add",
+            "raw": "brewery_output_per_level",
+            "value": 10
+          },
+          {
+            "line": 1365,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1364,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 462,
+                "key": "monthly_tax_per_beer_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level",
+            "value": 0.05
+          },
+          {
+            "line": 1369,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1368,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 47,
+                "key": "monthly_tax_per_beer_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1354,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1355,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1356,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1358,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1358,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1356,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1321,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1322,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1325,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1331,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1332,
+        "key": "can_construct"
+      },
+      {
+        "line": 1373,
+        "key": "on_complete"
+      },
+      {
+        "line": 1375,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mead_brewery_3": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1388,
+    "name": null,
+    "costs": [
+      {
+        "line": 1404,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1390,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1422,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_honey_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1407,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 457,
+                "key": "brewery_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1406,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1405,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1411,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 44,
+                "key": "brewery_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1410,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1409,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1415,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_culture_modifier",
+            "key": "popular_opinion_add",
+            "raw": "3",
+            "value": 3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "brewery_popular_opinion",
+            "l": 1414,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1413,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1419,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_rite_modifier",
+            "key": "popular_opinion_add",
+            "raw": "3",
+            "value": 3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "ritual_brewing_popular_opinion",
+            "l": 1418,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1417,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1431,
+            "resolution": "scalar-alias",
+            "name": "啤酒生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 460,
+                "key": "brewery_output_per_level"
+              }
+            ],
+            "key": "trade_good_beer_production_add",
+            "raw": "brewery_output_per_level",
+            "value": 10
+          },
+          {
+            "line": 1435,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1434,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 462,
+                "key": "monthly_tax_per_beer_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level",
+            "value": 0.05
+          },
+          {
+            "line": 1439,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1438,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 47,
+                "key": "monthly_tax_per_beer_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1424,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1425,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1426,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1428,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1428,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1426,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1391,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1392,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1395,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1401,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1402,
+        "key": "can_construct"
+      },
+      {
+        "line": 1443,
+        "key": "on_complete"
+      },
+      {
+        "line": 1445,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mead_brewery_4": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1458,
+    "name": null,
+    "costs": [
+      {
+        "line": 1474,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1460,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1492,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_honey_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1477,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 458,
+                "key": "brewery_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1476,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1475,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1481,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 45,
+                "key": "brewery_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1480,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1479,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1485,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_culture_modifier",
+            "key": "popular_opinion_add",
+            "raw": "4",
+            "value": 4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "brewery_popular_opinion",
+            "l": 1484,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1483,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1489,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_rite_modifier",
+            "key": "popular_opinion_add",
+            "raw": "4",
+            "value": 4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "ritual_brewing_popular_opinion",
+            "l": 1488,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1487,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1501,
+            "resolution": "scalar-alias",
+            "name": "啤酒生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 460,
+                "key": "brewery_output_per_level"
+              }
+            ],
+            "key": "trade_good_beer_production_add",
+            "raw": "brewery_output_per_level",
+            "value": 10
+          },
+          {
+            "line": 1505,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1504,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 462,
+                "key": "monthly_tax_per_beer_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level",
+            "value": 0.05
+          },
+          {
+            "line": 1509,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1508,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 47,
+                "key": "monthly_tax_per_beer_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1494,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1495,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1496,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1498,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1498,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1496,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1461,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1462,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1465,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1471,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1472,
+        "key": "can_construct"
+      },
+      {
+        "line": 1513,
+        "key": "on_complete"
+      },
+      {
+        "line": 1515,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mead_brewery_5": {
+    "path": "common/buildings/resource_district_buildings/honey_district_buildings.txt",
+    "line": 1528,
+    "name": "蜜酒酿酒坊 V",
+    "costs": [
+      {
+        "line": 1544,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1530,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1562,
+        "resolution": "scalar-alias",
+        "name": "蜂蜜出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_honey_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1547,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 459,
+                "key": "brewery_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1546,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1545,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1551,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 46,
+                "key": "brewery_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "brewery_income_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1550,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1549,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1555,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_culture_modifier",
+            "key": "popular_opinion_add",
+            "raw": "5",
+            "value": 5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "brewery_popular_opinion",
+            "l": 1554,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1553,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1559,
+            "resolution": "literal",
+            "name": "民众好感度基准值",
+            "scope": "province_rite_modifier",
+            "key": "popular_opinion_add",
+            "raw": "5",
+            "value": 5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "ritual_brewing_popular_opinion",
+            "l": 1558,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1557,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1571,
+            "resolution": "scalar-alias",
+            "name": "啤酒生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 460,
+                "key": "brewery_output_per_level"
+              }
+            ],
+            "key": "trade_good_beer_production_add",
+            "raw": "brewery_output_per_level",
+            "value": 10
+          },
+          {
+            "line": 1575,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1574,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 462,
+                "key": "monthly_tax_per_beer_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level",
+            "value": 0.05
+          },
+          {
+            "line": 1579,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1578,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 47,
+                "key": "monthly_tax_per_beer_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_beer_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1564,
+        "tests": [
+          {
+            "v": "trade_good_honey",
+            "l": 1565,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1566,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1568,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "蜂蜜"
+        ],
+        "times": {
+          "line": 1568,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_honey"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1566,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1531,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1532,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1535,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1541,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1542,
+        "key": "can_construct"
+      },
+      {
+        "line": 1583,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

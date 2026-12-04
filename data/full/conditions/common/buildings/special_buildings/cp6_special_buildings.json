@@ -1,0 +1,2316 @@
+{
+  "holy_site_st_peters_basilica_01": {
+    "name": "圣伯多禄大殿",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 6,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 28,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 29,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "建造时，满足以下任一项即可通过本条建造条件：① 当前地产持有者信奉基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则；② 当前地块的男爵领本身是该地产持有者所信仰教派的圣地。其他地块的圣地、伯爵领持有者的教派或当地信仰都不能代替。",
+        "line": 32,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_christian_or_holy_site_trigger",
+                "line": 34,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 36,
+                        "op": "="
+                      }
+                    ],
+                    "k": "christianity_or_syncretic_with_christianity_trigger",
+                    "v": "{",
+                    "line": 36,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 38,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 40,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 39,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 37,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 35,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 33,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，满足以下任一项即可通过本条生效条件：① 当前地产持有者信奉基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则；② 当前地块的男爵领本身是该地产持有者所信仰教派的圣地。其他地块的圣地、伯爵领持有者的教派或当地信仰都不能代替。",
+        "line": 47,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_christian_or_holy_site_trigger",
+                "line": 49,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 51,
+                        "op": "="
+                      }
+                    ],
+                    "k": "christianity_or_syncretic_with_christianity_trigger",
+                    "v": "{",
+                    "line": 51,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 53,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 55,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 54,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 52,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 50,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 48,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 62,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 90,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 92,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mont_st_michel_01": {
+    "name": "圣欧伯献与圣弥额尔之祈祷所",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 159,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 160,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 160,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 180,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 181,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 181,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 150 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 75 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 207,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t1_effect",
+            "v": "yes",
+            "line": 209,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mont_st_michel_02": {
+    "name": "圣米歇尔山罗马式修道院",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 258,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（满足（地产持有者：至少满足一项（信仰所属宗教为基督教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：基督教综摄主义）））；此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异）；地产持有者：该对象的文化：已解锁革新：石堡",
+        "line": 277,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_christian_or_holy_site_trigger",
+                "line": 279,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 281,
+                        "op": "="
+                      }
+                    ],
+                    "k": "christianity_or_syncretic_with_christianity_trigger",
+                    "v": "{",
+                    "line": 281,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 283,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 285,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 284,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 282,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 280,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 278,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_burhs",
+                    "line": 292,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 291,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 290,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 296,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 297,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 300,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 301,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 301,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 375 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 150 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 327,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t2_effect",
+            "v": "yes",
+            "line": 329,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mont_st_michel_03": {
+    "name": "奇迹修道院",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 377,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（满足（地产持有者：至少满足一项（信仰所属宗教为基督教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：基督教综摄主义）））；此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异）；地产持有者：该对象的文化：已解锁革新：城堡庭院；已解锁革新：行会",
+        "line": 396,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_christian_or_holy_site_trigger",
+                "line": 398,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 400,
+                        "op": "="
+                      }
+                    ],
+                    "k": "christianity_or_syncretic_with_christianity_trigger",
+                    "v": "{",
+                    "line": 400,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 402,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 404,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 403,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 401,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 399,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 397,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_castle_baileys",
+                    "line": 411,
+                    "op": "="
+                  },
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_guilds",
+                    "line": 412,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 410,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 409,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 416,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 417,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 420,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 421,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 421,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 447,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 449,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mont_st_michel_04": {
+    "name": "设防的圣米歇尔山修道院",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 497,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（满足（地产持有者：至少满足一项（信仰所属宗教为基督教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：基督教综摄主义）））；此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异）；地产持有者：该对象的文化：已解锁革新：起重机；已解锁革新：工兵；已解锁革新：黑火药",
+        "line": 516,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_christian_or_holy_site_trigger",
+                "line": 518,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 520,
+                        "op": "="
+                      }
+                    ],
+                    "k": "christianity_or_syncretic_with_christianity_trigger",
+                    "v": "{",
+                    "line": 520,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 522,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 524,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 523,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 521,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 519,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 517,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_cranes",
+                    "line": 531,
+                    "op": "="
+                  },
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_sappers",
+                    "line": 532,
+                    "op": "="
+                  },
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_gunpowder",
+                    "line": 533,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 530,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 529,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 537,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 538,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 541,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 542,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 542,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 569,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 571,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sanchi_stupa_01": {
+    "name": "散脂大佛塔",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 618,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 619,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 619,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 639,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 641,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 642,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 642,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 640,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 656,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 658,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "boudhanath_01": {
+    "name": "觉主塔",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 695,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 696,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 696,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（所信仰的宗教：宗教家族为东方宗教家族；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：东方宗教家族综摄主义））））",
+        "line": 717,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 719,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 722,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 721,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 724,
+                        "op": "="
+                      }
+                    ],
+                    "k": "eastern_or_syncretic_with_eastern_trigger",
+                    "v": "{",
+                    "line": 724,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 720,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 718,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若本伯爵领有适用的丝绸之路局势，且该局势允许此催化剂，触发「著名市集得到改造」。脚本传入施工地块所属伯爵领和付款角色；不能据此认定固定收益、固定进度增加或必然推进阶段。；完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 740,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "tgp_silk_road_market_built_effect",
+            "v": "yes",
+            "line": 741,
+            "op": "="
+          },
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 744,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "yazd_mosque_01": {
+    "name": "亚兹德大清真寺",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 784,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 804,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 805,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））；地产持有者：该对象的文化：已解锁革新：起重机",
+        "line": 808,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "holy_site_building_trigger",
+                    "line": 811,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 813,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 812,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_description",
+                "v": "{",
+                "line": 810,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 816,
+                    "op": "="
+                  }
+                ],
+                "k": "islam_or_syncretic_with_islam_trigger",
+                "v": "{",
+                "line": 816,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 809,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_cranes",
+                    "line": 820,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 819,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 818,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））",
+        "line": 825,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 827,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 830,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 829,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 832,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 832,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 828,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 826,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 850,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 852,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "qutb_minar_01": {
+    "name": "德里铁柱",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 889,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 900,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 901,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 903,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 903,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      }
+    ]
+  },
+  "qutb_minar_02": {
+    "name": "库特卜尖塔",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 949,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 960,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 961,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 963,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 964,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））；地产持有者：该对象的文化：已解锁革新：石堡",
+        "line": 967,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 969,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 972,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 971,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 974,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 974,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 970,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 968,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_burhs",
+                    "line": 979,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 978,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 977,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，满足以下任一项即可通过本条生效条件：① 当前地产持有者信奉伊斯兰教，或其信仰礼仪具有「伊斯兰综摄主义」赋予的综摄规则；② 当前地块的男爵领本身是该地产持有者所信仰教派的圣地。其他地块的圣地、伯爵领持有者的教派或当地信仰都不能代替。",
+        "line": 984,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 986,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 988,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 988,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "text",
+                        "v": "holy_site_building_trigger",
+                        "line": 990,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "is_holy_site_of",
+                            "v": "scope:holder.faith",
+                            "line": 992,
+                            "op": "="
+                          }
+                        ],
+                        "k": "barony",
+                        "v": "{",
+                        "line": 991,
+                        "op": "="
+                      }
+                    ],
+                    "k": "custom_description",
+                    "v": "{",
+                    "line": 989,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 987,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 985,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1013,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1015,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "qutb_minar_03": {
+    "name": "扩建的伊斯兰之力清真寺",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 1053,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1071,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1072,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 1074,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 1075,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））；地产持有者：该对象的文化：已解锁革新：起重机",
+        "line": 1078,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 1080,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 1083,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 1082,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 1085,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 1085,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1081,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1079,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_cranes",
+                    "line": 1090,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1089,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1088,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））",
+        "line": 1095,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 1097,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 1100,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 1099,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 1102,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 1102,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1098,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1096,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1122,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1124,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "qutb_minar_04": {
+    "name": "阿拉伊尖塔",
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 1162,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1173,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1174,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 1176,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 1177,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））；地产持有者：该对象的文化：已解锁革新：起重机",
+        "line": 1180,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 1182,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 1185,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 1184,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 1187,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 1187,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1183,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1181,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_innovation",
+                    "v": "innovation_cranes",
+                    "line": 1192,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1191,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1190,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异；满足（地产持有者：至少满足一项（信仰所属宗教为伊斯兰教；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：伊斯兰综摄主义））））",
+        "line": 1197,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_muslim_or_holy_site_trigger",
+                "line": 1199,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "is_holy_site_of",
+                        "v": "scope:holder.faith",
+                        "line": 1202,
+                        "op": "="
+                      }
+                    ],
+                    "k": "barony",
+                    "v": "{",
+                    "line": 1201,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "CHARACTER",
+                        "v": "scope:holder",
+                        "line": 1204,
+                        "op": "="
+                      }
+                    ],
+                    "k": "islam_or_syncretic_with_islam_trigger",
+                    "v": "{",
+                    "line": 1204,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1200,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1198,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1912,
+            "trigger": "islam_or_syncretic_with_islam_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4902,
+            "trigger": "tenet_islamic_syncretism:islamic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1223,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1225,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

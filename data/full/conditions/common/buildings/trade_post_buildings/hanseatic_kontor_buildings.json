@@ -1,0 +1,349 @@
+{
+  "hanseatic_kontor_01": {
+    "name": "商馆",
+    "path": "common/buildings/trade_post_buildings/hanseatic_kontor_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 8,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 11,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 10,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 14,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 13,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 9,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 19,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 22,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 21,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 25,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 24,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 20,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "hanseatic_kontor_02": {
+    "name": "商馆 II",
+    "path": "common/buildings/trade_post_buildings/hanseatic_kontor_buildings.txt",
+    "line": 48,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 51,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 54,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 57,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 56,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 60,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 59,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 55,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 65,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 68,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 67,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 71,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 70,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 66,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "hanseatic_kontor_03": {
+    "name": "商馆 III",
+    "path": "common/buildings/trade_post_buildings/hanseatic_kontor_buildings.txt",
+    "line": 95,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 98,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 100,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 103,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 102,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 106,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 105,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 101,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须是联盟成员，且其联盟须带汉萨同盟标记，单有普通贸易联盟成员身份不足。没有贸易站区划时，这个分支不适用。",
+        "line": 111,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 114,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 113,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_hanseatic_league_member_trigger",
+                    "v": "yes",
+                    "line": 117,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 116,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 112,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

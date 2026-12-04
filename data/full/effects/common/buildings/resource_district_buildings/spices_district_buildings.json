@@ -1,0 +1,7167 @@
+{
+  "spice_gardens_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1,
+    "name": "香料园",
+    "costs": [
+      {
+        "line": 23,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 2,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 26,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1804,
+            "key": "minor_spices_output_1"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "minor_spices_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 30,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 29,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 28,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 34,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 33,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 32,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 11,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 14,
+        "key": "is_enabled"
+      },
+      {
+        "line": 18,
+        "key": "show_disabled"
+      },
+      {
+        "line": 20,
+        "key": "can_construct"
+      },
+      {
+        "line": 37,
+        "key": "on_complete"
+      },
+      {
+        "line": 41,
+        "key": "next_building"
+      },
+      {
+        "line": 42,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "spice_gardens_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 53,
+    "name": null,
+    "costs": [
+      {
+        "line": 76,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 54,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 79,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1805,
+            "key": "minor_spices_output_2"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "minor_spices_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 83,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 82,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 81,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 87,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 86,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 85,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 56,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 63,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 67,
+        "key": "is_enabled"
+      },
+      {
+        "line": 71,
+        "key": "show_disabled"
+      },
+      {
+        "line": 73,
+        "key": "can_construct"
+      },
+      {
+        "line": 90,
+        "key": "on_complete"
+      },
+      {
+        "line": 94,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spice_gardens_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 105,
+    "name": null,
+    "costs": [
+      {
+        "line": 128,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 106,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 131,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1806,
+            "key": "minor_spices_output_3"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "minor_spices_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 135,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 134,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 133,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 139,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 138,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 137,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 108,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 115,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 119,
+        "key": "is_enabled"
+      },
+      {
+        "line": 123,
+        "key": "show_disabled"
+      },
+      {
+        "line": 125,
+        "key": "can_construct"
+      },
+      {
+        "line": 142,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "spices_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 156,
+    "name": "香料种植园",
+    "costs": [
+      {
+        "line": 176,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 157,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 179,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 180,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 323,
+            "key": "precious_crops_tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_1_main_resource",
+        "value": 40
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 184,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_1_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 183,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 182,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 188,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_1_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 187,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 186,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 191,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 192,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 193,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 190,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 200,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 198,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 199,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 197,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 160,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 164,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 167,
+        "key": "is_enabled"
+      },
+      {
+        "line": 171,
+        "key": "show_disabled"
+      },
+      {
+        "line": 173,
+        "key": "can_construct"
+      },
+      {
+        "line": 203,
+        "key": "on_complete"
+      },
+      {
+        "line": 207,
+        "key": "next_building"
+      },
+      {
+        "line": 208,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "spices_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 219,
+    "name": null,
+    "costs": [
+      {
+        "line": 234,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 220,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 237,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 238,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 324,
+            "key": "precious_crops_tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_2_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 242,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_2_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 241,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 240,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 246,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_2_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 245,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 244,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 249,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 250,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 251,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 248,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 257,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 255,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 256,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 254,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 222,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 225,
+        "key": "is_enabled"
+      },
+      {
+        "line": 229,
+        "key": "show_disabled"
+      },
+      {
+        "line": 231,
+        "key": "can_construct"
+      },
+      {
+        "line": 260,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 271,
+    "name": null,
+    "costs": [
+      {
+        "line": 288,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 272,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 291,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 292,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 325,
+            "key": "precious_crops_tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_3_main_resource",
+        "value": 80
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 296,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_3_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 295,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 294,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 300,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_3_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 299,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 298,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 303,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 304,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 305,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 302,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 311,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 309,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 310,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 308,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 274,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 279,
+        "key": "is_enabled"
+      },
+      {
+        "line": 283,
+        "key": "show_disabled"
+      },
+      {
+        "line": 285,
+        "key": "can_construct"
+      },
+      {
+        "line": 314,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 325,
+    "name": null,
+    "costs": [
+      {
+        "line": 342,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 326,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 345,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 346,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 326,
+            "key": "precious_crops_tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_4_main_resource",
+        "value": 100
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 350,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_4_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 349,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 348,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 354,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_4_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 353,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 352,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 357,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 358,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 359,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 356,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 365,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 363,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 364,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 362,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 328,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 333,
+        "key": "is_enabled"
+      },
+      {
+        "line": 337,
+        "key": "show_disabled"
+      },
+      {
+        "line": 339,
+        "key": "can_construct"
+      },
+      {
+        "line": 368,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 379,
+    "name": "香料种植园 V",
+    "costs": [
+      {
+        "line": 392,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 380,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 395,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 396,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 327,
+            "key": "precious_crops_tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_5_main_resource",
+        "value": 120
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 400,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_5_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 399,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 398,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 404,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_5_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 403,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 402,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 407,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 408,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 409,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 406,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 415,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 413,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 414,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 412,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 382,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 387,
+        "key": "show_disabled"
+      },
+      {
+        "line": 389,
+        "key": "can_construct"
+      },
+      {
+        "line": 418,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 429,
+    "name": null,
+    "costs": [
+      {
+        "line": 442,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 430,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 445,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 446,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 328,
+            "key": "precious_crops_tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_6_main_resource",
+        "value": 140
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 450,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 387,
+                "key": "luxuries_resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_6_main_income",
+            "value": 1.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 449,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 448,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 454,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 24,
+                "key": "luxuries_resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_6_main_income_tribal",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 453,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 452,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 457,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 458,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 459,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 456,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 465,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 463,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 464,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 462,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 432,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 437,
+        "key": "show_disabled"
+      },
+      {
+        "line": 439,
+        "key": "can_construct"
+      },
+      {
+        "line": 468,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 479,
+    "name": null,
+    "costs": [
+      {
+        "line": 492,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 480,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 495,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 496,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 329,
+            "key": "precious_crops_tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_7_main_resource",
+        "value": 160
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 500,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 388,
+                "key": "luxuries_resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_7_main_income",
+            "value": 1.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 499,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 498,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 504,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 25,
+                "key": "luxuries_resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_7_main_income_tribal",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 503,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 502,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 507,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 508,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 509,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 506,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 515,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 513,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 514,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 512,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 482,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 487,
+        "key": "show_disabled"
+      },
+      {
+        "line": 489,
+        "key": "can_construct"
+      },
+      {
+        "line": 518,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 529,
+    "name": null,
+    "costs": [
+      {
+        "line": 542,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 530,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 545,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 546,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 330,
+            "key": "precious_crops_tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_8_main_resource",
+        "value": 180
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 550,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 389,
+                "key": "luxuries_resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_8_main_income",
+            "value": 1.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 549,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 548,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 554,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 26,
+                "key": "luxuries_resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_8_main_income_tribal",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 553,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 552,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 557,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 558,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 559,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 556,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 565,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 563,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 564,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 562,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 532,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 537,
+        "key": "show_disabled"
+      },
+      {
+        "line": 539,
+        "key": "can_construct"
+      },
+      {
+        "line": 568,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 579,
+    "name": null,
+    "costs": [
+      {
+        "line": 592,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 580,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 595,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 596,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 331,
+            "key": "precious_crops_tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_9_main_resource",
+        "value": 200
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 600,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 390,
+                "key": "luxuries_resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_9_main_income",
+            "value": 1.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 599,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 598,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 604,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 27,
+                "key": "luxuries_resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_9_main_income_tribal",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 603,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 602,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 607,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 608,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 609,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 606,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 615,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 613,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 614,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 612,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 582,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 587,
+        "key": "show_disabled"
+      },
+      {
+        "line": 589,
+        "key": "can_construct"
+      },
+      {
+        "line": 618,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spices_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 629,
+    "name": "香料种植园 X",
+    "costs": [
+      {
+        "line": 642,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 630,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 645,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 646,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 332,
+            "key": "precious_crops_tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_spices_production_add",
+        "raw": "precious_crops_tier_10_main_resource",
+        "value": 240
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 650,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 391,
+                "key": "luxuries_resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_10_main_income",
+            "value": 2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 649,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 648,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 654,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 28,
+                "key": "luxuries_resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_10_main_income_tribal",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 653,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 652,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 657,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 658,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 659,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 656,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 667,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 665,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 666,
+            "k": "trade_good_spices_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 664,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 632,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 637,
+        "key": "show_disabled"
+      },
+      {
+        "line": 639,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "spice_apothecary_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 681,
+    "name": "香料药剂坊",
+    "costs": [
+      {
+        "line": 695,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 682,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 699,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1809,
+                "key": "spice_apothecary_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 698,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 697,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 703,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 478,
+                "key": "spice_apothecary_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 702,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 701,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 711,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1814,
+                "key": "medicaments_output_from_spices_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_spices_per_level",
+            "value": 10
+          },
+          {
+            "line": 715,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 714,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1815,
+                "key": "monthly_tax_per_medicament_from_spices_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level",
+            "value": 0.05
+          },
+          {
+            "line": 719,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 718,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 483,
+                "key": "monthly_tax_per_medicament_from_spices_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 706,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 707,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 708,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 708,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 684,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 687,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 690,
+        "key": "show_disabled"
+      },
+      {
+        "line": 692,
+        "key": "can_construct"
+      },
+      {
+        "line": 724,
+        "key": "on_complete"
+      },
+      {
+        "line": 728,
+        "key": "next_building"
+      },
+      {
+        "line": 730,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "spice_apothecary_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 743,
+    "name": null,
+    "costs": [
+      {
+        "line": 759,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 744,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 763,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1810,
+                "key": "spice_apothecary_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 762,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 761,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 767,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 479,
+                "key": "spice_apothecary_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 766,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 765,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 777,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1814,
+                "key": "medicaments_output_from_spices_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_spices_per_level",
+            "value": 10
+          },
+          {
+            "line": 781,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 780,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1815,
+                "key": "monthly_tax_per_medicament_from_spices_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level",
+            "value": 0.05
+          },
+          {
+            "line": 785,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 784,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 483,
+                "key": "monthly_tax_per_medicament_from_spices_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 770,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 771,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 772,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 774,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 774,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 772,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 746,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 747,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 751,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 754,
+        "key": "show_disabled"
+      },
+      {
+        "line": 756,
+        "key": "can_construct"
+      },
+      {
+        "line": 790,
+        "key": "on_complete"
+      },
+      {
+        "line": 794,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spice_apothecary_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 808,
+    "name": null,
+    "costs": [
+      {
+        "line": 824,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 809,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 828,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1811,
+                "key": "spice_apothecary_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 827,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 826,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 832,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 480,
+                "key": "spice_apothecary_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 831,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 830,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 842,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1814,
+                "key": "medicaments_output_from_spices_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_spices_per_level",
+            "value": 10
+          },
+          {
+            "line": 846,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 845,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1815,
+                "key": "monthly_tax_per_medicament_from_spices_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level",
+            "value": 0.05
+          },
+          {
+            "line": 850,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 849,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 483,
+                "key": "monthly_tax_per_medicament_from_spices_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 835,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 836,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 837,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 839,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 839,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 837,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 811,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 812,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 816,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 819,
+        "key": "show_disabled"
+      },
+      {
+        "line": 821,
+        "key": "can_construct"
+      },
+      {
+        "line": 855,
+        "key": "on_complete"
+      },
+      {
+        "line": 859,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spice_apothecary_4": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 873,
+    "name": null,
+    "costs": [
+      {
+        "line": 889,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 874,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 893,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1812,
+                "key": "spice_apothecary_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 892,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 891,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 897,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 481,
+                "key": "spice_apothecary_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 896,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 895,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 907,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1814,
+                "key": "medicaments_output_from_spices_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_spices_per_level",
+            "value": 10
+          },
+          {
+            "line": 911,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 910,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1815,
+                "key": "monthly_tax_per_medicament_from_spices_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level",
+            "value": 0.05
+          },
+          {
+            "line": 915,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 914,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 483,
+                "key": "monthly_tax_per_medicament_from_spices_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 900,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 901,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 902,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 904,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 904,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 902,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 876,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 877,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 881,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 884,
+        "key": "show_disabled"
+      },
+      {
+        "line": 886,
+        "key": "can_construct"
+      },
+      {
+        "line": 920,
+        "key": "on_complete"
+      },
+      {
+        "line": 924,
+        "key": "next_building"
+      }
+    ]
+  },
+  "spice_apothecary_5": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 938,
+    "name": "香料药剂坊 V",
+    "costs": [
+      {
+        "line": 954,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 939,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 958,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1813,
+                "key": "spice_apothecary_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 957,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 956,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 962,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 482,
+                "key": "spice_apothecary_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "spice_apothecary_income_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 961,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 960,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 972,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1814,
+                "key": "medicaments_output_from_spices_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_spices_per_level",
+            "value": 10
+          },
+          {
+            "line": 976,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 975,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1815,
+                "key": "monthly_tax_per_medicament_from_spices_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level",
+            "value": 0.05
+          },
+          {
+            "line": 980,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 979,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 483,
+                "key": "monthly_tax_per_medicament_from_spices_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_spices_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 965,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 966,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 967,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 969,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 969,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 967,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 941,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 942,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 946,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 949,
+        "key": "show_disabled"
+      },
+      {
+        "line": 951,
+        "key": "can_construct"
+      },
+      {
+        "line": 985,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "compound_powder_grinder_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1001,
+    "name": "复合香料粉研磨坊",
+    "costs": [
+      {
+        "line": 1013,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1003,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1015,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 71,
+            "key": "low_prosperity_tier_1"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "low_prosperity_tier_1",
+        "value": 0.01
+      },
+      {
+        "line": 1016,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1818,
+            "key": "compound_powder_grinder_spices_mult_tier_1"
+          }
+        ],
+        "key": "trade_good_spices_production_mult",
+        "raw": "compound_powder_grinder_spices_mult_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 1019,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 186,
+            "key": "low_buy_price_reduction_tier_1"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "low_buy_price_reduction_tier_1",
+        "value": -0.01
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1004,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1005,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1008,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1010,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1011,
+        "key": "can_construct"
+      },
+      {
+        "line": 1021,
+        "key": "on_complete"
+      },
+      {
+        "line": 1023,
+        "key": "next_building"
+      },
+      {
+        "line": 1024,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "compound_powder_grinder_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1035,
+    "name": null,
+    "costs": [
+      {
+        "line": 1047,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1037,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1049,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 72,
+            "key": "low_prosperity_tier_2"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "low_prosperity_tier_2",
+        "value": 0.02
+      },
+      {
+        "line": 1050,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1819,
+            "key": "compound_powder_grinder_spices_mult_tier_2"
+          }
+        ],
+        "key": "trade_good_spices_production_mult",
+        "raw": "compound_powder_grinder_spices_mult_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 1053,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 187,
+            "key": "low_buy_price_reduction_tier_2"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "low_buy_price_reduction_tier_2",
+        "value": -0.0125
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1038,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1039,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1042,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1044,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1045,
+        "key": "can_construct"
+      },
+      {
+        "line": 1055,
+        "key": "on_complete"
+      },
+      {
+        "line": 1057,
+        "key": "next_building"
+      }
+    ]
+  },
+  "compound_powder_grinder_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1068,
+    "name": null,
+    "costs": [
+      {
+        "line": 1080,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1070,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1082,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 73,
+            "key": "low_prosperity_tier_3"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "low_prosperity_tier_3",
+        "value": 0.03
+      },
+      {
+        "line": 1083,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1820,
+            "key": "compound_powder_grinder_spices_mult_tier_3"
+          }
+        ],
+        "key": "trade_good_spices_production_mult",
+        "raw": "compound_powder_grinder_spices_mult_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 1086,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 188,
+            "key": "low_buy_price_reduction_tier_3"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "low_buy_price_reduction_tier_3",
+        "value": -0.015
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1071,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1072,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1075,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1077,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1078,
+        "key": "can_construct"
+      },
+      {
+        "line": 1088,
+        "key": "on_complete"
+      },
+      {
+        "line": 1090,
+        "key": "next_building"
+      }
+    ]
+  },
+  "compound_powder_grinder_4": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1101,
+    "name": null,
+    "costs": [
+      {
+        "line": 1113,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1103,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1115,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 74,
+            "key": "low_prosperity_tier_4"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "low_prosperity_tier_4",
+        "value": 0.04
+      },
+      {
+        "line": 1116,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1821,
+            "key": "compound_powder_grinder_spices_mult_tier_4"
+          }
+        ],
+        "key": "trade_good_spices_production_mult",
+        "raw": "compound_powder_grinder_spices_mult_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 1119,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 189,
+            "key": "low_buy_price_reduction_tier_4"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "low_buy_price_reduction_tier_4",
+        "value": -0.0175
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1104,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1105,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1108,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1110,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1111,
+        "key": "can_construct"
+      },
+      {
+        "line": 1121,
+        "key": "on_complete"
+      },
+      {
+        "line": 1123,
+        "key": "next_building"
+      }
+    ]
+  },
+  "compound_powder_grinder_5": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1134,
+    "name": "复合香料粉研磨坊 V",
+    "costs": [
+      {
+        "line": 1146,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1136,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1148,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 75,
+            "key": "low_prosperity_tier_5"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "low_prosperity_tier_5",
+        "value": 0.05
+      },
+      {
+        "line": 1149,
+        "resolution": "scalar-alias",
+        "name": "香料生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1822,
+            "key": "compound_powder_grinder_spices_mult_tier_5"
+          }
+        ],
+        "key": "trade_good_spices_production_mult",
+        "raw": "compound_powder_grinder_spices_mult_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 1152,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 190,
+            "key": "low_buy_price_reduction_tier_5"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "low_buy_price_reduction_tier_5",
+        "value": -0.02
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1137,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1138,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1141,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1143,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1144,
+        "key": "can_construct"
+      },
+      {
+        "line": 1154,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "comfit_maker_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1166,
+    "name": "糖衣果仁作坊",
+    "costs": [
+      {
+        "line": 1178,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1168,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1181,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1825,
+                "key": "comfit_maker_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1180,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1179,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1185,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 484,
+                "key": "comfit_maker_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1184,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1183,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1192,
+            "resolution": "scalar-alias",
+            "name": "香料生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1830,
+                "key": "comfit_maker_spices_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_production_mult",
+            "raw": "comfit_maker_spices_mult_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1195,
+            "resolution": "scalar-alias",
+            "name": "香料购买价格",
+            "scope": "market_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1831,
+                "key": "comfit_maker_spices_buy_price_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_buy_price_mult",
+            "raw": "comfit_maker_spices_buy_price_mult_per_sugar_need",
+            "value": -0.004
+          }
+        ],
+        "line": 1187,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1188,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1189,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1189,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1169,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1170,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1173,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1175,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1176,
+        "key": "can_construct"
+      },
+      {
+        "line": 1199,
+        "key": "on_complete"
+      },
+      {
+        "line": 1201,
+        "key": "next_building"
+      },
+      {
+        "line": 1202,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "comfit_maker_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1215,
+    "name": null,
+    "costs": [
+      {
+        "line": 1227,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1217,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1230,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1826,
+                "key": "comfit_maker_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1229,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1228,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1234,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 485,
+                "key": "comfit_maker_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1233,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1232,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1243,
+            "resolution": "scalar-alias",
+            "name": "香料生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1830,
+                "key": "comfit_maker_spices_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_production_mult",
+            "raw": "comfit_maker_spices_mult_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1246,
+            "resolution": "scalar-alias",
+            "name": "香料购买价格",
+            "scope": "market_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1831,
+                "key": "comfit_maker_spices_buy_price_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_buy_price_mult",
+            "raw": "comfit_maker_spices_buy_price_mult_per_sugar_need",
+            "value": -0.004
+          }
+        ],
+        "line": 1236,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1237,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1238,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1240,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1240,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1238,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1218,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1219,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1222,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1224,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1225,
+        "key": "can_construct"
+      },
+      {
+        "line": 1250,
+        "key": "on_complete"
+      },
+      {
+        "line": 1252,
+        "key": "next_building"
+      }
+    ]
+  },
+  "comfit_maker_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1265,
+    "name": null,
+    "costs": [
+      {
+        "line": 1277,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1267,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1280,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1827,
+                "key": "comfit_maker_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1279,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1278,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1284,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 486,
+                "key": "comfit_maker_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1283,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1282,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1293,
+            "resolution": "scalar-alias",
+            "name": "香料生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1830,
+                "key": "comfit_maker_spices_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_production_mult",
+            "raw": "comfit_maker_spices_mult_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1296,
+            "resolution": "scalar-alias",
+            "name": "香料购买价格",
+            "scope": "market_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1831,
+                "key": "comfit_maker_spices_buy_price_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_buy_price_mult",
+            "raw": "comfit_maker_spices_buy_price_mult_per_sugar_need",
+            "value": -0.004
+          }
+        ],
+        "line": 1286,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1287,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1288,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1290,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1290,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1288,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1268,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1269,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1272,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1274,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1275,
+        "key": "can_construct"
+      },
+      {
+        "line": 1300,
+        "key": "on_complete"
+      },
+      {
+        "line": 1302,
+        "key": "next_building"
+      }
+    ]
+  },
+  "comfit_maker_4": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1315,
+    "name": null,
+    "costs": [
+      {
+        "line": 1327,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1317,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1330,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1828,
+                "key": "comfit_maker_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1329,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1328,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1334,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 487,
+                "key": "comfit_maker_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1333,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1332,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1343,
+            "resolution": "scalar-alias",
+            "name": "香料生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1830,
+                "key": "comfit_maker_spices_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_production_mult",
+            "raw": "comfit_maker_spices_mult_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1346,
+            "resolution": "scalar-alias",
+            "name": "香料购买价格",
+            "scope": "market_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1831,
+                "key": "comfit_maker_spices_buy_price_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_buy_price_mult",
+            "raw": "comfit_maker_spices_buy_price_mult_per_sugar_need",
+            "value": -0.004
+          }
+        ],
+        "line": 1336,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1337,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1338,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1340,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1340,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1338,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1318,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1319,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1322,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1324,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1325,
+        "key": "can_construct"
+      },
+      {
+        "line": 1350,
+        "key": "on_complete"
+      },
+      {
+        "line": 1352,
+        "key": "next_building"
+      }
+    ]
+  },
+  "comfit_maker_5": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1365,
+    "name": "糖衣果仁作坊 V",
+    "costs": [
+      {
+        "line": 1377,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1367,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1380,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1829,
+                "key": "comfit_maker_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1379,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1378,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1384,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 488,
+                "key": "comfit_maker_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "comfit_maker_income_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1383,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1382,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1393,
+            "resolution": "scalar-alias",
+            "name": "香料生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1830,
+                "key": "comfit_maker_spices_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_production_mult",
+            "raw": "comfit_maker_spices_mult_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1396,
+            "resolution": "scalar-alias",
+            "name": "香料购买价格",
+            "scope": "market_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1831,
+                "key": "comfit_maker_spices_buy_price_mult_per_sugar_need"
+              }
+            ],
+            "key": "trade_good_spices_buy_price_mult",
+            "raw": "comfit_maker_spices_buy_price_mult_per_sugar_need",
+            "value": -0.004
+          }
+        ],
+        "line": 1386,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1387,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1388,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1390,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1390,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1388,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1368,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1369,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1372,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1374,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1375,
+        "key": "can_construct"
+      },
+      {
+        "line": 1400,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "garbler_office_1": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1414,
+    "name": "香料筛选所",
+    "costs": [
+      {
+        "line": 1426,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1416,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1436,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1840,
+            "key": "garbler_office_spices_buy_price_mult_tier_1"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "garbler_office_spices_buy_price_mult_tier_1",
+        "value": -0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1429,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1834,
+                "key": "garbler_office_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1428,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1427,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1433,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 489,
+                "key": "garbler_office_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1432,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1431,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1444,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1443,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1839,
+                "key": "garbler_office_artisan_tax_per_spices_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need",
+            "value": 0.05
+          },
+          {
+            "line": 1448,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1447,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 494,
+                "key": "garbler_office_artisan_tax_per_spices_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1438,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 1439,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1440,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1440,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1417,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1418,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1421,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1423,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1424,
+        "key": "can_construct"
+      },
+      {
+        "line": 1452,
+        "key": "on_complete"
+      },
+      {
+        "line": 1454,
+        "key": "next_building"
+      },
+      {
+        "line": 1455,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "garbler_office_2": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1466,
+    "name": null,
+    "costs": [
+      {
+        "line": 1478,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1468,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1488,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1841,
+            "key": "garbler_office_spices_buy_price_mult_tier_2"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "garbler_office_spices_buy_price_mult_tier_2",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1481,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1835,
+                "key": "garbler_office_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1480,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1479,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1485,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 490,
+                "key": "garbler_office_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1484,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1483,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1498,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1497,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1839,
+                "key": "garbler_office_artisan_tax_per_spices_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need",
+            "value": 0.05
+          },
+          {
+            "line": 1502,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1501,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 494,
+                "key": "garbler_office_artisan_tax_per_spices_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1490,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 1491,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1492,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1494,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 1494,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1492,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1469,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1470,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1473,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1475,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1476,
+        "key": "can_construct"
+      },
+      {
+        "line": 1506,
+        "key": "on_complete"
+      },
+      {
+        "line": 1508,
+        "key": "next_building"
+      }
+    ]
+  },
+  "garbler_office_3": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1519,
+    "name": null,
+    "costs": [
+      {
+        "line": 1531,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1521,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1541,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1842,
+            "key": "garbler_office_spices_buy_price_mult_tier_3"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "garbler_office_spices_buy_price_mult_tier_3",
+        "value": -0.03
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1534,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1836,
+                "key": "garbler_office_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1533,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1532,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1538,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 491,
+                "key": "garbler_office_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1537,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1536,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1551,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1550,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1839,
+                "key": "garbler_office_artisan_tax_per_spices_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need",
+            "value": 0.05
+          },
+          {
+            "line": 1555,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1554,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 494,
+                "key": "garbler_office_artisan_tax_per_spices_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1543,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 1544,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1545,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1547,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 1547,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1545,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1522,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1523,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1526,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1528,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1529,
+        "key": "can_construct"
+      },
+      {
+        "line": 1559,
+        "key": "on_complete"
+      },
+      {
+        "line": 1561,
+        "key": "next_building"
+      }
+    ]
+  },
+  "garbler_office_4": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1572,
+    "name": null,
+    "costs": [
+      {
+        "line": 1584,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1574,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1594,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1843,
+            "key": "garbler_office_spices_buy_price_mult_tier_4"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "garbler_office_spices_buy_price_mult_tier_4",
+        "value": -0.04
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1587,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1837,
+                "key": "garbler_office_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1586,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1585,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1591,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 492,
+                "key": "garbler_office_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1590,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1589,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1604,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1603,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1839,
+                "key": "garbler_office_artisan_tax_per_spices_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need",
+            "value": 0.05
+          },
+          {
+            "line": 1608,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1607,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 494,
+                "key": "garbler_office_artisan_tax_per_spices_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1596,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 1597,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1598,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1600,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 1600,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1598,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1575,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1576,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1579,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1581,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1582,
+        "key": "can_construct"
+      },
+      {
+        "line": 1612,
+        "key": "on_complete"
+      },
+      {
+        "line": 1614,
+        "key": "next_building"
+      }
+    ]
+  },
+  "garbler_office_5": {
+    "path": "common/buildings/resource_district_buildings/spices_district_buildings.txt",
+    "line": 1625,
+    "name": "香料筛选所 V",
+    "costs": [
+      {
+        "line": 1637,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1627,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1647,
+        "resolution": "scalar-alias",
+        "name": "香料购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1844,
+            "key": "garbler_office_spices_buy_price_mult_tier_5"
+          }
+        ],
+        "key": "trade_good_spices_buy_price_mult",
+        "raw": "garbler_office_spices_buy_price_mult_tier_5",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1640,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1838,
+                "key": "garbler_office_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1639,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1638,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1644,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 493,
+                "key": "garbler_office_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_income_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1643,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1642,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1657,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1656,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1839,
+                "key": "garbler_office_artisan_tax_per_spices_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need",
+            "value": 0.05
+          },
+          {
+            "line": 1661,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1660,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 494,
+                "key": "garbler_office_artisan_tax_per_spices_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "garbler_office_artisan_tax_per_spices_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1649,
+        "tests": [
+          {
+            "v": "trade_good_spices",
+            "l": 1650,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1651,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1653,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "香料"
+        ],
+        "times": {
+          "line": 1653,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_spices"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1651,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1628,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1629,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1632,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1634,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1635,
+        "key": "can_construct"
+      },
+      {
+        "line": 1665,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

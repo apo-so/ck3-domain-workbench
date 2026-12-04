@@ -1,0 +1,2118 @@
+{
+  "incense_harvester_1": {
+    "name": "熏香采集者",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为熏香；不满足（已建有该建筑等级或更高等级：熏香种植园）",
+        "line": 4,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_incense",
+                "line": 5,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 5,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "incense_resource_building_1",
+                "line": 7,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 6,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 18,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_harvester_2": {
+    "name": "熏香采集者 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 53,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为熏香；不满足（已建有该建筑等级或更高等级：熏香种植园）",
+        "line": 56,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_incense",
+                "line": 57,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 57,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "incense_resource_building_1",
+                "line": 59,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 58,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：工匠条例）",
+        "line": 63,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_early_medieval_trigger",
+            "v": "yes",
+            "line": 64,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 603,
+            "trigger": "building_artisanal_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 71,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_harvester_3": {
+    "name": "熏香采集者 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 105,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为熏香；不满足（已建有该建筑等级或更高等级：熏香种植园）",
+        "line": 108,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_incense",
+                "line": 109,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 109,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "incense_resource_building_1",
+                "line": 111,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 110,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 115,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_high_medieval_trigger",
+            "v": "yes",
+            "line": 116,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 606,
+            "trigger": "building_artisanal_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 123,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_1": {
+    "name": "熏香种植园",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 156,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为熏香",
+        "line": 160,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_incense",
+                "line": 161,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 161,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 171,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_2": {
+    "name": "熏香种植园 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 219,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 233,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_3": {
+    "name": "熏香种植园 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 296,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：工匠条例）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 303,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_early_medieval_trigger",
+            "v": "yes",
+            "line": 304,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 305,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 603,
+            "trigger": "building_artisanal_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 312,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_4": {
+    "name": "熏香种植园 IV",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 375,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：工匠条例）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 382,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_early_medieval_trigger",
+            "v": "yes",
+            "line": 383,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 384,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 603,
+            "trigger": "building_artisanal_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 391,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_5": {
+    "name": "熏香种植园 V",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 454,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 461,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_high_medieval_trigger",
+            "v": "yes",
+            "line": 462,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 463,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 606,
+            "trigger": "building_artisanal_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 470,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_6": {
+    "name": "熏香种植园 VI",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 533,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 540,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_high_medieval_trigger",
+            "v": "yes",
+            "line": 541,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 542,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 606,
+            "trigger": "building_artisanal_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 549,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_7": {
+    "name": "熏香种植园 VII",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 612,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 619,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_late_medieval_trigger",
+            "v": "yes",
+            "line": 620,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 621,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 609,
+            "trigger": "building_artisanal_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 628,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_8": {
+    "name": "熏香种植园 VIII",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 691,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 698,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_late_medieval_trigger",
+            "v": "yes",
+            "line": 699,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 700,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 609,
+            "trigger": "building_artisanal_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 707,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_9": {
+    "name": "熏香种植园 IX",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 770,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 777,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_late_medieval_trigger",
+            "v": "yes",
+            "line": 778,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 779,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 609,
+            "trigger": "building_artisanal_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 786,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_resource_building_10": {
+    "name": "熏香种植园 X",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 849,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 856,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_artisanal_late_medieval_trigger",
+            "v": "yes",
+            "line": 857,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 858,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 609,
+            "trigger": "building_artisanal_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 865,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "compound_perfumery_1": {
+    "name": "复方香水作坊",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 927,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 930,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 931,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 935,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "compound_perfumery_2": {
+    "name": "复方香水作坊 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 975,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 978,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 979,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 980,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 984,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "compound_perfumery_3": {
+    "name": "复方香水作坊 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1025,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1028,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1029,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1030,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1034,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "compound_perfumery_4": {
+    "name": "复方香水作坊 IV",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1075,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1078,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1079,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1080,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1084,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "compound_perfumery_5": {
+    "name": "复方香水作坊 V",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1125,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1128,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1129,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1130,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1134,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_warehouse_1": {
+    "name": "分拣包装仓库",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1174,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1177,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1178,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1182,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_warehouse_2": {
+    "name": "分拣包装仓库 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1212,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1215,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1216,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1217,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1221,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_warehouse_3": {
+    "name": "分拣包装仓库 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1250,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1253,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1254,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1255,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1259,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_warehouse_4": {
+    "name": "分拣包装仓库 IV",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1288,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1291,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1292,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1293,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1297,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_warehouse_5": {
+    "name": "分拣包装仓库 V",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1326,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1329,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1330,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1331,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1335,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_distillation_workshop_1": {
+    "name": "蒸馏作坊",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1363,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1366,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1367,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1368,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1372,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_distillation_workshop_2": {
+    "name": "蒸馏作坊 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1432,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1435,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1436,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1437,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1441,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_distillation_workshop_3": {
+    "name": "蒸馏作坊 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1504,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1507,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1508,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1509,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1513,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_distillation_workshop_4": {
+    "name": "蒸馏作坊 IV",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1576,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1579,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1580,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1581,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1585,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_distillation_workshop_5": {
+    "name": "蒸馏作坊 V",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1648,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1651,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1652,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1653,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1657,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cosmetic_shop_1": {
+    "name": "化妆品店",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1719,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1722,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1723,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1724,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1728,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cosmetic_shop_2": {
+    "name": "化妆品店 II",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1762,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1765,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1766,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1767,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1771,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cosmetic_shop_3": {
+    "name": "化妆品店 III",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1806,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1809,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1810,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1811,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1815,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cosmetic_shop_4": {
+    "name": "化妆品店 IV",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1850,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1853,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1854,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1855,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1859,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cosmetic_shop_5": {
+    "name": "化妆品店 V",
+    "path": "common/buildings/resource_district_buildings/incense_district_buildings.txt",
+    "line": 1894,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1897,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1898,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1899,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1903,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

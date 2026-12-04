@@ -1,0 +1,1244 @@
+{
+  "legendary_shrine": {
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 5,
+    "name": "传奇神龛",
+    "costs": [
+      {
+        "line": 46,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      },
+      {
+        "line": 47,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "piety",
+        "raw": "1000",
+        "currency": "piety",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 7,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 51,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 55,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 56,
+        "resolution": "literal",
+        "name": "控制力基准值",
+        "scope": "county_modifier",
+        "key": "control_baseline_add",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 57,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2561,
+            "key": "building_minor_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2551,
+            "key": "building_minor_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_minor_popular_opinion_gain",
+        "value": 6
+      },
+      {
+        "line": 61,
+        "resolution": "literal",
+        "name": "每级奉献等级使宗教税",
+        "scope": "province_modifier",
+        "key": "religious_tax_per_piety_level",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 62,
+        "resolution": "literal",
+        "name": "每奉献等级使驻扎兵士伤害",
+        "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult_per_piety_level",
+        "raw": "0.02",
+        "value": 0.02
+      }
+    ],
+    "extra": [],
+    "warnings": [
+      "Unclassified top-level fields preserved: 5"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 12,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_steppe_shrine_01_a_mesh\"",
+            "l": 13,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 11,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 17,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_building_christian_shrine_01_mesh\"",
+            "l": 18,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"catholic_gfx\"",
+                "l": 19,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "\"jewish_gfx\"",
+                "l": 19,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 19,
+            "k": "graphical_faiths",
+            "o": "="
+          }
+        ],
+        "l": 16,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 23,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_islamic_shrine_01_a_mesh\"",
+            "l": 24,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"islamic_gfx\"",
+                "l": 25,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 25,
+            "k": "graphical_faiths",
+            "o": "="
+          }
+        ],
+        "l": 22,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 29,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_building_norse_shrine_01_a_mesh\"",
+            "l": 30,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "norse_building_gfx",
+                "l": 31,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 31,
+            "k": "graphical_cultures",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "pagan_gfx",
+                "l": 32,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 32,
+            "k": "graphical_faiths",
+            "o": "="
+          }
+        ],
+        "l": 28,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 36,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_dharmic_shrine_01_a_mesh\"",
+            "l": 37,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "dharmic_gfx",
+                "l": 38,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 38,
+            "k": "graphical_faiths",
+            "o": "="
+          }
+        ],
+        "l": 35,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 9,
+        "key": "type_icon"
+      },
+      {
+        "line": 41,
+        "key": "is_enabled"
+      },
+      {
+        "line": 79,
+        "key": "on_complete"
+      },
+      {
+        "line": 103,
+        "key": "flag"
+      }
+    ]
+  },
+  "legendary_palace": {
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 106,
+    "name": "传奇宫殿",
+    "costs": [
+      {
+        "line": 134,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "gold",
+        "raw": "1500",
+        "currency": "gold",
+        "value": 1500
+      }
+    ],
+    "days": {
+      "line": 108,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 138,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 142,
+        "resolution": "scalar-alias",
+        "name": "纺织品出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_textiles_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 184,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 177,
+        "tests": [
+          {
+            "v": "trade_good_textiles",
+            "l": 178,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 179,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 180,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织品"
+        ],
+        "times": {
+          "line": 180,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_textiles"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 179,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 3"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 113,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_western_palace_01_a_mesh\"",
+            "l": 114,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 112,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 118,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_islamic_palace_01_a_mesh\"",
+            "l": 119,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"islamic_gfx\"",
+                "l": 120,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 120,
+            "k": "graphical_faiths",
+            "o": "="
+          }
+        ],
+        "l": 117,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 124,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_india_palace_01_a_mesh\"",
+            "l": 125,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"graphical_india\"",
+                "l": 126,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 126,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 123,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 110,
+        "key": "type_icon"
+      },
+      {
+        "line": 129,
+        "key": "is_enabled"
+      },
+      {
+        "line": 153,
+        "key": "on_complete"
+      },
+      {
+        "line": 189,
+        "key": "flag"
+      }
+    ]
+  },
+  "legendary_statue": {
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 192,
+    "name": "传奇雕像",
+    "costs": [
+      {
+        "line": 220,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      },
+      {
+        "line": 221,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "prestige",
+        "raw": "1000",
+        "currency": "prestige",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 194,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 225,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2564,
+            "key": "building_considerable_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2554,
+            "key": "building_considerable_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_considerable_popular_opinion_gain",
+        "value": 15
+      },
+      {
+        "line": 226,
+        "resolution": "literal",
+        "name": "控制力基准值",
+        "scope": "county_modifier",
+        "key": "control_baseline_add",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 230,
+        "resolution": "literal",
+        "name": "驻扎兵士伤害",
+        "scope": "province_modifier",
+        "key": "stationed_maa_damage_add",
+        "raw": "20",
+        "value": 20
+      },
+      {
+        "line": 231,
+        "resolution": "literal",
+        "name": "驻扎兵士伤害",
+        "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "0.1",
+        "value": 0.1
+      }
+    ],
+    "extra": [],
+    "warnings": [
+      "Unclassified top-level fields preserved: 3"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 199,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_western_hero_01_mesh\"",
+            "l": 200,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 198,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 204,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_heroes_pillar_india_01_a_mesh\"",
+            "l": 205,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"graphical_india\"",
+                "l": 206,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 206,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 203,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 210,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_mediterranean_monument_01_a_mesh\"",
+            "l": 211,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"graphical_mediterranean\"",
+                "l": 212,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 212,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 209,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 196,
+        "key": "type_icon"
+      },
+      {
+        "line": 215,
+        "key": "is_enabled"
+      },
+      {
+        "line": 247,
+        "key": "on_complete"
+      },
+      {
+        "line": 264,
+        "key": "flag"
+      }
+    ]
+  },
+  "legendary_watchtower": {
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 267,
+    "name": "传奇瞭望塔",
+    "costs": [
+      {
+        "line": 291,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      },
+      {
+        "line": 292,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "prestige",
+        "raw": "1000",
+        "currency": "prestige",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 269,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 296,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 297,
+        "resolution": "literal",
+        "name": "补给上限",
+        "scope": "county_modifier",
+        "key": "supply_limit",
+        "raw": "2000",
+        "value": 2000
+      },
+      {
+        "line": 298,
+        "resolution": "literal",
+        "name": "敌对劫掠时间",
+        "scope": "county_modifier",
+        "key": "hostile_raid_time",
+        "raw": "0.35",
+        "value": 0.35
+      },
+      {
+        "line": 302,
+        "resolution": "literal",
+        "name": "驻扎兵士坚韧",
+        "scope": "province_modifier",
+        "key": "stationed_maa_toughness_add",
+        "raw": "10",
+        "value": 10
+      },
+      {
+        "line": 303,
+        "resolution": "literal",
+        "name": "驻扎兵士坚韧",
+        "scope": "province_modifier",
+        "key": "stationed_maa_toughness_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 304,
+        "resolution": "literal",
+        "name": "驻扎兵士伤害",
+        "scope": "province_modifier",
+        "key": "stationed_maa_damage_add",
+        "raw": "10",
+        "value": 10
+      },
+      {
+        "line": 305,
+        "resolution": "literal",
+        "name": "驻扎兵士伤害",
+        "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 306,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 307,
+        "resolution": "literal",
+        "name": "守军规模",
+        "scope": "province_modifier",
+        "key": "garrison_size",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 308,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "province_modifier",
+        "key": "travel_danger",
+        "raw": "-25",
+        "value": -25
+      },
+      {
+        "line": 312,
+        "resolution": "scalar-alias",
+        "name": "铁出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_iron_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 354,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 14,
+                "key": "special_building_need_prosperity"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity",
+            "value": 0.02
+          }
+        ],
+        "line": 347,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 348,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 349,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 350,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": {
+          "line": 350,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 349,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 274,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_western_watchtower_01_a_mesh\"",
+            "l": 275,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 273,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 271,
+        "key": "type_icon"
+      },
+      {
+        "line": 278,
+        "key": "can_construct"
+      },
+      {
+        "line": 286,
+        "key": "is_enabled"
+      },
+      {
+        "line": 323,
+        "key": "on_complete"
+      },
+      {
+        "line": 359,
+        "key": "flag"
+      }
+    ]
+  },
+  "legendary_hunting_lodge": {
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 362,
+    "name": "传奇狩猎馆舍",
+    "costs": [
+      {
+        "line": 391,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      },
+      {
+        "line": 392,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "prestige",
+        "raw": "1000",
+        "currency": "prestige",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 364,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 398,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "lifestyle_hunter_xp_gain_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 402,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.2",
+        "value": 0.2
+      }
+    ],
+    "extra": [],
+    "warnings": [
+      "Unclassified top-level fields preserved: 3"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 369,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_desert_hunting_lodge_01_a_mesh\"",
+            "l": 370,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 368,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 374,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_hunting_lodge_01_a_mesh\"",
+            "l": 375,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 376,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 376,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 376,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 373,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 380,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"fp4_legendary_building_norse_meadhall_01_a_mesh\"",
+            "l": 381,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "norse_building_gfx",
+                "l": 382,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 382,
+            "k": "graphical_cultures",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 383,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 383,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 379,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 366,
+        "key": "type_icon"
+      },
+      {
+        "line": 386,
+        "key": "is_enabled"
+      },
+      {
+        "line": 395,
+        "key": "effect_desc"
+      },
+      {
+        "line": 414,
+        "key": "on_complete"
+      },
+      {
+        "line": 440,
+        "key": "flag"
+      }
+    ]
+  }
+}

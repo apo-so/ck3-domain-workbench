@@ -1,0 +1,3770 @@
+{
+  "minor_grain_farms_1": {
+    "name": "小型麦田",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 11,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麦；不满足（已建有该建筑等级或更高等级：麦田）",
+        "line": 14,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_grain",
+                "line": 15,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 15,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "grain_resource_building_1",
+                "line": 17,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 16,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：轮作",
+        "line": 20,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_crop_rotation",
+                "line": 21,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 21,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 25,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "minor_grain_farms_2": {
+    "name": "小型麦田 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 54,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麦；不满足（已建有该建筑等级或更高等级：麦田）",
+        "line": 57,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_grain",
+                "line": 58,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 58,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "grain_resource_building_1",
+                "line": 60,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 59,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）",
+        "line": 63,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 64,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 68,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "minor_grain_farms_3": {
+    "name": "小型麦田 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 96,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麦；不满足（已建有该建筑等级或更高等级：麦田）",
+        "line": 99,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_grain",
+                "line": 100,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 100,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "grain_resource_building_1",
+                "line": 102,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 101,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 105,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 106,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 110,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_1": {
+    "name": "麦田",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 139,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麦",
+        "line": 142,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_grain",
+                "line": 143,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 143,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 147,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_2": {
+    "name": "麦田 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 232,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 239,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_3": {
+    "name": "麦田 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 326,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 329,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 330,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 331,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 335,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_4": {
+    "name": "麦田 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 424,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：重型犁）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 427,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_early_medieval_trigger",
+            "v": "yes",
+            "line": 428,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 429,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 593,
+            "trigger": "building_farmed_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 433,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_5": {
+    "name": "麦田 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 517,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 520,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 521,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 522,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 526,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_6": {
+    "name": "麦田 VI",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 610,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 613,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_high_medieval_trigger",
+            "v": "yes",
+            "line": 614,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 615,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 596,
+            "trigger": "building_farmed_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 619,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_7": {
+    "name": "麦田 VII",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 703,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 706,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 707,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 708,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 712,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_8": {
+    "name": "麦田 VIII",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 796,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 799,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 800,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 801,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 805,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_9": {
+    "name": "麦田 IX",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 889,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 892,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 893,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 894,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 898,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_resource_building_10": {
+    "name": "麦田 X",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 982,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：包买制）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 985,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_farmed_late_medieval_trigger",
+            "v": "yes",
+            "line": 986,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 987,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 599,
+            "trigger": "building_farmed_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 991,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "beer_brewery_1": {
+    "name": "啤酒酿酒坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1074,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1077,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1078,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1078,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1078,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1082,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "beer_brewery_2": {
+    "name": "啤酒酿酒坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1138,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1141,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1142,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1143,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1143,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1143,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1147,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "beer_brewery_3": {
+    "name": "啤酒酿酒坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1204,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1207,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1208,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1209,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1209,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1209,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1213,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "beer_brewery_4": {
+    "name": "啤酒酿酒坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1270,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1273,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1274,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1275,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1275,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1275,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1279,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "beer_brewery_5": {
+    "name": "啤酒酿酒坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1336,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1339,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）",
+        "line": 1340,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1341,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1341,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1341,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1345,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_distillery_1": {
+    "name": "谷物蒸馏坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1401,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1404,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1405,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1406,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1407,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1407,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1407,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1411,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_distillery_2": {
+    "name": "谷物蒸馏坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1454,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1457,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1458,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1459,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1460,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1460,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1460,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1464,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_distillery_3": {
+    "name": "谷物蒸馏坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1509,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1512,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1513,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1514,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1515,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1515,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1515,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1519,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_distillery_4": {
+    "name": "谷物蒸馏坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1564,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1567,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1568,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1569,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1570,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1570,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1570,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1574,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_distillery_5": {
+    "name": "谷物蒸馏坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1619,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1622,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "同时满足两项候选条件：① 有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制都被排除）；② 当前建造地块采用的信仰礼仪未实行「禁止酒精」对应的严格禁酒规则。仅限贵族饮酒并不等同于本条严格禁酒；通过本条不代表满足其他建造条件。",
+        "line": 1623,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1624,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1625,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 1625,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 1625,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1629,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "biscuit_bakery_1": {
+    "name": "硬面包坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1673,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1676,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1677,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1678,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1682,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "biscuit_bakery_2": {
+    "name": "硬面包坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1712,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1715,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1716,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1717,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1721,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "biscuit_bakery_3": {
+    "name": "硬面包坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1752,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1755,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1756,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1757,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1761,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "biscuit_bakery_4": {
+    "name": "硬面包坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1792,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1795,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1796,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1797,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1801,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "biscuit_bakery_5": {
+    "name": "硬面包坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1832,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1835,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1836,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1837,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1841,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "straw_weavery_1": {
+    "name": "麦秆作坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1871,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1874,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1875,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1879,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "straw_weavery_2": {
+    "name": "麦秆作坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1916,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1919,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1920,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1921,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1925,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "straw_weavery_3": {
+    "name": "麦秆作坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 1963,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1966,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1967,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1968,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1972,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "straw_weavery_4": {
+    "name": "麦秆作坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2010,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2013,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2014,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2015,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2019,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "straw_weavery_5": {
+    "name": "麦秆作坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2057,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2060,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2061,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2062,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2066,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pasta_mill_1": {
+    "name": "意面磨坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2103,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "7",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 7 级",
+        "line": 2106,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；满足（至少满足一项（此地须位于北非范围内；此地须位于意大利范围内））",
+        "line": 2107,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2108,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_pasta_region",
+            "v": "yes",
+            "line": 2109,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 579,
+            "trigger": "building_requirement_pasta_region"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 351,
+            "trigger": "world_africa_north"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 174,
+            "trigger": "world_europe_south_italy"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2113,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pasta_mill_2": {
+    "name": "意面磨坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2143,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "7",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 7 级",
+        "line": 2146,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；满足（至少满足一项（此地须位于北非范围内；此地须位于意大利范围内））",
+        "line": 2147,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2148,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_pasta_region",
+            "v": "yes",
+            "line": 2149,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 579,
+            "trigger": "building_requirement_pasta_region"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 351,
+            "trigger": "world_africa_north"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 174,
+            "trigger": "world_europe_south_italy"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2153,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pasta_mill_3": {
+    "name": "意面磨坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2182,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2185,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；满足（至少满足一项（此地须位于北非范围内；此地须位于意大利范围内））",
+        "line": 2186,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2187,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_pasta_region",
+            "v": "yes",
+            "line": 2188,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 579,
+            "trigger": "building_requirement_pasta_region"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 351,
+            "trigger": "world_africa_north"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 174,
+            "trigger": "world_europe_south_italy"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2192,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pasta_mill_4": {
+    "name": "意面磨坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2221,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2224,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；满足（至少满足一项（此地须位于北非范围内；此地须位于意大利范围内））",
+        "line": 2225,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2226,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_pasta_region",
+            "v": "yes",
+            "line": 2227,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 579,
+            "trigger": "building_requirement_pasta_region"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 351,
+            "trigger": "world_africa_north"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 174,
+            "trigger": "world_europe_south_italy"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2231,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pasta_mill_5": {
+    "name": "意面磨坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2260,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2263,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；满足（至少满足一项（此地须位于北非范围内；此地须位于意大利范围内））",
+        "line": 2264,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2265,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_pasta_region",
+            "v": "yes",
+            "line": 2266,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 579,
+            "trigger": "building_requirement_pasta_region"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 351,
+            "trigger": "world_africa_north"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 174,
+            "trigger": "world_europe_south_italy"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2270,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bran_mill_1": {
+    "name": "麸皮磨坊",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2298,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2301,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2302,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2303,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2307,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bran_mill_2": {
+    "name": "麸皮磨坊 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2340,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2343,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2344,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2345,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2349,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bran_mill_3": {
+    "name": "麸皮磨坊 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2381,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2384,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2385,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2386,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2390,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bran_mill_4": {
+    "name": "麸皮磨坊 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2422,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2425,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2426,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2427,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2431,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bran_mill_5": {
+    "name": "麸皮磨坊 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2463,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2466,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2467,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2468,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2472,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_stores_1": {
+    "name": "粮库",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2503,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2512,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2513,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2517,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_stores_2": {
+    "name": "粮库 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2552,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 2561,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2562,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2563,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2567,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_stores_3": {
+    "name": "粮库 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2603,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2612,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2613,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2614,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2618,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_stores_4": {
+    "name": "粮库 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2654,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2663,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2664,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2665,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2669,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_stores_5": {
+    "name": "粮库 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2705,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2714,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2715,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2716,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2720,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "communal_bread_ovens_1": {
+    "name": "公共面包炉",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2755,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2758,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2759,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2763,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "communal_bread_ovens_2": {
+    "name": "公共面包炉 II",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2802,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 2805,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2806,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2807,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2811,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "communal_bread_ovens_3": {
+    "name": "公共面包炉 III",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2851,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2854,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2855,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2856,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2860,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "communal_bread_ovens_4": {
+    "name": "公共面包炉 IV",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2900,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2903,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2904,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2905,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2909,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "communal_bread_ovens_5": {
+    "name": "公共面包炉 V",
+    "path": "common/buildings/resource_district_buildings/grain_district_buildings.txt",
+    "line": 2949,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 2952,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 2953,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 2954,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2958,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,858 @@
+{
+  "great_project_cathedral_01": {
+    "name": "罗马式大座堂",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 60,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该分支不成立",
+        "line": 98,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "always",
+            "v": "no",
+            "line": 99,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "持续生效须同时满足两项：地产持有者使用基督教的灵性满足体系，且其政体是原版的教会制（或以相同规则标识的政体）。这里只查类型和政体，不查地块信仰，也不要求持有者的灵性满足达到某个数值。",
+        "line": 102,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_spiritual_fulfillment_type",
+                "v": "christian_fulfillment",
+                "line": 104,
+                "op": "="
+              },
+              {
+                "k": "government_has_flag",
+                "v": "government_is_ecclesiastical",
+                "line": 105,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 103,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/02_theocratic_government_types.txt",
+            "line": 122,
+            "trigger": "ecclesiastical_government:government_is_ecclesiastical"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 109,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "本建筑完工时，逐一检查当前地块的住所；仅对其中的「教会庄园」发出添加第 Ⅱ 档庄园主建筑的指令。该完工分支不查全伯爵领所有住所，不以建造付款者或地产持有者个人作为目标。这里记录的是脚本调用，未实机验证庄园当前等级与实际安装结果。",
+        "line": 131,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "is_domicile_type",
+                    "v": "ecclesiastical_domicile",
+                    "line": 134,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 133,
+                "op": "="
+              },
+              {
+                "k": "add_animate_domicile_building",
+                "v": "ecclesiastical_domicile_main_02",
+                "line": 136,
+                "op": "="
+              }
+            ],
+            "k": "every_province_domicile",
+            "v": "{",
+            "line": 132,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "great_project_cathedral_02": {
+    "name": "哥特式大座堂",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 169,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该分支不成立",
+        "line": 203,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "always",
+            "v": "no",
+            "line": 204,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "持续生效须同时满足两项：地产持有者使用基督教的灵性满足体系，且其政体是原版的教会制（或以相同规则标识的政体）。这里只查类型和政体，不查地块信仰，也不要求持有者的灵性满足达到某个数值。",
+        "line": 207,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_spiritual_fulfillment_type",
+                "v": "christian_fulfillment",
+                "line": 209,
+                "op": "="
+              },
+              {
+                "k": "government_has_flag",
+                "v": "government_is_ecclesiastical",
+                "line": 210,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 208,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/02_theocratic_government_types.txt",
+            "line": 122,
+            "trigger": "ecclesiastical_government:government_is_ecclesiastical"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 214,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "本建筑完工时，逐一检查当前地块的住所；仅对其中的「教会庄园」发出添加第 Ⅲ 档庄园主建筑的指令。该完工分支不查全伯爵领所有住所，不以建造付款者或地产持有者个人作为目标。这里记录的是脚本调用，未实机验证庄园当前等级与实际安装结果。",
+        "line": 236,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "is_domicile_type",
+                    "v": "ecclesiastical_domicile",
+                    "line": 239,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 238,
+                "op": "="
+              },
+              {
+                "k": "add_animate_domicile_building",
+                "v": "ecclesiastical_domicile_main_03",
+                "line": 241,
+                "op": "="
+              }
+            ],
+            "k": "every_province_domicile",
+            "v": "{",
+            "line": 237,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "great_project_cathedral_03": {
+    "name": "火焰式尖顶大座堂",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 275,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该分支不成立",
+        "line": 309,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "always",
+            "v": "no",
+            "line": 310,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "持续生效须同时满足两项：地产持有者使用基督教的灵性满足体系，且其政体是原版的教会制（或以相同规则标识的政体）。这里只查类型和政体，不查地块信仰，也不要求持有者的灵性满足达到某个数值。",
+        "line": 313,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_spiritual_fulfillment_type",
+                "v": "christian_fulfillment",
+                "line": 315,
+                "op": "="
+              },
+              {
+                "k": "government_has_flag",
+                "v": "government_is_ecclesiastical",
+                "line": 316,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 314,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/02_theocratic_government_types.txt",
+            "line": 122,
+            "trigger": "ecclesiastical_government:government_is_ecclesiastical"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 320,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "本建筑完工时，逐一检查当前地块的住所；仅对其中的「教会庄园」发出添加第 Ⅳ 档庄园主建筑的指令。该完工分支不查全伯爵领所有住所，不以建造付款者或地产持有者个人作为目标。这里记录的是脚本调用，未实机验证庄园当前等级与实际安装结果。",
+        "line": 342,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "is_domicile_type",
+                    "v": "ecclesiastical_domicile",
+                    "line": 345,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 344,
+                "op": "="
+              },
+              {
+                "k": "add_animate_domicile_building",
+                "v": "ecclesiastical_domicile_main_04",
+                "line": 347,
+                "op": "="
+              }
+            ],
+            "k": "every_province_domicile",
+            "v": "{",
+            "line": 343,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pam_abbey_of_st_gall_01": {
+    "name": "圣加仑修道院",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 383,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 392,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 392,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 394,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 395,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 395,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 150 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 75 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 421,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t1_effect",
+            "v": "yes",
+            "line": 423,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pam_palais_de_papes_01": {
+    "name": "教宗宫",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 456,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 465,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 465,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的文化：已解锁革新：庄园制度",
+        "line": 466,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_manorialism",
+                "line": 466,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.culture",
+            "v": "{",
+            "line": 466,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 468,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 469,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 469,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 150 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 75 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 493,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t1_effect",
+            "v": "yes",
+            "line": 495,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pam_lateran_basilica_01": {
+    "name": "拉特朗圣若望大殿",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 528,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 537,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 537,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 538,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 538,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 540,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 541,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 541,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 150 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 75 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 572,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t1_effect",
+            "v": "yes",
+            "line": 574,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "pam_reims_cathedral_01": {
+    "name": "兰斯大教堂",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 619,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 628,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 628,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的文化：已解锁革新：庄园制度",
+        "line": 629,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_manorialism",
+                "line": 629,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.culture",
+            "v": "{",
+            "line": 629,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，按以下规则判断是否通过本条生效条件：检查当前地产持有者，其信仰所属宗教是基督教，或其信仰礼仪具有「基督教综摄主义」赋予的综摄规则，满足任一项即可。不能用所在地伯爵领的信仰，也不能用伯爵领头衔持有者的信仰替代。",
+        "line": 631,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "CHARACTER",
+                "v": "scope:holder",
+                "line": 632,
+                "op": "="
+              }
+            ],
+            "k": "christianity_or_syncretic_with_christianity_trigger",
+            "v": "{",
+            "line": 632,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1930,
+            "trigger": "christianity_or_syncretic_with_christianity_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4813,
+            "trigger": "tenet_christian_syncretism:christian_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 150 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 75 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 662,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t1_effect",
+            "v": "yes",
+            "line": 664,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

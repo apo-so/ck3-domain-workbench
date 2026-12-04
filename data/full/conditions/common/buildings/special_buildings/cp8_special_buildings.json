@@ -1,0 +1,2689 @@
+{
+  "goguryeo_tomb_01": {
+    "name": "高句丽王陵",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 4,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 18,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 18,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 19,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 19,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 19,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "buddha_kamakura_01": {
+    "name": "镰仓大佛",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 46,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 60,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 60,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 61,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 61,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 61,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 77,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 79,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 82,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 84,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 85,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 85,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 83,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      }
+    ]
+  },
+  "pyramid_lingapura_01": {
+    "name": "陵伽补罗金字塔",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 121,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 129,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 130,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 132,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 132,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 132,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 154,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 156,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 157,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 157,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 155,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      }
+    ]
+  },
+  "maijishan_grottoes_01": {
+    "name": "麦积山石窟",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 190,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：至少满足一项（满足（地产持有者：至少满足一项（所信仰的宗教：宗教家族为东方宗教家族；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：东方宗教家族综摄主义）））；满足（地产持有者：至少满足一项（所信仰的宗教：宗教家族为东亚宗教家族；此对象的信仰礼仪：所检查的信仰礼仪须具备该规则（原版赋予来源：华夏综摄主义））））",
+        "line": 198,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 200,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "CHARACTER",
+                            "v": "scope:holder",
+                            "line": 203,
+                            "op": "="
+                          }
+                        ],
+                        "k": "eastern_or_syncretic_with_eastern_trigger",
+                        "v": "{",
+                        "line": 203,
+                        "op": "="
+                      },
+                      {
+                        "c": [
+                          {
+                            "k": "CHARACTER",
+                            "v": "scope:holder",
+                            "line": 204,
+                            "op": "="
+                          }
+                        ],
+                        "k": "sinitic_or_syncretic_with_sinitic_trigger",
+                        "v": "{",
+                        "line": 204,
+                        "op": "="
+                      }
+                    ],
+                    "k": "OR",
+                    "v": "{",
+                    "line": 202,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 201,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 199,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1966,
+            "trigger": "sinitic_or_syncretic_with_sinitic_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4520,
+            "trigger": "tenet_sinitic_syncretism:sinitic_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 216,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 216,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 217,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 217,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 217,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 227,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 229,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "three_pagodas_dali_01": {
+    "name": "大理三塔",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 260,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 275,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 275,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 276,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 276,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 276,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 291,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 293,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 294,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 294,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 292,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 298,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 300,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "iron_lion_cangzhou_01": {
+    "name": "沧州铁狮子",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 345,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 352,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 352,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 353,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 353,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 353,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "dengfeng_observatory_01": {
+    "name": "告成天文台",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 401,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 421,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 421,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 422,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 422,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 422,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "muara_takus_01": {
+    "name": "麻拉塔库斯禅邸",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 474,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 489,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 489,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 490,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 490,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 490,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 504,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 506,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 507,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 507,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 505,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      }
+    ]
+  },
+  "stone_pagoda_01": {
+    "name": "弥勒寺石塔",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 540,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 555,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 555,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 556,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 556,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 556,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 570,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 572,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 573,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 573,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 571,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      }
+    ]
+  },
+  "thuriang_kilns_01": {
+    "name": "图良窑",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 606,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 613,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 613,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的文化：已解锁革新：城市化",
+        "line": 614,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_prosperity_03",
+                "line": 616,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.culture",
+            "v": "{",
+            "line": 615,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "yuelu_academy_01": {
+    "name": "岳麓书院",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 659,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；同版大学通用检查没有生效的判断语句，不额外设置门槛；其他建造条件照常适用。",
+        "line": 666,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 667,
+            "op": "="
+          },
+          {
+            "k": "building_university_requirement",
+            "v": "yes",
+            "line": 668,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：公共工程）",
+        "line": 671,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 671,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          }
+        ]
+      }
+    ]
+  },
+  "chocolate_hills_01": {
+    "name": "枯叶山坡",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 739,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 748,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 748,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 749,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 749,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fanfang_guangzhou_01": {
+    "name": "广州蕃坊",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 773,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 780,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 780,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 781,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 781,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 781,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "wilwatikta_palace_01": {
+    "name": "苦枳宫",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 833,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 840,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 840,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 841,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 841,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 841,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 867,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 869,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "ha_long_bay_01": {
+    "name": "下龙湾",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 889,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 896,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 896,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 897,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 897,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "my_son_sanctuary_01": {
+    "name": "美山圣地",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 928,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异",
+        "line": 936,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_building_trigger",
+                "line": 938,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_holy_site_of",
+                    "v": "scope:holder.faith",
+                    "line": 940,
+                    "op": "="
+                  }
+                ],
+                "k": "barony",
+                "v": "{",
+                "line": 939,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 937,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 951,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 951,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 952,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 952,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 952,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "gunung_api_01": {
+    "name": "阿比山",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 994,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1001,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1001,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1002,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1002,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "suwalesi_megaliths_01": {
+    "name": "苏拉威西巨石",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1031,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1038,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1038,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1039,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1039,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1050,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1052,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "izumo_taisha_01": {
+    "name": "杵筑大社",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1084,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1102,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1102,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 1103,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1103,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 1103,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "confucius_temple_01": {
+    "name": "孔庙",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1146,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地的男爵领：此地必须是地产持有者所信仰教派的圣地；因持有者教派而异",
+        "line": 1154,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "holy_site_building_trigger",
+                "line": 1156,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "is_holy_site_of",
+                    "v": "scope:holder.faith",
+                    "line": 1158,
+                    "op": "="
+                  }
+                ],
+                "k": "barony",
+                "v": "{",
+                "line": 1157,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1155,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1168,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1168,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 1169,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1169,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 1169,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "citadel_linan_01": {
+    "name": "临安皇城",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1215,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1222,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1222,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的文化：已解锁革新：社区治理",
+        "line": 1223,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_prosperity_02",
+                "line": 1225,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.culture",
+            "v": "{",
+            "line": 1224,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "temples_angkor_01": {
+    "name": "吴哥窟",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1296,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1310,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1310,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 1311,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 1313,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 1314,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 1314,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1312,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通过这组建造门槛须同时满足两项：有当前地产持有者时，检查其政体不属于原版部落制、村社制；建造地块的文化已解锁「公共工程」革新。不是只到达某个时代，也不能用地产持有者或伯爵领持有者的个人文化替代。",
+        "line": 1317,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1317,
+            "op": "="
+          },
+          {
+            "k": "building_monument_tribal_trigger",
+            "v": "yes",
+            "line": 1317,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 745,
+            "trigger": "building_monument_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1338,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1340,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "temples_angkor_02": {
+    "name": "吴哥窟",
+    "path": "common/buildings/special_buildings/cp8_special_buildings.txt",
+    "line": 1361,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1374,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1374,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 1375,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 1376,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；满足（该对象的文化：已解锁革新：拱顶）",
+        "line": 1378,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1378,
+            "op": "="
+          },
+          {
+            "k": "building_stonework_high_medieval_trigger",
+            "v": "yes",
+            "line": 1378,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 689,
+            "trigger": "building_stonework_high_medieval_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后，检查当前地产持有者。其信仰所属的宗教属于「达摩宗教组」，或其信仰礼仪具有「达摩宗教组综摄主义」赋予的综摄规则，满足任一项即可通过本条生效条件。华夏宗教组不是这里的同一宗教组；不能用所在地的信仰或伯爵领持有者的信仰代替。",
+        "line": 1380,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "buddhas_of_bamian_trigger",
+                "line": 1382,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "CHARACTER",
+                    "v": "scope:holder",
+                    "line": 1383,
+                    "op": "="
+                  }
+                ],
+                "k": "eastern_or_syncretic_with_eastern_trigger",
+                "v": "{",
+                "line": 1383,
+                "op": "="
+              }
+            ],
+            "k": "custom_description",
+            "v": "{",
+            "line": 1381,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_religious_triggers.txt",
+            "line": 1957,
+            "trigger": "eastern_or_syncretic_with_eastern_trigger"
+          },
+          {
+            "path": "common/religion/tenet_types/00_tenet_types.txt",
+            "line": 4622,
+            "trigger": "tenet_eastern_syncretism:eastern_syncretic_actor"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "完工时，若付款者记录存在则检查该角色，否则改检查伯爵领持有者。若该角色实行曼荼罗制，则脚本向其发出增加 750 虔诚的指令。若该伯爵领持有者不是独立统治者，且自身也实行曼荼罗制，脚本在首分支另向持有者发出增加 375 虔诚的指令。脚本未要求两名收款对象必须不同；以上为原版脚本标称值，非实测到账。",
+        "line": 1398,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "k": "mandala_built_piety_duchy_building_t3_effect",
+            "v": "yes",
+            "line": 1400,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

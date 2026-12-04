@@ -1,0 +1,184 @@
+{
+  "nomadic_camp_01": {
+    "name": "游牧聚落",
+    "path": "common/buildings/holding_buildings/00_nomad_buildings.txt",
+    "line": 4,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须使用伯爵领肥力机制。同版政体定义中，「游牧制」和「牧民」均具备这条规则；这不是要求当前伯爵领肥力达到某个数值。",
+        "line": 64,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "uses_county_fertility",
+                "line": 65,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 65,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须使用伯爵领肥力机制。同版政体定义中，「游牧制」和「牧民」均具备这条规则；这不是要求当前伯爵领肥力达到某个数值。",
+        "line": 68,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "uses_county_fertility",
+                "line": 69,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 69,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须使用伯爵领肥力机制。同版政体定义中，「游牧制」和「牧民」均具备这条规则；这不是要求当前伯爵领肥力达到某个数值。",
+        "line": 72,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "uses_county_fertility",
+                "line": 73,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 73,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "herder_camp_01": {
+    "name": "牧民围栏",
+    "path": "common/buildings/holding_buildings/00_nomad_buildings.txt",
+    "line": 233,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须具备恢复伯爵领肥力的规则。同版「牧民」具备此项规则；仅使用肥力机制的「游牧制」不因此满足。此处不查当前肥力数值。",
+        "line": 258,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "replenishes_county_fertility",
+                "line": 259,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 259,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须具备恢复伯爵领肥力的规则。同版「牧民」具备此项规则；仅使用肥力机制的「游牧制」不因此满足。此处不查当前肥力数值。",
+        "line": 262,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "replenishes_county_fertility",
+                "line": 263,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 263,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者的政体须具备恢复伯爵领肥力的规则。同版「牧民」具备此项规则；仅使用肥力机制的「游牧制」不因此满足。此处不查当前肥力数值。",
+        "line": 266,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_allows",
+                "v": "replenishes_county_fertility",
+                "line": 267,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 267,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

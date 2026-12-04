@@ -1,0 +1,2382 @@
+{
+  "temple_citadel_tithe_collection_1": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 17,
+    "name": "供奉存放处",
+    "costs": [
+      {
+        "line": 20,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 21,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 33,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.025",
+        "value": 0.025
+      },
+      {
+        "line": 36,
+        "resolution": "scalar-alias",
+        "name": "珍宝类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_jewelry_materials_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 44,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 38,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 39,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "precious_stones_resource_need",
+            "l": 40,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 41,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 40,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 26,
+              "key": "precious_stones_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "precious_stones_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 54,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1836,
+                "key": "super_poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "super_poor_building_tax_halved_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 48,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 49,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "ascetic_basic_resource_need",
+            "l": 50,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 51,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 50,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 115,
+              "key": "ascetic_basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "ascetic_basic_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 18,
+        "key": "type_icon"
+      },
+      {
+        "line": 19,
+        "key": "next_building"
+      },
+      {
+        "line": 22,
+        "key": "can_construct"
+      },
+      {
+        "line": 24,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 26,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_tithe_collection_2": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 72,
+    "name": null,
+    "costs": [
+      {
+        "line": 74,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 75,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 88,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 91,
+        "resolution": "scalar-alias",
+        "name": "珍宝类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_jewelry_materials_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 102,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 93,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 94,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "precious_stones_resource_need",
+            "l": 95,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 97,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 99,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 97,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 95,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 26,
+              "key": "precious_stones_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "precious_stones_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      },
+      {
+        "effects": [
+          {
+            "line": 115,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1836,
+                "key": "super_poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "super_poor_building_tax_halved_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 106,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 107,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "ascetic_basic_resource_need",
+            "l": 108,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 110,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 112,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 110,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 108,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 115,
+              "key": "ascetic_basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "ascetic_basic_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 73,
+        "key": "next_building"
+      },
+      {
+        "line": 76,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 77,
+        "key": "can_construct"
+      },
+      {
+        "line": 79,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 81,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_tithe_collection_3": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 133,
+    "name": null,
+    "costs": [
+      {
+        "line": 135,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 136,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 149,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.075",
+        "value": 0.075
+      },
+      {
+        "line": 152,
+        "resolution": "scalar-alias",
+        "name": "珍宝类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_jewelry_materials_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 163,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 154,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 155,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "precious_stones_resource_need",
+            "l": 156,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 158,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 160,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 158,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 156,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 26,
+              "key": "precious_stones_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "precious_stones_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      },
+      {
+        "effects": [
+          {
+            "line": 176,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1836,
+                "key": "super_poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "super_poor_building_tax_halved_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 167,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 168,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "ascetic_basic_resource_need",
+            "l": 169,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 171,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 173,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 171,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 169,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 115,
+              "key": "ascetic_basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "ascetic_basic_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 134,
+        "key": "next_building"
+      },
+      {
+        "line": 137,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 138,
+        "key": "can_construct"
+      },
+      {
+        "line": 140,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 142,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_tithe_collection_4": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 194,
+    "name": null,
+    "costs": [
+      {
+        "line": 195,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 196,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 209,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 212,
+        "resolution": "scalar-alias",
+        "name": "珍宝类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_jewelry_materials_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 223,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 214,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 215,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "precious_stones_resource_need",
+            "l": 216,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 218,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 220,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 218,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 216,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 26,
+              "key": "precious_stones_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "precious_stones_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 236,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1836,
+                "key": "super_poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "super_poor_building_tax_halved_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 227,
+        "tests": [
+          {
+            "v": "trade_category_jewelry_materials",
+            "l": 228,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "ascetic_basic_resource_need",
+            "l": 229,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 231,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "poverty_luxury_modest",
+            "l": 233,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珍宝类"
+        ],
+        "times": {
+          "line": 231,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_jewelry_materials"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 229,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 115,
+              "key": "ascetic_basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "ascetic_basic_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 197,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 198,
+        "key": "can_construct"
+      },
+      {
+        "line": 200,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 202,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_shrine_1": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 254,
+    "name": "神祠",
+    "costs": [
+      {
+        "line": 257,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 258,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 266,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 273,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 280,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 275,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 276,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 277,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 277,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 286,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_mandala",
+            "l": 285,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 284,
+        "key": "character_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 255,
+        "key": "type_icon"
+      },
+      {
+        "line": 256,
+        "key": "next_building"
+      },
+      {
+        "line": 259,
+        "key": "can_construct"
+      },
+      {
+        "line": 261,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 263,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_shrine_2": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 300,
+    "name": null,
+    "costs": [
+      {
+        "line": 302,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 303,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 312,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 319,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 329,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 321,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 322,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 323,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 325,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 325,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 323,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      },
+      {
+        "effects": [
+          {
+            "line": 335,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_mandala",
+            "l": 334,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 333,
+        "key": "character_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 301,
+        "key": "next_building"
+      },
+      {
+        "line": 304,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 305,
+        "key": "can_construct"
+      },
+      {
+        "line": 307,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 309,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_shrine_3": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 349,
+    "name": null,
+    "costs": [
+      {
+        "line": 351,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 352,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 361,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 368,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 378,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 370,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 371,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 372,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 374,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 374,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 372,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      },
+      {
+        "effects": [
+          {
+            "line": 384,
+            "resolution": "literal",
+            "name": "建筑产生的每月虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety_from_buildings_mult",
+            "raw": "0.1",
+            "value": 0.1
+          },
+          {
+            "line": 385,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety",
+            "raw": "0.4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_mandala",
+            "l": 383,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 382,
+        "key": "character_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 350,
+        "key": "next_building"
+      },
+      {
+        "line": 353,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 354,
+        "key": "can_construct"
+      },
+      {
+        "line": 356,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 358,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_shrine_4": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 399,
+    "name": null,
+    "costs": [
+      {
+        "line": 400,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 401,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 410,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.4",
+        "value": 0.4
+      },
+      {
+        "line": 417,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 427,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 419,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 420,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 421,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 423,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 423,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 421,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 433,
+            "resolution": "literal",
+            "name": "建筑产生的每月虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety_from_buildings_mult",
+            "raw": "0.2",
+            "value": 0.2
+          },
+          {
+            "line": 434,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_government_modifier",
+            "key": "monthly_piety",
+            "raw": "0.6",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_mandala",
+            "l": 432,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 431,
+        "key": "character_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 402,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 403,
+        "key": "can_construct"
+      },
+      {
+        "line": 405,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 407,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_outer_wall_1": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 447,
+    "name": "外墙",
+    "costs": [
+      {
+        "line": 450,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 451,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 463,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "defender_holding_advantage",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 464,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "province_modifier",
+        "key": "travel_danger",
+        "raw": "-8",
+        "value": -8
+      },
+      {
+        "line": 465,
+        "resolution": "scalar-alias",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1972,
+            "key": "low_building_tax_mult_halved_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 753,
+            "key": "low_tax_mult_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 117,
+            "key": "low_tax_mult_base"
+          }
+        ],
+        "key": "religious_tax_mult",
+        "raw": "low_building_tax_mult_halved_tier_1",
+        "value": 0.01
+      },
+      {
+        "line": 466,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "1",
+        "value": 1
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 448,
+        "key": "type_icon"
+      },
+      {
+        "line": 449,
+        "key": "next_building"
+      },
+      {
+        "line": 452,
+        "key": "can_construct"
+      },
+      {
+        "line": 454,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 456,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_outer_wall_2": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 481,
+    "name": null,
+    "costs": [
+      {
+        "line": 483,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 484,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 497,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "defender_holding_advantage",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 498,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "province_modifier",
+        "key": "travel_danger",
+        "raw": "-8",
+        "value": -8
+      },
+      {
+        "line": 499,
+        "resolution": "scalar-alias",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1973,
+            "key": "low_building_tax_mult_halved_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 754,
+            "key": "low_tax_mult_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 753,
+            "key": "low_tax_mult_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 117,
+            "key": "low_tax_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          }
+        ],
+        "key": "religious_tax_mult",
+        "raw": "low_building_tax_mult_halved_tier_2",
+        "value": 0.02
+      },
+      {
+        "line": 500,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "1",
+        "value": 1
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 482,
+        "key": "next_building"
+      },
+      {
+        "line": 485,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 486,
+        "key": "can_construct"
+      },
+      {
+        "line": 488,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 490,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_outer_wall_3": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 515,
+    "name": null,
+    "costs": [
+      {
+        "line": 517,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 518,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 531,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "defender_holding_advantage",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 532,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "province_modifier",
+        "key": "travel_danger",
+        "raw": "-8",
+        "value": -8
+      },
+      {
+        "line": 533,
+        "resolution": "scalar-alias",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1974,
+            "key": "low_building_tax_mult_halved_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 755,
+            "key": "low_tax_mult_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 754,
+            "key": "low_tax_mult_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 753,
+            "key": "low_tax_mult_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 117,
+            "key": "low_tax_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          }
+        ],
+        "key": "religious_tax_mult",
+        "raw": "low_building_tax_mult_halved_tier_3",
+        "value": 0.03
+      },
+      {
+        "line": 534,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "2",
+        "value": 2
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 516,
+        "key": "next_building"
+      },
+      {
+        "line": 519,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 520,
+        "key": "can_construct"
+      },
+      {
+        "line": 522,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 524,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "temple_citadel_outer_wall_4": {
+    "path": "common/buildings/holding_district_buildings/00_temple_citadel_district_buildings.txt",
+    "line": 549,
+    "name": null,
+    "costs": [
+      {
+        "line": 550,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 551,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 564,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "defender_holding_advantage",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 565,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "province_modifier",
+        "key": "travel_danger",
+        "raw": "-8",
+        "value": -8
+      },
+      {
+        "line": 566,
+        "resolution": "scalar-alias",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1975,
+            "key": "low_building_tax_mult_halved_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 756,
+            "key": "low_tax_mult_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 755,
+            "key": "low_tax_mult_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 754,
+            "key": "low_tax_mult_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 753,
+            "key": "low_tax_mult_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 117,
+            "key": "low_tax_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 122,
+            "key": "low_tax_mult_addition_per_tier"
+          }
+        ],
+        "key": "religious_tax_mult",
+        "raw": "low_building_tax_mult_halved_tier_4",
+        "value": 0.04
+      },
+      {
+        "line": 567,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "2",
+        "value": 2
+      }
+    ],
+    "extra": [],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 552,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 553,
+        "key": "can_construct"
+      },
+      {
+        "line": 555,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 557,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  }
+}

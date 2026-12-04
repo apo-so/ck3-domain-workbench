@@ -1,0 +1,494 @@
+{
+  "gem_freeminers_1": {
+    "path": "common/buildings/resource_district_buildings/gems_district_buildings.txt",
+    "line": 1,
+    "name": "自由宝石矿工",
+    "costs": [
+      {
+        "line": 23,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 2,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 26,
+        "resolution": "scalar-alias",
+        "name": "宝石生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1158,
+            "key": "minor_gems_output_1"
+          }
+        ],
+        "key": "trade_good_gems_production_add",
+        "raw": "minor_gems_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 30,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 29,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 28,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 34,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 33,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 32,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 11,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 14,
+        "key": "is_enabled"
+      },
+      {
+        "line": 18,
+        "key": "show_disabled"
+      },
+      {
+        "line": 20,
+        "key": "can_construct"
+      },
+      {
+        "line": 37,
+        "key": "on_complete"
+      },
+      {
+        "line": 41,
+        "key": "next_building"
+      },
+      {
+        "line": 42,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "gem_freeminers_2": {
+    "path": "common/buildings/resource_district_buildings/gems_district_buildings.txt",
+    "line": 53,
+    "name": null,
+    "costs": [
+      {
+        "line": 76,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 54,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 79,
+        "resolution": "scalar-alias",
+        "name": "宝石生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1159,
+            "key": "minor_gems_output_2"
+          }
+        ],
+        "key": "trade_good_gems_production_add",
+        "raw": "minor_gems_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 83,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 82,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 81,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 87,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 86,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 85,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 56,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 63,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 67,
+        "key": "is_enabled"
+      },
+      {
+        "line": 71,
+        "key": "show_disabled"
+      },
+      {
+        "line": 73,
+        "key": "can_construct"
+      },
+      {
+        "line": 90,
+        "key": "on_complete"
+      },
+      {
+        "line": 94,
+        "key": "next_building"
+      }
+    ]
+  },
+  "gem_freeminers_3": {
+    "path": "common/buildings/resource_district_buildings/gems_district_buildings.txt",
+    "line": 105,
+    "name": null,
+    "costs": [
+      {
+        "line": 128,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 106,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 131,
+        "resolution": "scalar-alias",
+        "name": "宝石生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1160,
+            "key": "minor_gems_output_3"
+          }
+        ],
+        "key": "trade_good_gems_production_add",
+        "raw": "minor_gems_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 135,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 134,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 133,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 139,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 138,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 137,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 108,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 115,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 119,
+        "key": "is_enabled"
+      },
+      {
+        "line": 123,
+        "key": "show_disabled"
+      },
+      {
+        "line": 125,
+        "key": "can_construct"
+      },
+      {
+        "line": 142,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

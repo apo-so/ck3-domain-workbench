@@ -1,0 +1,6727 @@
+{
+  "tea_gardens_1": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1,
+    "name": "茶园",
+    "costs": [
+      {
+        "line": 23,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 2,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 26,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1910,
+            "key": "minor_tea_output_1"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "minor_tea_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 30,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 29,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 28,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 34,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 33,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 32,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 11,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 14,
+        "key": "is_enabled"
+      },
+      {
+        "line": 18,
+        "key": "show_disabled"
+      },
+      {
+        "line": 20,
+        "key": "can_construct"
+      },
+      {
+        "line": 37,
+        "key": "on_complete"
+      },
+      {
+        "line": 41,
+        "key": "next_building"
+      },
+      {
+        "line": 42,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "tea_gardens_2": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 53,
+    "name": null,
+    "costs": [
+      {
+        "line": 75,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 54,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 78,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1911,
+            "key": "minor_tea_output_2"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "minor_tea_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 82,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 81,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 80,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 86,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 85,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 84,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 56,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 62,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 66,
+        "key": "is_enabled"
+      },
+      {
+        "line": 70,
+        "key": "show_disabled"
+      },
+      {
+        "line": 72,
+        "key": "can_construct"
+      },
+      {
+        "line": 89,
+        "key": "on_complete"
+      },
+      {
+        "line": 93,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_gardens_3": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 104,
+    "name": null,
+    "costs": [
+      {
+        "line": 126,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 105,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 129,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1912,
+            "key": "minor_tea_output_3"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "minor_tea_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 133,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 132,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 131,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 137,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 136,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 135,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 107,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 113,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 117,
+        "key": "is_enabled"
+      },
+      {
+        "line": 121,
+        "key": "show_disabled"
+      },
+      {
+        "line": 123,
+        "key": "can_construct"
+      },
+      {
+        "line": 140,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "tea_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 154,
+    "name": "茶庄",
+    "costs": [
+      {
+        "line": 174,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 155,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 177,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 178,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 212,
+            "key": "tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_1_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 182,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 181,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 180,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 186,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 185,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 184,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 189,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 190,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 191,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 188,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 198,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 196,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 197,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 195,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 158,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 162,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 165,
+        "key": "is_enabled"
+      },
+      {
+        "line": 169,
+        "key": "show_disabled"
+      },
+      {
+        "line": 171,
+        "key": "can_construct"
+      },
+      {
+        "line": 201,
+        "key": "on_complete"
+      },
+      {
+        "line": 205,
+        "key": "next_building"
+      },
+      {
+        "line": 206,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "tea_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 217,
+    "name": null,
+    "costs": [
+      {
+        "line": 232,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 218,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 235,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 236,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 213,
+            "key": "tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_2_main_resource",
+        "value": 105
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 240,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 239,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 238,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 244,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 243,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 242,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 247,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 248,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 249,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 246,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 255,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 253,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 254,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 252,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 263,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 264,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 258,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 259,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 260,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 260,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 220,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 223,
+        "key": "is_enabled"
+      },
+      {
+        "line": 227,
+        "key": "show_disabled"
+      },
+      {
+        "line": 229,
+        "key": "can_construct"
+      },
+      {
+        "line": 269,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 281,
+    "name": null,
+    "costs": [
+      {
+        "line": 298,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 282,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 301,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 302,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 214,
+            "key": "tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_3_main_resource",
+        "value": 150
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 306,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 305,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 304,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 310,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 309,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 308,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 313,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 314,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 315,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 312,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 321,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 319,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 320,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 318,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 329,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 330,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 324,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 325,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 326,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 326,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 284,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 289,
+        "key": "is_enabled"
+      },
+      {
+        "line": 293,
+        "key": "show_disabled"
+      },
+      {
+        "line": 295,
+        "key": "can_construct"
+      },
+      {
+        "line": 335,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 347,
+    "name": null,
+    "costs": [
+      {
+        "line": 364,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 348,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 367,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 368,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 215,
+            "key": "tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_4_main_resource",
+        "value": 195
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 372,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 371,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 370,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 376,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 375,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 374,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 379,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 380,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 381,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 378,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 387,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 385,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 386,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 384,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 397,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 398,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 390,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 391,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 392,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 394,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 394,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 392,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 350,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 355,
+        "key": "is_enabled"
+      },
+      {
+        "line": 359,
+        "key": "show_disabled"
+      },
+      {
+        "line": 361,
+        "key": "can_construct"
+      },
+      {
+        "line": 403,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 415,
+    "name": "茶庄 V",
+    "costs": [
+      {
+        "line": 428,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 416,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 431,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 432,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 216,
+            "key": "tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_5_main_resource",
+        "value": 240
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 436,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 435,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 434,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 440,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 439,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 438,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 443,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 444,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 445,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 442,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 451,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 449,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 450,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 448,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 461,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 462,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 454,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 455,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 456,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 458,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 458,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 456,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 418,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 423,
+        "key": "show_disabled"
+      },
+      {
+        "line": 425,
+        "key": "can_construct"
+      },
+      {
+        "line": 467,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 479,
+    "name": null,
+    "costs": [
+      {
+        "line": 492,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 480,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 495,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 496,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 217,
+            "key": "tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_6_main_resource",
+        "value": 285
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 500,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 499,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 498,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 504,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 503,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 502,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 507,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 508,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 509,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 506,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 515,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 513,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 514,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 512,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 525,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 526,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 518,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 519,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 520,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 522,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 522,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 520,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 482,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 487,
+        "key": "show_disabled"
+      },
+      {
+        "line": 489,
+        "key": "can_construct"
+      },
+      {
+        "line": 531,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 543,
+    "name": null,
+    "costs": [
+      {
+        "line": 556,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 544,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 559,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 560,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 218,
+            "key": "tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_7_main_resource",
+        "value": 330
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 564,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 563,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 562,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 568,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 567,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 566,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 571,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 572,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 573,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 570,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 579,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 577,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 578,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 576,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 589,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 590,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 582,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 583,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 584,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 586,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 586,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 584,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 546,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 551,
+        "key": "show_disabled"
+      },
+      {
+        "line": 553,
+        "key": "can_construct"
+      },
+      {
+        "line": 595,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 607,
+    "name": null,
+    "costs": [
+      {
+        "line": 620,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 608,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 623,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 624,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 219,
+            "key": "tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_8_main_resource",
+        "value": 375
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 628,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 377,
+                "key": "resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 627,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 626,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 632,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 16,
+                "key": "resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 631,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 630,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 635,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 636,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 637,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 634,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 643,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 641,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 642,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 640,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 653,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 654,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 646,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 647,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 648,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 650,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 650,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 648,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 610,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 615,
+        "key": "show_disabled"
+      },
+      {
+        "line": 617,
+        "key": "can_construct"
+      },
+      {
+        "line": 659,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 671,
+    "name": null,
+    "costs": [
+      {
+        "line": 684,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 672,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 687,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 688,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 220,
+            "key": "tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_9_main_resource",
+        "value": 420
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 692,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 378,
+                "key": "resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 691,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 690,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 696,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 17,
+                "key": "resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income_tribal",
+            "value": 0.45
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 695,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 694,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 699,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 700,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 701,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 698,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 707,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 705,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 706,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 704,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 717,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 718,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 710,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 711,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 712,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 714,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 714,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 712,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 674,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 679,
+        "key": "show_disabled"
+      },
+      {
+        "line": 681,
+        "key": "can_construct"
+      },
+      {
+        "line": 723,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 735,
+    "name": "茶庄 X",
+    "costs": [
+      {
+        "line": 748,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 736,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 751,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 752,
+        "resolution": "scalar-alias",
+        "name": "茶叶生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 221,
+            "key": "tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_tea_production_add",
+        "raw": "tier_10_main_resource",
+        "value": 465
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 756,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 379,
+                "key": "resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 755,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 754,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 760,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 18,
+                "key": "resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 759,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 758,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 763,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 764,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 765,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 762,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 771,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 769,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 770,
+            "k": "trade_good_tea_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 768,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 781,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1915,
+                "key": "tea_wood_tea_mult_per_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_wood_tea_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 782,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 774,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 775,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 776,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 778,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 778,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 776,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 738,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 743,
+        "key": "show_disabled"
+      },
+      {
+        "line": 745,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "tea_charcoal_burners_1": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 799,
+    "name": "炭窑",
+    "costs": [
+      {
+        "line": 813,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 800,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 816,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1918,
+                "key": "tea_charcoal_burners_woodland_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 815,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 814,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 820,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 513,
+                "key": "tea_charcoal_burners_woodland_tax_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 819,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 818,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 827,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1923,
+                "key": "tea_charcoal_burners_tea_mult_per_wood_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_charcoal_burners_tea_mult_per_wood_need",
+            "value": 0.05
+          },
+          {
+            "line": 831,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 830,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1924,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need",
+            "value": 0.03
+          },
+          {
+            "line": 835,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 834,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 518,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 822,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 823,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 824,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 824,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 802,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 808,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 810,
+        "key": "show_disabled"
+      },
+      {
+        "line": 811,
+        "key": "can_construct"
+      },
+      {
+        "line": 839,
+        "key": "on_complete"
+      },
+      {
+        "line": 841,
+        "key": "next_building"
+      },
+      {
+        "line": 842,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "tea_charcoal_burners_2": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 851,
+    "name": null,
+    "costs": [
+      {
+        "line": 866,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 852,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 869,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1919,
+                "key": "tea_charcoal_burners_woodland_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 868,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 867,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 873,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 514,
+                "key": "tea_charcoal_burners_woodland_tax_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 872,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 871,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 882,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1923,
+                "key": "tea_charcoal_burners_tea_mult_per_wood_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_charcoal_burners_tea_mult_per_wood_need",
+            "value": 0.05
+          },
+          {
+            "line": 886,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 885,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1924,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need",
+            "value": 0.03
+          },
+          {
+            "line": 890,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 889,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 518,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 875,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 876,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 877,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 878,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 878,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 877,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 854,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 855,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 861,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 863,
+        "key": "show_disabled"
+      },
+      {
+        "line": 864,
+        "key": "can_construct"
+      },
+      {
+        "line": 894,
+        "key": "on_complete"
+      },
+      {
+        "line": 896,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_charcoal_burners_3": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 905,
+    "name": null,
+    "costs": [
+      {
+        "line": 920,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 906,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 923,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1920,
+                "key": "tea_charcoal_burners_woodland_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 922,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 921,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 927,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 515,
+                "key": "tea_charcoal_burners_woodland_tax_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 926,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 925,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 936,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1923,
+                "key": "tea_charcoal_burners_tea_mult_per_wood_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_charcoal_burners_tea_mult_per_wood_need",
+            "value": 0.05
+          },
+          {
+            "line": 940,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 939,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1924,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need",
+            "value": 0.03
+          },
+          {
+            "line": 944,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 943,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 518,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 929,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 930,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 931,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 932,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 932,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 931,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 908,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 909,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 915,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 917,
+        "key": "show_disabled"
+      },
+      {
+        "line": 918,
+        "key": "can_construct"
+      },
+      {
+        "line": 948,
+        "key": "on_complete"
+      },
+      {
+        "line": 950,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_charcoal_burners_4": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 959,
+    "name": null,
+    "costs": [
+      {
+        "line": 974,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 960,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 977,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1921,
+                "key": "tea_charcoal_burners_woodland_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 976,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 975,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 981,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 516,
+                "key": "tea_charcoal_burners_woodland_tax_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 980,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 979,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 990,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1923,
+                "key": "tea_charcoal_burners_tea_mult_per_wood_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_charcoal_burners_tea_mult_per_wood_need",
+            "value": 0.05
+          },
+          {
+            "line": 994,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 993,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1924,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need",
+            "value": 0.03
+          },
+          {
+            "line": 998,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 997,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 518,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 983,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 984,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 985,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 986,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 986,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 985,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 962,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 963,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 969,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 971,
+        "key": "show_disabled"
+      },
+      {
+        "line": 972,
+        "key": "can_construct"
+      },
+      {
+        "line": 1002,
+        "key": "on_complete"
+      },
+      {
+        "line": 1004,
+        "key": "next_building"
+      }
+    ]
+  },
+  "tea_charcoal_burners_5": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1013,
+    "name": "炭窑 V",
+    "costs": [
+      {
+        "line": 1028,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1014,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1031,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1922,
+                "key": "tea_charcoal_burners_woodland_tax_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1030,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1029,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1035,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 517,
+                "key": "tea_charcoal_burners_woodland_tax_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1034,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1033,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1044,
+            "resolution": "scalar-alias",
+            "name": "茶叶生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1923,
+                "key": "tea_charcoal_burners_tea_mult_per_wood_need"
+              }
+            ],
+            "key": "trade_good_tea_production_mult",
+            "raw": "tea_charcoal_burners_tea_mult_per_wood_need",
+            "value": 0.05
+          },
+          {
+            "line": 1048,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1047,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1924,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need",
+            "value": 0.03
+          },
+          {
+            "line": 1052,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1051,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 518,
+                "key": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "tea_charcoal_burners_woodland_tax_per_wood_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1037,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 1038,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1039,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1040,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 1040,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1039,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1016,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1017,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1023,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1025,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1026,
+        "key": "can_construct"
+      },
+      {
+        "line": 1056,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "local_tea_house_1": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1068,
+    "name": "茶摊",
+    "costs": [
+      {
+        "line": 1085,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1069,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1087,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1927,
+            "key": "local_tea_house_popular_opinion_tier_1"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "local_tea_house_popular_opinion_tier_1",
+        "value": 1
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1094,
+            "resolution": "scalar-alias",
+            "name": "民众好感度基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1932,
+                "key": "local_tea_house_popular_opinion_per_tea_need"
+              }
+            ],
+            "key": "popular_opinion_add",
+            "raw": "local_tea_house_popular_opinion_per_tea_need",
+            "value": 1
+          }
+        ],
+        "line": 1089,
+        "tests": [
+          {
+            "v": "trade_good_tea",
+            "l": 1090,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1091,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "茶叶"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_tea"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1091,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1071,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1077,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1082,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1083,
+        "key": "can_construct"
+      },
+      {
+        "line": 1098,
+        "key": "on_complete"
+      },
+      {
+        "line": 1100,
+        "key": "next_building"
+      },
+      {
+        "line": 1101,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "local_tea_house_2": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1111,
+    "name": null,
+    "costs": [
+      {
+        "line": 1129,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1112,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1131,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1928,
+            "key": "local_tea_house_popular_opinion_tier_2"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "local_tea_house_popular_opinion_tier_2",
+        "value": 2
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1140,
+            "resolution": "scalar-alias",
+            "name": "民众好感度基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1932,
+                "key": "local_tea_house_popular_opinion_per_tea_need"
+              }
+            ],
+            "key": "popular_opinion_add",
+            "raw": "local_tea_house_popular_opinion_per_tea_need",
+            "value": 1
+          }
+        ],
+        "line": 1133,
+        "tests": [
+          {
+            "v": "trade_good_tea",
+            "l": 1134,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1135,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1136,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "茶叶"
+        ],
+        "times": {
+          "line": 1136,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_tea"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1135,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1114,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1115,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1121,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1126,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1127,
+        "key": "can_construct"
+      },
+      {
+        "line": 1144,
+        "key": "on_complete"
+      },
+      {
+        "line": 1146,
+        "key": "next_building"
+      }
+    ]
+  },
+  "local_tea_house_3": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1156,
+    "name": null,
+    "costs": [
+      {
+        "line": 1174,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1157,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1176,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1929,
+            "key": "local_tea_house_popular_opinion_tier_3"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "local_tea_house_popular_opinion_tier_3",
+        "value": 3
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1185,
+            "resolution": "scalar-alias",
+            "name": "民众好感度基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1932,
+                "key": "local_tea_house_popular_opinion_per_tea_need"
+              }
+            ],
+            "key": "popular_opinion_add",
+            "raw": "local_tea_house_popular_opinion_per_tea_need",
+            "value": 1
+          }
+        ],
+        "line": 1178,
+        "tests": [
+          {
+            "v": "trade_good_tea",
+            "l": 1179,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1180,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1181,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "茶叶"
+        ],
+        "times": {
+          "line": 1181,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_tea"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1180,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1159,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1160,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1166,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1171,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1172,
+        "key": "can_construct"
+      },
+      {
+        "line": 1189,
+        "key": "on_complete"
+      },
+      {
+        "line": 1191,
+        "key": "next_building"
+      }
+    ]
+  },
+  "local_tea_house_4": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1201,
+    "name": null,
+    "costs": [
+      {
+        "line": 1219,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1202,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1221,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1930,
+            "key": "local_tea_house_popular_opinion_tier_4"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "local_tea_house_popular_opinion_tier_4",
+        "value": 4
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1230,
+            "resolution": "scalar-alias",
+            "name": "民众好感度基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1932,
+                "key": "local_tea_house_popular_opinion_per_tea_need"
+              }
+            ],
+            "key": "popular_opinion_add",
+            "raw": "local_tea_house_popular_opinion_per_tea_need",
+            "value": 1
+          }
+        ],
+        "line": 1223,
+        "tests": [
+          {
+            "v": "trade_good_tea",
+            "l": 1224,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1225,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1226,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "茶叶"
+        ],
+        "times": {
+          "line": 1226,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_tea"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1225,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1204,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1205,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1211,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1216,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1217,
+        "key": "can_construct"
+      },
+      {
+        "line": 1234,
+        "key": "on_complete"
+      },
+      {
+        "line": 1236,
+        "key": "next_building"
+      }
+    ]
+  },
+  "local_tea_house_5": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1246,
+    "name": "茶摊 V",
+    "costs": [
+      {
+        "line": 1264,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1247,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1266,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1931,
+            "key": "local_tea_house_popular_opinion_tier_5"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "local_tea_house_popular_opinion_tier_5",
+        "value": 5
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1275,
+            "resolution": "scalar-alias",
+            "name": "民众好感度基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1932,
+                "key": "local_tea_house_popular_opinion_per_tea_need"
+              }
+            ],
+            "key": "popular_opinion_add",
+            "raw": "local_tea_house_popular_opinion_per_tea_need",
+            "value": 1
+          }
+        ],
+        "line": 1268,
+        "tests": [
+          {
+            "v": "trade_good_tea",
+            "l": 1269,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1270,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1271,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "茶叶"
+        ],
+        "times": {
+          "line": 1271,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_tea"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1270,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1249,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1250,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1256,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1261,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1262,
+        "key": "can_construct"
+      },
+      {
+        "line": 1279,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "jar_packing_workshops_1": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1292,
+    "name": "罐装作坊",
+    "costs": [
+      {
+        "line": 1306,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1293,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1308,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1935,
+            "key": "jar_packing_workshops_prosperity_tier_1"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "jar_packing_workshops_prosperity_tier_1",
+        "value": 0.01
+      },
+      {
+        "line": 1311,
+        "resolution": "scalar-alias",
+        "name": "茶叶购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1941,
+            "key": "jar_packing_workshops_tea_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_tea_buy_price_mult",
+        "raw": "jar_packing_workshops_tea_buy_price_mult",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1319,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1318,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1940,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need",
+            "value": 0.03
+          },
+          {
+            "line": 1323,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1322,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 519,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1313,
+        "tests": [
+          {
+            "v": "trade_good_ceramics",
+            "l": 1314,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1315,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "陶瓷"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_ceramics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1315,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1295,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1301,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1303,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1304,
+        "key": "can_construct"
+      },
+      {
+        "line": 1327,
+        "key": "on_complete"
+      },
+      {
+        "line": 1329,
+        "key": "next_building"
+      },
+      {
+        "line": 1330,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "jar_packing_workshops_2": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1338,
+    "name": null,
+    "costs": [
+      {
+        "line": 1353,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1339,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1355,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1936,
+            "key": "jar_packing_workshops_prosperity_tier_2"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "jar_packing_workshops_prosperity_tier_2",
+        "value": 0.02
+      },
+      {
+        "line": 1358,
+        "resolution": "scalar-alias",
+        "name": "茶叶购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1941,
+            "key": "jar_packing_workshops_tea_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_tea_buy_price_mult",
+        "raw": "jar_packing_workshops_tea_buy_price_mult",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1368,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1367,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1940,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need",
+            "value": 0.03
+          },
+          {
+            "line": 1372,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1371,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 519,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1360,
+        "tests": [
+          {
+            "v": "trade_good_ceramics",
+            "l": 1361,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1362,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1363,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "陶瓷"
+        ],
+        "times": {
+          "line": 1363,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_ceramics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1362,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1341,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1342,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1348,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1350,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1351,
+        "key": "can_construct"
+      },
+      {
+        "line": 1376,
+        "key": "on_complete"
+      },
+      {
+        "line": 1378,
+        "key": "next_building"
+      }
+    ]
+  },
+  "jar_packing_workshops_3": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1386,
+    "name": null,
+    "costs": [
+      {
+        "line": 1401,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1387,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1403,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1937,
+            "key": "jar_packing_workshops_prosperity_tier_3"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "jar_packing_workshops_prosperity_tier_3",
+        "value": 0.03
+      },
+      {
+        "line": 1406,
+        "resolution": "scalar-alias",
+        "name": "茶叶购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1941,
+            "key": "jar_packing_workshops_tea_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_tea_buy_price_mult",
+        "raw": "jar_packing_workshops_tea_buy_price_mult",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1416,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1415,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1940,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need",
+            "value": 0.03
+          },
+          {
+            "line": 1420,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1419,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 519,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1408,
+        "tests": [
+          {
+            "v": "trade_good_ceramics",
+            "l": 1409,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1410,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1411,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "陶瓷"
+        ],
+        "times": {
+          "line": 1411,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_ceramics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1410,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1389,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1390,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1396,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1398,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1399,
+        "key": "can_construct"
+      },
+      {
+        "line": 1424,
+        "key": "on_complete"
+      },
+      {
+        "line": 1426,
+        "key": "next_building"
+      }
+    ]
+  },
+  "jar_packing_workshops_4": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1434,
+    "name": null,
+    "costs": [
+      {
+        "line": 1449,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1435,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1451,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1938,
+            "key": "jar_packing_workshops_prosperity_tier_4"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "jar_packing_workshops_prosperity_tier_4",
+        "value": 0.04
+      },
+      {
+        "line": 1454,
+        "resolution": "scalar-alias",
+        "name": "茶叶购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1941,
+            "key": "jar_packing_workshops_tea_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_tea_buy_price_mult",
+        "raw": "jar_packing_workshops_tea_buy_price_mult",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1464,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1463,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1940,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need",
+            "value": 0.03
+          },
+          {
+            "line": 1468,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1467,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 519,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1456,
+        "tests": [
+          {
+            "v": "trade_good_ceramics",
+            "l": 1457,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1458,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1459,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "陶瓷"
+        ],
+        "times": {
+          "line": 1459,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_ceramics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1458,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1437,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1438,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1444,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1446,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1447,
+        "key": "can_construct"
+      },
+      {
+        "line": 1472,
+        "key": "on_complete"
+      },
+      {
+        "line": 1474,
+        "key": "next_building"
+      }
+    ]
+  },
+  "jar_packing_workshops_5": {
+    "path": "common/buildings/resource_district_buildings/tea_district_buildings.txt",
+    "line": 1482,
+    "name": "罐装作坊 V",
+    "costs": [
+      {
+        "line": 1497,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1483,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1499,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1939,
+            "key": "jar_packing_workshops_prosperity_tier_5"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "jar_packing_workshops_prosperity_tier_5",
+        "value": 0.05
+      },
+      {
+        "line": 1502,
+        "resolution": "scalar-alias",
+        "name": "茶叶购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1941,
+            "key": "jar_packing_workshops_tea_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_tea_buy_price_mult",
+        "raw": "jar_packing_workshops_tea_buy_price_mult",
+        "value": -0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1512,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1511,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1940,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need",
+            "value": 0.03
+          },
+          {
+            "line": 1516,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1515,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 519,
+                "key": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "jar_packing_workshops_agricultural_tax_per_ceramics_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1504,
+        "tests": [
+          {
+            "v": "trade_good_ceramics",
+            "l": 1505,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "luxury_resource_need",
+            "l": 1506,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1507,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "陶瓷"
+        ],
+        "times": {
+          "line": 1507,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_ceramics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1506,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 25,
+              "key": "luxury_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "luxury_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1485,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1486,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1492,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1494,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1495,
+        "key": "can_construct"
+      },
+      {
+        "line": 1520,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

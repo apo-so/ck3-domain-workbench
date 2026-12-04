@@ -1,0 +1,3099 @@
+{
+  "great_project_cathedral_01": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 60,
+    "name": "罗马式大座堂",
+    "costs": [],
+    "days": null,
+    "base": [
+      {
+        "line": 112,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 113,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "10",
+        "value": 10
+      },
+      {
+        "line": 117,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 118,
+        "resolution": "literal",
+        "name": "控制力基准值",
+        "scope": "county_modifier",
+        "key": "control_baseline_add",
+        "raw": "10",
+        "value": 10
+      },
+      {
+        "line": 119,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 123,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/pam_values.txt",
+            "line": 1963,
+            "key": "pam_cathedral_province_size_baseline_tier_1"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "pam_cathedral_province_size_baseline_tier_1",
+        "value": 10
+      },
+      {
+        "line": 124,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 127,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 128,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 160,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 9,
+                "key": "special_building_need_tax"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "special_building_need_tax",
+            "value": 0.1
+          }
+        ],
+        "line": 152,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 153,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 154,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 155,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 156,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 155,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 154,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 4"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 68,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_romanesque_01_a_mesh\"",
+            "l": 69,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 70,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_grand_cathedral",
+            "l": 71,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 72,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 72,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 72,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 72,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"catholic_gfx\"",
+                "l": 73,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 73,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 74,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 74,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 74,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 67,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 78,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_orthodox_01_a_mesh\"",
+            "l": 79,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 80,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_orthodox_grand_cathedral",
+            "l": 81,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle\"",
+                "l": 82,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 82,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 82,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 82,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "byzantine_building_gfx",
+                "l": 83,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "caucasian_building_gfx",
+                "l": 83,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 83,
+            "k": "graphical_cultures",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"orthodox_gfx\"",
+                "l": 84,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 84,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 85,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 85,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 85,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 77,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 88,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_romanesque_01_a_mesh\"",
+            "l": 89,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 90,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_grand_cathedral",
+            "l": 91,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 92,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 92,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 92,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 92,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 93,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 93,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 93,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 87,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": "pam_cathedral_01",
+        "l": 151,
+        "k": "great_project_type",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 61,
+        "key": "effect_desc"
+      },
+      {
+        "line": 65,
+        "key": "type_icon"
+      },
+      {
+        "line": 98,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 102,
+        "key": "is_enabled"
+      },
+      {
+        "line": 109,
+        "key": "show_disabled"
+      },
+      {
+        "line": 131,
+        "key": "on_complete"
+      },
+      {
+        "line": 150,
+        "key": "next_building"
+      },
+      {
+        "line": 165,
+        "key": "flag"
+      },
+      {
+        "line": 166,
+        "key": "flag"
+      }
+    ]
+  },
+  "great_project_cathedral_02": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 169,
+    "name": "哥特式大座堂",
+    "costs": [],
+    "days": null,
+    "base": [
+      {
+        "line": 217,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.5",
+        "value": 0.5
+      },
+      {
+        "line": 218,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "15",
+        "value": 15
+      },
+      {
+        "line": 222,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 223,
+        "resolution": "literal",
+        "name": "控制力基准值",
+        "scope": "county_modifier",
+        "key": "control_baseline_add",
+        "raw": "15",
+        "value": 15
+      },
+      {
+        "line": 224,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 228,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/pam_values.txt",
+            "line": 1964,
+            "key": "pam_cathedral_province_size_baseline_tier_2"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "pam_cathedral_province_size_baseline_tier_2",
+        "value": 30
+      },
+      {
+        "line": 229,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 232,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 233,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 266,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 9,
+                "key": "special_building_need_tax"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "special_building_need_tax",
+            "value": 0.1
+          }
+        ],
+        "line": 258,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 259,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 260,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 261,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 262,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 261,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 260,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 4"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 176,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_gothic_01_a_mesh\"",
+            "l": 177,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 178,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_gothic_cathedral",
+            "l": 179,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 180,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 180,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 180,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 180,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"catholic_gfx\"",
+                "l": 181,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 181,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 182,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 182,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 182,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 175,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 185,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_orthodox_02_a_mesh\"",
+            "l": 186,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 187,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_orthodox_grand_cathedral",
+            "l": 188,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle\"",
+                "l": 189,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 189,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 189,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 189,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "byzantine_building_gfx",
+                "l": 190,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "caucasian_building_gfx",
+                "l": 190,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 190,
+            "k": "graphical_cultures",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"orthodox_gfx\"",
+                "l": 191,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 191,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 192,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 192,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 192,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 184,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 195,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_gothic_01_a_mesh\"",
+            "l": 196,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 197,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_gothic_cathedral",
+            "l": 198,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 199,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 199,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 199,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 199,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 200,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 200,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 200,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 194,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": "pam_cathedral_02",
+        "l": 256,
+        "k": "great_project_type",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 170,
+        "key": "effect_desc"
+      },
+      {
+        "line": 174,
+        "key": "type_icon"
+      },
+      {
+        "line": 203,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 207,
+        "key": "is_enabled"
+      },
+      {
+        "line": 214,
+        "key": "show_disabled"
+      },
+      {
+        "line": 236,
+        "key": "on_complete"
+      },
+      {
+        "line": 255,
+        "key": "next_building"
+      },
+      {
+        "line": 271,
+        "key": "flag"
+      },
+      {
+        "line": 272,
+        "key": "flag"
+      }
+    ]
+  },
+  "great_project_cathedral_03": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 275,
+    "name": "火焰式尖顶大座堂",
+    "costs": [],
+    "days": null,
+    "base": [
+      {
+        "line": 323,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.75",
+        "value": 0.75
+      },
+      {
+        "line": 324,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "20",
+        "value": 20
+      },
+      {
+        "line": 328,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 329,
+        "resolution": "literal",
+        "name": "控制力基准值",
+        "scope": "county_modifier",
+        "key": "control_baseline_add",
+        "raw": "20",
+        "value": 20
+      },
+      {
+        "line": 330,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 334,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/pam_values.txt",
+            "line": 1965,
+            "key": "pam_cathedral_province_size_baseline_tier_3"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "pam_cathedral_province_size_baseline_tier_3",
+        "value": 60
+      },
+      {
+        "line": 335,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 338,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 339,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 371,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 9,
+                "key": "special_building_need_tax"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "special_building_need_tax",
+            "value": 0.1
+          }
+        ],
+        "line": 363,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 364,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 365,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 366,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 367,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 366,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 365,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 4"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 282,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_gothic_02_a_mesh\"",
+            "l": 283,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 284,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_gothic_cathedral",
+            "l": 285,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 286,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 286,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 286,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 286,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"catholic_gfx\"",
+                "l": 287,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 287,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 288,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 288,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 288,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 281,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 291,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_orthodox_02_a_mesh\"",
+            "l": 292,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 293,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_orthodox_grand_cathedral",
+            "l": 294,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Castle/mediterranean_castle\"",
+                "l": 295,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 295,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 295,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 295,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "byzantine_building_gfx",
+                "l": 296,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "caucasian_building_gfx",
+                "l": 296,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 296,
+            "k": "graphical_cultures",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"orthodox_gfx\"",
+                "l": 297,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 297,
+            "k": "graphical_faiths",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 298,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 298,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 298,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 290,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 301,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_generic_gothic_02_a_mesh\"",
+            "l": 302,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "by_god_alone",
+            "l": 303,
+            "k": "requires_dlc_flag",
+            "o": "="
+          },
+          {
+            "v": "@illustration_catholic_gothic_cathedral",
+            "l": 304,
+            "k": "illustration",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "\"event:/SFX/Ambience/3DMapEmitters/Holdings/Temples/church_temple\"",
+                "l": 305,
+                "k": "soundeffect",
+                "o": "="
+              },
+              {
+                "v": [
+                  {
+                    "v": "0",
+                    "l": 305,
+                    "k": "\"Tier\"",
+                    "o": "="
+                  }
+                ],
+                "l": 305,
+                "k": "soundparameter",
+                "o": "="
+              }
+            ],
+            "l": 305,
+            "k": "soundeffect",
+            "o": "="
+          },
+          {
+            "v": [
+              {
+                "v": "graphical_western",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mena",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_india",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_mediterranean",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_steppe",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_east_asia",
+                "l": 306,
+                "k": null,
+                "o": null
+              },
+              {
+                "v": "graphical_siberia",
+                "l": 306,
+                "k": null,
+                "o": null
+              }
+            ],
+            "l": 306,
+            "k": "graphical_regions",
+            "o": "="
+          }
+        ],
+        "l": 300,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": "pam_cathedral_03",
+        "l": 361,
+        "k": "great_project_type",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 276,
+        "key": "effect_desc"
+      },
+      {
+        "line": 280,
+        "key": "type_icon"
+      },
+      {
+        "line": 309,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 313,
+        "key": "is_enabled"
+      },
+      {
+        "line": 320,
+        "key": "show_disabled"
+      },
+      {
+        "line": 342,
+        "key": "on_complete"
+      },
+      {
+        "line": 376,
+        "key": "flag"
+      },
+      {
+        "line": 377,
+        "key": "flag"
+      }
+    ]
+  },
+  "pam_abbey_of_st_gall_01": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 383,
+    "name": "圣加仑修道院",
+    "costs": [
+      {
+        "line": 398,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "700",
+        "currency": "gold",
+        "value": 700
+      }
+    ],
+    "days": {
+      "line": 389,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 401,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 402,
+        "resolution": "literal",
+        "name": "每月生活方式的经验值",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_lifestyle_xp_gain_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 403,
+        "resolution": "literal",
+        "name": "礼仪创建与改革花费",
+        "scope": "county_holder_character_modifier",
+        "key": "rite_creation_piety_cost_mult",
+        "raw": "-0.1",
+        "value": -0.1
+      },
+      {
+        "line": 407,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 408,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 409,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "county_modifier",
+        "key": "monthly_control_change_when_below_baseline_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 413,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "monthly_religious_tax",
+        "raw": "0.5",
+        "value": 0.5
+      },
+      {
+        "line": 414,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 417,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 418,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 443,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "county_holder_character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 436,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 437,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 438,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 439,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 439,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 438,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 385,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_building_abbey_of_st_gall_mesh\"",
+            "l": 386,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 384,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 390,
+        "key": "type_icon"
+      },
+      {
+        "line": 392,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 394,
+        "key": "is_enabled"
+      },
+      {
+        "line": 421,
+        "key": "on_complete"
+      },
+      {
+        "line": 448,
+        "key": "flag"
+      },
+      {
+        "line": 449,
+        "key": "flag"
+      },
+      {
+        "line": 450,
+        "key": "flag"
+      }
+    ]
+  },
+  "pam_palais_de_papes_01": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 456,
+    "name": "教宗宫",
+    "costs": [
+      {
+        "line": 472,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 462,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 475,
+        "resolution": "literal",
+        "name": "谋略",
+        "scope": "county_holder_character_modifier",
+        "key": "intrigue",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 476,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 477,
+        "resolution": "literal",
+        "name": "礼仪创建与改革花费",
+        "scope": "county_holder_character_modifier",
+        "key": "rite_creation_piety_cost_mult",
+        "raw": "-0.1",
+        "value": -0.1
+      },
+      {
+        "line": 481,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 482,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 483,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "county_modifier",
+        "key": "monthly_control_change_when_below_baseline_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 487,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "province_modifier",
+        "key": "monthly_religious_tax",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 490,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 515,
+            "resolution": "scalar-alias",
+            "name": "控制力基准值",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 11,
+                "key": "special_building_need_control"
+              }
+            ],
+            "key": "control_baseline_add",
+            "raw": "special_building_need_control",
+            "value": 2
+          }
+        ],
+        "line": 508,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 509,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 510,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 511,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 511,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 510,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 458,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_building_palais_de_papes_mesh\"",
+            "l": 459,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 457,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 463,
+        "key": "type_icon"
+      },
+      {
+        "line": 465,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 466,
+        "key": "can_construct"
+      },
+      {
+        "line": 468,
+        "key": "is_enabled"
+      },
+      {
+        "line": 493,
+        "key": "on_complete"
+      },
+      {
+        "line": 520,
+        "key": "flag"
+      },
+      {
+        "line": 521,
+        "key": "flag"
+      },
+      {
+        "line": 522,
+        "key": "flag"
+      }
+    ]
+  },
+  "pam_lateran_basilica_01": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 528,
+    "name": "拉特朗圣若望大殿",
+    "costs": [
+      {
+        "line": 544,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 534,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 547,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.35",
+        "value": 0.35
+      },
+      {
+        "line": 548,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 549,
+        "resolution": "literal",
+        "name": "每月生活方式的经验值",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_lifestyle_xp_gain_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 553,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 554,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 555,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "county_modifier",
+        "key": "monthly_control_change_when_below_baseline_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 556,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 564,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 567,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 568,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 569,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 561,
+            "resolution": "literal",
+            "name": "民政税",
+            "scope": "province_culture_modifier",
+            "key": "monthly_civic_tax",
+            "raw": "0.4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "civic_religion_cathedral_civic_tax",
+            "l": 560,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 559,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 593,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "county_holder_character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 587,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 588,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 589,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 589,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 606,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 9,
+                "key": "special_building_need_tax"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "special_building_need_tax",
+            "value": 0.1
+          }
+        ],
+        "line": 598,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 599,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 600,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 601,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 602,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 601,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 600,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 530,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_building_lateran_palace_mesh\"",
+            "l": 531,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 529,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 535,
+        "key": "type_icon"
+      },
+      {
+        "line": 537,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 538,
+        "key": "can_construct"
+      },
+      {
+        "line": 540,
+        "key": "is_enabled"
+      },
+      {
+        "line": 572,
+        "key": "on_complete"
+      },
+      {
+        "line": 611,
+        "key": "flag"
+      },
+      {
+        "line": 612,
+        "key": "flag"
+      },
+      {
+        "line": 613,
+        "key": "flag"
+      }
+    ]
+  },
+  "pam_reims_cathedral_01": {
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 619,
+    "name": "兰斯大教堂",
+    "costs": [
+      {
+        "line": 635,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 625,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 638,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 639,
+        "resolution": "literal",
+        "name": "每月威望",
+        "scope": "character_modifier",
+        "key": "monthly_prestige_gain_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 640,
+        "resolution": "literal",
+        "name": "神职人员好感度",
+        "scope": "character_modifier",
+        "key": "clergy_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 644,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 645,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_modifier",
+        "key": "prosperity_growth_factor",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 646,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "county_modifier",
+        "key": "monthly_control_change_when_below_baseline_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 647,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 655,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 658,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 659,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 652,
+            "resolution": "literal",
+            "name": "民政税",
+            "scope": "province_culture_modifier",
+            "key": "monthly_civic_tax",
+            "raw": "0.4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "civic_religion_cathedral_civic_tax",
+            "l": 651,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 650,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 685,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 9,
+                "key": "special_building_need_tax"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "special_building_need_tax",
+            "value": 0.1
+          }
+        ],
+        "line": 677,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 678,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 679,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 680,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 681,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 680,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 679,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 621,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"pam_building_reims_cathedral_mesh\"",
+            "l": 622,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 620,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 626,
+        "key": "type_icon"
+      },
+      {
+        "line": 628,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 629,
+        "key": "can_construct"
+      },
+      {
+        "line": 631,
+        "key": "is_enabled"
+      },
+      {
+        "line": 662,
+        "key": "on_complete"
+      },
+      {
+        "line": 690,
+        "key": "flag"
+      },
+      {
+        "line": 691,
+        "key": "flag"
+      },
+      {
+        "line": 692,
+        "key": "flag"
+      }
+    ]
+  }
+}

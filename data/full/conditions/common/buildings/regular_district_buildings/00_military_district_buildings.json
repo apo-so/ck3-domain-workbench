@@ -1,0 +1,674 @@
+{
+  "horse_archer_paddocks_1": {
+    "name": "弓骑兵检阅场",
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1563,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（已建有该建筑等级或更高等级：部落建筑），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主））；前述分支均不适用时（至少满足一项（地形为草原；该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主）））",
+        "line": 1570,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "tribe_01",
+                    "line": 1572,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1572,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "unlock_horse_archer_paddocks_building",
+                    "line": 1573,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1573,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1571,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "terrain",
+                    "v": "steppe",
+                    "line": 1577,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "unlock_horse_archer_paddocks_building",
+                        "line": 1578,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 1578,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1576,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1575,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/09_mpo_traditions.txt",
+            "line": 252,
+            "trigger": "tradition_devoted_horsemanship:unlock_horse_archer_paddocks_building"
+          },
+          {
+            "path": "common/culture/traditions/00_regional_traditions.txt",
+            "line": 608,
+            "trigger": "tradition_horse_lords:unlock_horse_archer_paddocks_building"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1584,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1585,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "horse_archer_paddocks_2": {
+    "name": "弓骑兵检阅场 II",
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1656,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1660,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（已建有该建筑等级或更高等级：部落建筑），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主））；前述分支均不适用时（至少满足一项（地形为草原；该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主）））",
+        "line": 1663,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "tribe_01",
+                    "line": 1665,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1665,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "unlock_horse_archer_paddocks_building",
+                    "line": 1666,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1666,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1664,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "terrain",
+                    "v": "steppe",
+                    "line": 1670,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "unlock_horse_archer_paddocks_building",
+                        "line": 1671,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 1671,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1669,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1668,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/09_mpo_traditions.txt",
+            "line": 252,
+            "trigger": "tradition_devoted_horsemanship:unlock_horse_archer_paddocks_building"
+          },
+          {
+            "path": "common/culture/traditions/00_regional_traditions.txt",
+            "line": 608,
+            "trigger": "tradition_horse_lords:unlock_horse_archer_paddocks_building"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1677,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1678,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "horse_archer_paddocks_3": {
+    "name": "弓骑兵检阅场 III",
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1755,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1759,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（已建有该建筑等级或更高等级：部落建筑），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主））；前述分支均不适用时（至少满足一项（地形为草原；该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主）））",
+        "line": 1762,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "tribe_01",
+                    "line": 1764,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1764,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "unlock_horse_archer_paddocks_building",
+                    "line": 1765,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1765,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1763,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "terrain",
+                    "v": "steppe",
+                    "line": 1769,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "unlock_horse_archer_paddocks_building",
+                        "line": 1770,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 1770,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1768,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1767,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/09_mpo_traditions.txt",
+            "line": 252,
+            "trigger": "tradition_devoted_horsemanship:unlock_horse_archer_paddocks_building"
+          },
+          {
+            "path": "common/culture/traditions/00_regional_traditions.txt",
+            "line": 608,
+            "trigger": "tradition_horse_lords:unlock_horse_archer_paddocks_building"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1776,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1777,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "horse_archer_paddocks_4": {
+    "name": "弓骑兵检阅场 IV",
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1855,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1859,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（已建有该建筑等级或更高等级：部落建筑），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主））；前述分支均不适用时（至少满足一项（地形为草原；该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主）））",
+        "line": 1862,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "tribe_01",
+                    "line": 1864,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1864,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "unlock_horse_archer_paddocks_building",
+                    "line": 1865,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1865,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1863,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "terrain",
+                    "v": "steppe",
+                    "line": 1869,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "unlock_horse_archer_paddocks_building",
+                        "line": 1870,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 1870,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1868,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1867,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/09_mpo_traditions.txt",
+            "line": 252,
+            "trigger": "tradition_devoted_horsemanship:unlock_horse_archer_paddocks_building"
+          },
+          {
+            "path": "common/culture/traditions/00_regional_traditions.txt",
+            "line": 608,
+            "trigger": "tradition_horse_lords:unlock_horse_archer_paddocks_building"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1876,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1877,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "horse_archer_paddocks_5": {
+    "name": "弓骑兵检阅场 V",
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1955,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1958,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（已建有该建筑等级或更高等级：部落建筑），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主））；前述分支均不适用时（至少满足一项（地形为草原；该对象的文化：所检查的文化须具备该规则（原版赋予来源：鞍马为家、马上领主）））",
+        "line": 1961,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "tribe_01",
+                    "line": 1963,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1963,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "unlock_horse_archer_paddocks_building",
+                    "line": 1964,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1964,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1962,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "terrain",
+                    "v": "steppe",
+                    "line": 1968,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "unlock_horse_archer_paddocks_building",
+                        "line": 1969,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 1969,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 1967,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1966,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/09_mpo_traditions.txt",
+            "line": 252,
+            "trigger": "tradition_devoted_horsemanship:unlock_horse_archer_paddocks_building"
+          },
+          {
+            "path": "common/culture/traditions/00_regional_traditions.txt",
+            "line": 608,
+            "trigger": "tradition_horse_lords:unlock_horse_archer_paddocks_building"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 1975,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1976,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,3294 @@
+{
+  "horse_archer_paddocks_1": {
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1563,
+    "name": "弓骑兵检阅场",
+    "costs": [
+      {
+        "line": 1566,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 1567,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1588,
+        "resolution": "scalar-alias",
+        "name": "军队行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1554,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "@high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          }
+        ],
+        "key": "movement_speed",
+        "raw": "high_movement_speed_tier_1",
+        "value": 0.02
+      },
+      {
+        "line": 1589,
+        "resolution": "scalar-alias",
+        "name": "劫掠时的陆地行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1554,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "@high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          }
+        ],
+        "key": "movement_speed_land_raiding",
+        "raw": "high_movement_speed_tier_1",
+        "value": 0.02
+      },
+      {
+        "line": 1592,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1087,
+            "key": "normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 813,
+            "key": "@normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 132,
+            "key": "normal_damage_mult_base"
+          }
+        ],
+        "key": "stationed_archer_cavalry_damage_mult",
+        "raw": "normal_maa_damage_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 1593,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1127,
+            "key": "normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 853,
+            "key": "@normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 145,
+            "key": "normal_toughness_mult_base"
+          }
+        ],
+        "key": "stationed_archer_cavalry_toughness_mult",
+        "raw": "normal_maa_toughness_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 1603,
+        "resolution": "scalar-alias",
+        "name": "马出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_horses_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1597,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 1598,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵坚韧",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1117,
+                "key": "low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 843,
+                "key": "@low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 144,
+                "key": "low_toughness_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_toughness_mult",
+            "raw": "low_maa_toughness_tier_1",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_cavalry_buildings_bonuses",
+            "l": 1596,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1595,
+        "key": "county_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "leather_permitted",
+            "l": 1606,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "price_basic_building_1",
+            "l": 1607,
+            "k": "trade_good_leather_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1605,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1615,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1609,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1610,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1611,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1611,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 1626,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1619,
+        "tests": [
+          {
+            "v": "trade_good_leather",
+            "l": 1620,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1621,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1622,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "皮革"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_leather"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1621,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 1637,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1630,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1631,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1632,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1633,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1632,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1564,
+        "key": "type_icon"
+      },
+      {
+        "line": 1565,
+        "key": "next_building"
+      },
+      {
+        "line": 1568,
+        "key": "can_construct"
+      },
+      {
+        "line": 1570,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1582,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1584,
+        "key": "is_enabled"
+      }
+    ]
+  },
+  "horse_archer_paddocks_2": {
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1656,
+    "name": null,
+    "costs": [
+      {
+        "line": 1658,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1659,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1681,
+        "resolution": "scalar-alias",
+        "name": "军队行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1555,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "@high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed",
+        "raw": "high_movement_speed_tier_2",
+        "value": 0.04
+      },
+      {
+        "line": 1682,
+        "resolution": "scalar-alias",
+        "name": "劫掠时的陆地行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1555,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "@high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed_land_raiding",
+        "raw": "high_movement_speed_tier_2",
+        "value": 0.04
+      },
+      {
+        "line": 1685,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1088,
+            "key": "normal_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 814,
+            "key": "@normal_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 813,
+            "key": "normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 132,
+            "key": "normal_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_damage_mult",
+        "raw": "normal_maa_damage_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 1686,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1128,
+            "key": "normal_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 854,
+            "key": "@normal_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 853,
+            "key": "normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 145,
+            "key": "normal_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_toughness_mult",
+        "raw": "normal_maa_toughness_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 1696,
+        "resolution": "scalar-alias",
+        "name": "马出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_horses_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1690,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1078,
+                "key": "low_maa_damage_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 804,
+                "key": "@low_maa_damage_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_2",
+            "value": 0.05
+          },
+          {
+            "line": 1691,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵坚韧",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1118,
+                "key": "low_maa_toughness_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 844,
+                "key": "@low_maa_toughness_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 843,
+                "key": "low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 144,
+                "key": "low_toughness_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_toughness_mult",
+            "raw": "low_maa_toughness_tier_2",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_cavalry_buildings_bonuses",
+            "l": 1689,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1688,
+        "key": "county_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "leather_permitted",
+            "l": 1699,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "price_basic_building_1",
+            "l": 1700,
+            "k": "trade_good_leather_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1698,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1710,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1702,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1703,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1704,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1706,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1706,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1704,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 1723,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1714,
+        "tests": [
+          {
+            "v": "trade_good_leather",
+            "l": 1715,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1716,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1718,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1719,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "皮革"
+        ],
+        "times": {
+          "line": 1718,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_leather"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1716,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 1736,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1727,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1728,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1729,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1731,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1732,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1731,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1729,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1657,
+        "key": "next_building"
+      },
+      {
+        "line": 1660,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1661,
+        "key": "can_construct"
+      },
+      {
+        "line": 1663,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1675,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1677,
+        "key": "is_enabled"
+      }
+    ]
+  },
+  "horse_archer_paddocks_3": {
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1755,
+    "name": null,
+    "costs": [
+      {
+        "line": 1757,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 1758,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1780,
+        "resolution": "scalar-alias",
+        "name": "军队行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1556,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "@high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed",
+        "raw": "high_movement_speed_tier_3",
+        "value": 0.06
+      },
+      {
+        "line": 1781,
+        "resolution": "scalar-alias",
+        "name": "劫掠时的陆地行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1556,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "@high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed_land_raiding",
+        "raw": "high_movement_speed_tier_3",
+        "value": 0.06
+      },
+      {
+        "line": 1784,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1089,
+            "key": "normal_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 815,
+            "key": "@normal_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 814,
+            "key": "normal_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 813,
+            "key": "normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 132,
+            "key": "normal_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_damage_mult",
+        "raw": "normal_maa_damage_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 1785,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1129,
+            "key": "normal_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 855,
+            "key": "@normal_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 854,
+            "key": "normal_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 853,
+            "key": "normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 145,
+            "key": "normal_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_toughness_mult",
+        "raw": "normal_maa_toughness_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 1786,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵掩护",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1227,
+            "key": "normal_maa_screen_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 935,
+            "key": "@normal_maa_screen_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 934,
+            "key": "normal_maa_screen_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 933,
+            "key": "normal_maa_screen_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 192,
+            "key": "normal_screen_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_screen_mult",
+        "raw": "normal_maa_screen_tier_3",
+        "value": 0.25
+      },
+      {
+        "line": 1796,
+        "resolution": "scalar-alias",
+        "name": "马出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_horses_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1790,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1079,
+                "key": "low_maa_damage_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 805,
+                "key": "@low_maa_damage_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 804,
+                "key": "low_maa_damage_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_3",
+            "value": 0.075
+          },
+          {
+            "line": 1791,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵坚韧",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1119,
+                "key": "low_maa_toughness_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 845,
+                "key": "@low_maa_toughness_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 844,
+                "key": "low_maa_toughness_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 843,
+                "key": "low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 144,
+                "key": "low_toughness_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_toughness_mult",
+            "raw": "low_maa_toughness_tier_3",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_cavalry_buildings_bonuses",
+            "l": 1789,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1788,
+        "key": "county_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "leather_permitted",
+            "l": 1799,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "price_basic_building_1",
+            "l": 1800,
+            "k": "trade_good_leather_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1798,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1810,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1802,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1803,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1804,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1806,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1806,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1804,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      },
+      {
+        "effects": [
+          {
+            "line": 1823,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1814,
+        "tests": [
+          {
+            "v": "trade_good_leather",
+            "l": 1815,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1816,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1818,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1819,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "皮革"
+        ],
+        "times": {
+          "line": 1818,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_leather"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1816,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      },
+      {
+        "effects": [
+          {
+            "line": 1836,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1827,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1828,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1829,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1831,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1832,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1831,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1829,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1756,
+        "key": "next_building"
+      },
+      {
+        "line": 1759,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1760,
+        "key": "can_construct"
+      },
+      {
+        "line": 1762,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1774,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1776,
+        "key": "is_enabled"
+      }
+    ]
+  },
+  "horse_archer_paddocks_4": {
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1855,
+    "name": null,
+    "costs": [
+      {
+        "line": 1857,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 1858,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1880,
+        "resolution": "scalar-alias",
+        "name": "军队行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1557,
+            "key": "high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1026,
+            "key": "@high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed",
+        "raw": "high_movement_speed_tier_4",
+        "value": 0.08
+      },
+      {
+        "line": 1881,
+        "resolution": "scalar-alias",
+        "name": "劫掠时的陆地行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1557,
+            "key": "high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1026,
+            "key": "@high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed_land_raiding",
+        "raw": "high_movement_speed_tier_4",
+        "value": 0.08
+      },
+      {
+        "line": 1884,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1090,
+            "key": "normal_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 816,
+            "key": "@normal_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 815,
+            "key": "normal_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 814,
+            "key": "normal_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 813,
+            "key": "normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 132,
+            "key": "normal_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_damage_mult",
+        "raw": "normal_maa_damage_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 1885,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1130,
+            "key": "normal_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 856,
+            "key": "@normal_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 855,
+            "key": "normal_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 854,
+            "key": "normal_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 853,
+            "key": "normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 145,
+            "key": "normal_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_toughness_mult",
+        "raw": "normal_maa_toughness_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 1886,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵掩护",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1228,
+            "key": "normal_maa_screen_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 936,
+            "key": "@normal_maa_screen_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 935,
+            "key": "normal_maa_screen_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 934,
+            "key": "normal_maa_screen_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 933,
+            "key": "normal_maa_screen_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 192,
+            "key": "normal_screen_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_screen_mult",
+        "raw": "normal_maa_screen_tier_4",
+        "value": 0.3
+      },
+      {
+        "line": 1896,
+        "resolution": "scalar-alias",
+        "name": "马出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_horses_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1890,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1080,
+                "key": "low_maa_damage_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 806,
+                "key": "@low_maa_damage_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 805,
+                "key": "low_maa_damage_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 804,
+                "key": "low_maa_damage_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_4",
+            "value": 0.1
+          },
+          {
+            "line": 1891,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵坚韧",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1120,
+                "key": "low_maa_toughness_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 846,
+                "key": "@low_maa_toughness_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 845,
+                "key": "low_maa_toughness_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 844,
+                "key": "low_maa_toughness_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 843,
+                "key": "low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 144,
+                "key": "low_toughness_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_toughness_mult",
+            "raw": "low_maa_toughness_tier_4",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_cavalry_buildings_bonuses",
+            "l": 1889,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1888,
+        "key": "county_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "leather_permitted",
+            "l": 1899,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "price_basic_building_1",
+            "l": 1900,
+            "k": "trade_good_leather_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1898,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1910,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1902,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1903,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1904,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1906,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1906,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1904,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      },
+      {
+        "effects": [
+          {
+            "line": 1923,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1914,
+        "tests": [
+          {
+            "v": "trade_good_leather",
+            "l": 1915,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1916,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1918,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1919,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "皮革"
+        ],
+        "times": {
+          "line": 1918,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_leather"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1916,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      },
+      {
+        "effects": [
+          {
+            "line": 1936,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 1927,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1928,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1929,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1931,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1932,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1931,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1929,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1856,
+        "key": "next_building"
+      },
+      {
+        "line": 1859,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1860,
+        "key": "can_construct"
+      },
+      {
+        "line": 1862,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1874,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1876,
+        "key": "is_enabled"
+      }
+    ]
+  },
+  "horse_archer_paddocks_5": {
+    "path": "common/buildings/regular_district_buildings/00_military_district_buildings.txt",
+    "line": 1955,
+    "name": "弓骑兵检阅场 V",
+    "costs": [
+      {
+        "line": 1956,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 1957,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 1979,
+        "resolution": "scalar-alias",
+        "name": "军队行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1558,
+            "key": "high_movement_speed_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1027,
+            "key": "@high_movement_speed_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1026,
+            "key": "high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed",
+        "raw": "high_movement_speed_tier_5",
+        "value": 0.1
+      },
+      {
+        "line": 1980,
+        "resolution": "scalar-alias",
+        "name": "劫掠时的陆地行军速度",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1558,
+            "key": "high_movement_speed_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1027,
+            "key": "@high_movement_speed_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1026,
+            "key": "high_movement_speed_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1025,
+            "key": "high_movement_speed_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1024,
+            "key": "high_movement_speed_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1023,
+            "key": "high_movement_speed_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 235,
+            "key": "high_movement_speed_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 240,
+            "key": "high_movement_speed_addition_per_tier"
+          }
+        ],
+        "key": "movement_speed_land_raiding",
+        "raw": "high_movement_speed_tier_5",
+        "value": 0.1
+      },
+      {
+        "line": 1983,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵伤害",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1091,
+            "key": "normal_maa_damage_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 817,
+            "key": "@normal_maa_damage_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 816,
+            "key": "normal_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 815,
+            "key": "normal_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 814,
+            "key": "normal_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 813,
+            "key": "normal_maa_damage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 132,
+            "key": "normal_damage_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 138,
+            "key": "normal_damage_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_damage_mult",
+        "raw": "normal_maa_damage_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 1984,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵坚韧",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1131,
+            "key": "normal_maa_toughness_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 857,
+            "key": "@normal_maa_toughness_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 856,
+            "key": "normal_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 855,
+            "key": "normal_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 854,
+            "key": "normal_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 853,
+            "key": "normal_maa_toughness_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 145,
+            "key": "normal_toughness_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 151,
+            "key": "normal_toughness_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_toughness_mult",
+        "raw": "normal_maa_toughness_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 1985,
+        "resolution": "scalar-alias",
+        "name": "驻扎弓骑兵掩护",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1229,
+            "key": "normal_maa_screen_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 937,
+            "key": "@normal_maa_screen_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 936,
+            "key": "normal_maa_screen_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 935,
+            "key": "normal_maa_screen_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 934,
+            "key": "normal_maa_screen_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 933,
+            "key": "normal_maa_screen_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 192,
+            "key": "normal_screen_mult_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 198,
+            "key": "normal_screen_mult_addition_per_tier"
+          }
+        ],
+        "key": "stationed_archer_cavalry_screen_mult",
+        "raw": "normal_maa_screen_tier_5",
+        "value": 0.35
+      },
+      {
+        "line": 1995,
+        "resolution": "scalar-alias",
+        "name": "马出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_horses_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1989,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1081,
+                "key": "low_maa_damage_tier_5"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 807,
+                "key": "@low_maa_damage_tier_5"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 806,
+                "key": "low_maa_damage_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 805,
+                "key": "low_maa_damage_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 804,
+                "key": "low_maa_damage_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 137,
+                "key": "low_damage_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_5",
+            "value": 0.125
+          },
+          {
+            "line": 1990,
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵坚韧",
+            "scope": "county_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1121,
+                "key": "low_maa_toughness_tier_5"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 847,
+                "key": "@low_maa_toughness_tier_5"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 846,
+                "key": "low_maa_toughness_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 845,
+                "key": "low_maa_toughness_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 844,
+                "key": "low_maa_toughness_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 843,
+                "key": "low_maa_toughness_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 144,
+                "key": "low_toughness_mult_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 150,
+                "key": "low_toughness_mult_addition_per_tier"
+              }
+            ],
+            "key": "stationed_archer_cavalry_toughness_mult",
+            "raw": "low_maa_toughness_tier_5",
+            "value": 0.125
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_cavalry_buildings_bonuses",
+            "l": 1988,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1987,
+        "key": "county_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "leather_permitted",
+            "l": 1998,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "price_basic_building_1",
+            "l": 1999,
+            "k": "trade_good_leather_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1997,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2009,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 2001,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 2002,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 2003,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 2005,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 2005,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 2003,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      },
+      {
+        "effects": [
+          {
+            "line": 2022,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 2013,
+        "tests": [
+          {
+            "v": "trade_good_leather",
+            "l": 2014,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 2015,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 2017,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 2018,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "皮革"
+        ],
+        "times": {
+          "line": 2017,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_leather"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 2015,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      },
+      {
+        "effects": [
+          {
+            "line": 2035,
+            "resolution": "literal",
+            "name": "驻扎弓骑兵追击",
+            "scope": "county_modifier",
+            "key": "stationed_archer_cavalry_pursuit_mult",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "line": 2026,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 2027,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 2028,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 2030,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 2031,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 2030,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 2028,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1958,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1959,
+        "key": "can_construct"
+      },
+      {
+        "line": 1961,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1973,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1975,
+        "key": "is_enabled"
+      }
+    ]
+  }
+}

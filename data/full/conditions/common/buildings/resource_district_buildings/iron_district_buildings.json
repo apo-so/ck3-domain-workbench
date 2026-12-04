@@ -1,0 +1,2788 @@
+{
+  "iron_freeminers_1": {
+    "name": "自由铁矿工",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为铁；不满足（已建有该建筑等级或更高等级：矿井）",
+        "line": 4,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 5,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 5,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "mine_tier_1",
+                "line": 7,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 6,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 14,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "iron_freeminers_2": {
+    "name": "自由铁矿工 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 43,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为铁；不满足（已建有该建筑等级或更高等级：矿井）",
+        "line": 46,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 47,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 47,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "mine_tier_1",
+                "line": 49,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 48,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：勘探）",
+        "line": 52,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_early_medieval_trigger",
+            "v": "yes",
+            "line": 53,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 625,
+            "trigger": "building_mineral_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 57,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "iron_freeminers_3": {
+    "name": "自由铁矿工 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 85,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为铁；不满足（已建有该建筑等级或更高等级：矿井）",
+        "line": 88,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 89,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 89,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "mine_tier_1",
+                "line": 91,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 90,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）",
+        "line": 94,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_high_medieval_trigger",
+            "v": "yes",
+            "line": 95,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 628,
+            "trigger": "building_mineral_high_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 99,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "blast_furnace_1": {
+    "name": "高炉",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 128,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "6",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 6 级",
+        "line": 131,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 132,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 133,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 134,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 134,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：高炉",
+        "line": 136,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_blast_furnaces",
+                "line": 137,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 137,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 139,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "blast_furnace_2": {
+    "name": "高炉 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 169,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "7",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 7 级",
+        "line": 172,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 173,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 174,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 175,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 175,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：高炉",
+        "line": 177,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_blast_furnaces",
+                "line": 178,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 178,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 180,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "blast_furnace_3": {
+    "name": "高炉 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 209,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "8",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 8 级",
+        "line": 212,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 213,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 214,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 215,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 215,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：高炉",
+        "line": 217,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_blast_furnaces",
+                "line": 218,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 218,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 220,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "blast_furnace_4": {
+    "name": "高炉 IV",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 249,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 252,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 253,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 254,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 255,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 255,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：高炉",
+        "line": 257,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_blast_furnaces",
+                "line": 258,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 258,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 260,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "blast_furnace_5": {
+    "name": "高炉 V",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 289,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "10",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 10 级",
+        "line": 292,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 293,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 294,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 295,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 295,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：高炉",
+        "line": 297,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_blast_furnaces",
+                "line": 298,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 298,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 300,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wind_furnace_1": {
+    "name": "风炉",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 330,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 333,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 334,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 335,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 336,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 336,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：乌兹钢",
+        "line": 338,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_wootz_steel",
+                "line": 339,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 339,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 341,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wind_furnace_2": {
+    "name": "风炉 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 371,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 374,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 375,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 376,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 377,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 377,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：乌兹钢",
+        "line": 379,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_wootz_steel",
+                "line": 380,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 380,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 382,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wind_furnace_3": {
+    "name": "风炉 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 411,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "6",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 6 级",
+        "line": 414,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 415,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 416,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 417,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 417,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：乌兹钢",
+        "line": 419,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_wootz_steel",
+                "line": 420,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 420,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 422,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wind_furnace_4": {
+    "name": "风炉 IV",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 451,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "8",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 8 级",
+        "line": 454,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 455,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 456,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 457,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 457,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：乌兹钢",
+        "line": 459,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_wootz_steel",
+                "line": 460,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 460,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 462,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wind_furnace_5": {
+    "name": "风炉 V",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 491,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "10",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 10 级",
+        "line": 494,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；该地块所属伯爵领：本地具备商品生产潜力为铁",
+        "line": 495,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 496,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 497,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 497,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 501,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tool_smith_1": {
+    "name": "工具锻造铺",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 531,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 534,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 535,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 538,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 539,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 537,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 542,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 543,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 541,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 536,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 549,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tool_smith_2": {
+    "name": "工具锻造铺 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 597,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 600,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 601,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 602,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 605,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 606,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 604,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 609,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 610,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 608,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 603,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 616,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tool_smith_3": {
+    "name": "工具锻造铺 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 664,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 667,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 668,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 669,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 672,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 673,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 671,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 676,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 677,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 675,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 670,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 683,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tool_smith_4": {
+    "name": "工具锻造铺 IV",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 731,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 734,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 735,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 736,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 739,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 740,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 738,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 743,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 744,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 742,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 737,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 750,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tool_smith_5": {
+    "name": "工具锻造铺 V",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 798,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 801,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 802,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 803,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 806,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 807,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 805,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 810,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 811,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 809,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 804,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 817,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "weapon_armor_smith_1": {
+    "name": "武器作坊",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 866,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；铁的实际产量高于0",
+        "line": 869,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 870,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 872,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 873,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 871,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 878,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "weapon_armor_smith_2": {
+    "name": "武器作坊 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 925,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 928,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；铁的实际产量高于0",
+        "line": 929,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 930,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 932,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 933,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 931,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 938,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "weapon_armor_smith_3": {
+    "name": "武器作坊 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 985,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 988,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；铁的实际产量高于0",
+        "line": 989,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 990,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 992,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 993,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 991,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 998,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "weapon_armor_smith_4": {
+    "name": "武器作坊 IV",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1045,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1048,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；铁的实际产量高于0",
+        "line": 1049,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1050,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 1052,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 1053,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 1051,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1058,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "weapon_armor_smith_5": {
+    "name": "武器作坊 V",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1105,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1108,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；铁的实际产量高于0",
+        "line": 1109,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1110,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "target",
+                "v": "trade_good_type:trade_good_iron",
+                "line": 1112,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "0",
+                "line": 1113,
+                "op": ">"
+              }
+            ],
+            "k": "production_of_trade_good_type",
+            "v": "{",
+            "line": 1111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1118,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "harness_forge_1": {
+    "name": "甲胄锻坊",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1164,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 1167,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 1170,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1171,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1169,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 1174,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1175,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1173,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1168,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1181,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "harness_forge_2": {
+    "name": "甲胄锻坊 II",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1217,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1220,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 1221,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 1224,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1225,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1223,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 1228,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1229,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1227,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1222,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1235,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "harness_forge_3": {
+    "name": "甲胄锻坊 III",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1271,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1274,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 1275,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 1278,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1279,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1277,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 1282,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1283,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1281,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1276,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1289,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "harness_forge_4": {
+    "name": "甲胄锻坊 IV",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1325,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1328,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 1329,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 1332,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1333,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1331,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 1336,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1337,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1335,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1330,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1343,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "harness_forge_5": {
+    "name": "甲胄锻坊 V",
+    "path": "common/buildings/resource_district_buildings/iron_district_buildings.txt",
+    "line": 1379,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1382,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（铁的实际产量高于0；铜的实际产量高于0）",
+        "line": 1383,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 1386,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1387,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1385,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "target",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 1390,
+                    "op": "="
+                  },
+                  {
+                    "k": "value",
+                    "v": "0",
+                    "line": 1391,
+                    "op": ">"
+                  }
+                ],
+                "k": "production_of_trade_good_type",
+                "v": "{",
+                "line": 1389,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1384,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1397,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

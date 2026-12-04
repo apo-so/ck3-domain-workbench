@@ -1,0 +1,1 @@
+if(!location.hash)history.replaceState(null,'','#v1/general-detail/k04b5it910r9psp/k0jmp6vp10xpui9/1');

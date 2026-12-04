@@ -1,0 +1,728 @@
+{
+  "walls_00": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 4,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（要塞等级低于1；全部满足（要塞等级高于0；以下均不满足（已建有该建筑等级或更高等级：部落建筑；已建有该建筑等级或更高等级：城墙塔楼））；已建有该建筑等级或更高等级：托莱多城墙；已建有该建筑等级或更高等级：卢戈的罗马城墙；已建有该建筑等级或更高等级：卡诺土垒；已建有该建筑等级或更高等级：金色堡；已建有该建筑等级或更高等级：吴哥窟；地产持有者：政体须具备该规则（原版赋予来源：牧民））",
+        "line": 12,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "fort_level",
+                "v": "1",
+                "line": 14,
+                "op": "<"
+              },
+              {
+                "c": [
+                  {
+                    "k": "fort_level",
+                    "v": "0",
+                    "line": 16,
+                    "op": ">"
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_building_or_higher",
+                        "v": "\"tribe_01\"",
+                        "line": 18,
+                        "op": "="
+                      },
+                      {
+                        "k": "has_building_or_higher",
+                        "v": "\"pb_walls_01\"",
+                        "line": 19,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOR",
+                    "v": "{",
+                    "line": 17,
+                    "op": "="
+                  }
+                ],
+                "k": "AND",
+                "v": "{",
+                "line": 15,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"city_wall_of_toledo_01\"",
+                "line": 23,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"roman_wall_of_lugo_01\"",
+                "line": 24,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"kano_walls_01\"",
+                "line": 25,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"jaisalmer_fort_01\"",
+                "line": 26,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"temples_angkor_01\"",
+                "line": 27,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_herder",
+                    "line": 30,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 29,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 13,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 917,
+            "trigger": "herder_government:government_is_herder"
+          }
+        ]
+      }
+    ]
+  },
+  "walls_01_tribal": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 37,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建有该建筑等级或更高等级：部落建筑；要塞等级高于0；以下均不满足（已建有该建筑等级或更高等级：城墙塔楼；已建有该建筑等级或更高等级：狄奥多西城墙；已建有该建筑等级或更高等级：贝宁墙；已建有该建筑等级或更高等级：热那亚城墙；已建有该建筑等级或更高等级：奥勒良城墙；已建有该建筑等级或更高等级：托莱多城墙；已建有该建筑等级或更高等级：卢戈的罗马城墙）；地产持有者：不满足（政体须具备该规则（原版赋予来源：游牧制））",
+        "line": 59,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "\"tribe_01\"",
+            "line": 60,
+            "op": "="
+          },
+          {
+            "k": "fort_level",
+            "v": "0",
+            "line": 61,
+            "op": ">"
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_01\"",
+                "line": 63,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"theodosian_walls_01\"",
+                "line": 64,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_benin_01\"",
+                "line": 65,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_genoa_01\"",
+                "line": 66,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"aurelian_walls_01\"",
+                "line": 67,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"city_wall_of_toledo_01\"",
+                "line": 68,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"roman_wall_of_lugo_01\"",
+                "line": 69,
+                "op": "="
+              }
+            ],
+            "k": "NOR",
+            "v": "{",
+            "line": 62,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_nomadic",
+                    "line": 72,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 72,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 72,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          }
+        ]
+      }
+    ]
+  },
+  "walls_01": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 77,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（已建有该建筑等级或更高等级：城墙塔楼；地产持有者：政体须具备该规则（原版赋予来源：游牧制）；根对象：要塞等级为1）；以下均不满足（已建有该建筑等级或更高等级：城墙塔楼 II；已建有该建筑等级或更高等级：狄奥多西城墙；已建有该建筑等级或更高等级：贝宁墙；已建有该建筑等级或更高等级：热那亚城墙；已建有该建筑等级或更高等级：奥勒良城墙；已建有该建筑等级或更高等级：托莱多城墙；已建有该建筑等级或更高等级：卢戈的罗马城墙）",
+        "line": 198,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_01\"",
+                "line": 201,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_nomadic",
+                    "line": 203,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "fort_level",
+                        "v": "1",
+                        "line": 204,
+                        "op": "="
+                      }
+                    ],
+                    "k": "root",
+                    "v": "{",
+                    "line": 204,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 202,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 199,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_02\"",
+                "line": 208,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"theodosian_walls_01\"",
+                "line": 209,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_benin_01\"",
+                "line": 210,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_genoa_01\"",
+                "line": 211,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"aurelian_walls_01\"",
+                "line": 212,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"city_wall_of_toledo_01\"",
+                "line": 213,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"roman_wall_of_lugo_01\"",
+                "line": 214,
+                "op": "="
+              }
+            ],
+            "k": "NOR",
+            "v": "{",
+            "line": 207,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          }
+        ]
+      }
+    ]
+  },
+  "walls_02": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 219,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "至少满足一项（已建有该建筑等级或更高等级：城墙塔楼 II；地产持有者：政体须具备该规则（原版赋予来源：游牧制）；根对象：要塞等级为2）；以下均不满足（已建有该建筑等级或更高等级：城墙塔楼 III；已建有该建筑等级或更高等级：狄奥多西城墙；已建有该建筑等级或更高等级：贝宁墙；已建有该建筑等级或更高等级：热那亚城墙；已建有该建筑等级或更高等级：奥勒良城墙；已建有该建筑等级或更高等级：托莱多城墙；已建有该建筑等级或更高等级：卢戈的罗马城墙）",
+        "line": 352,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_02\"",
+                "line": 355,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_nomadic",
+                    "line": 357,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "fort_level",
+                        "v": "2",
+                        "line": 358,
+                        "op": "="
+                      }
+                    ],
+                    "k": "root",
+                    "v": "{",
+                    "line": 358,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 356,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 353,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_03\"",
+                "line": 362,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"theodosian_walls_01\"",
+                "line": 363,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_benin_01\"",
+                "line": 364,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_genoa_01\"",
+                "line": 365,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"aurelian_walls_01\"",
+                "line": 366,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"city_wall_of_toledo_01\"",
+                "line": 367,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"roman_wall_of_lugo_01\"",
+                "line": 368,
+                "op": "="
+              }
+            ],
+            "k": "NOR",
+            "v": "{",
+            "line": 361,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          }
+        ]
+      }
+    ]
+  },
+  "walls_03": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 373,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：不满足（政体须具备该规则（原版赋予来源：部落制、村社制））；至少满足一项（已建有该建筑等级或更高等级：城墙塔楼 III；已建有该建筑等级或更高等级：贝宁墙；已建有该建筑等级或更高等级：热那亚城墙；已建有该建筑等级或更高等级：奥勒良城墙；地产持有者：政体须具备该规则（原版赋予来源：游牧制）；根对象：要塞等级为3）；以下均不满足（已建有该建筑等级或更高等级：城墙塔楼 IV；已建有该建筑等级或更高等级：狄奥多西城墙；已建有该建筑等级或更高等级：托莱多城墙；已建有该建筑等级或更高等级：卢戈的罗马城墙）",
+        "line": 501,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_tribal",
+                    "line": 503,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 503,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 502,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_03\"",
+                "line": 507,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_benin_01\"",
+                "line": 508,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"walls_of_genoa_01\"",
+                "line": 509,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"aurelian_walls_01\"",
+                "line": 510,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_nomadic",
+                    "line": 512,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "fort_level",
+                        "v": "3",
+                        "line": 513,
+                        "op": "="
+                      }
+                    ],
+                    "k": "root",
+                    "v": "{",
+                    "line": 513,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 511,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 505,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_04\"",
+                "line": 517,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"theodosian_walls_01\"",
+                "line": 518,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"city_wall_of_toledo_01\"",
+                "line": 519,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"roman_wall_of_lugo_01\"",
+                "line": 520,
+                "op": "="
+              }
+            ],
+            "k": "NOR",
+            "v": "{",
+            "line": 516,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "walls_04": {
+    "name": "名称待核",
+    "path": "common/buildings/99_background_graphics_buildings.txt",
+    "line": 525,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：不满足（政体须具备该规则（原版赋予来源：部落制、村社制））；至少满足一项（已建有该建筑等级或更高等级：城墙塔楼 IV；已建有该建筑等级或更高等级：狄奥多西城墙；地产持有者：政体须具备该规则（原版赋予来源：游牧制）；根对象：要塞等级不低于4）",
+        "line": 650,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_tribal",
+                    "line": 652,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 652,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 651,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_building_or_higher",
+                "v": "\"pb_walls_04\"",
+                "line": 656,
+                "op": "="
+              },
+              {
+                "k": "has_building_or_higher",
+                "v": "\"theodosian_walls_01\"",
+                "line": 657,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_nomadic",
+                    "line": 659,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "fort_level",
+                        "v": "4",
+                        "line": 660,
+                        "op": ">="
+                      }
+                    ],
+                    "k": "root",
+                    "v": "{",
+                    "line": 660,
+                    "op": "="
+                  }
+                ],
+                "k": "scope:holder",
+                "v": "{",
+                "line": 658,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 654,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  }
+}

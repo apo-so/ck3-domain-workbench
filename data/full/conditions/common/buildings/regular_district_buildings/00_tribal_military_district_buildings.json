@@ -1,0 +1,4278 @@
+{
+  "warrior_households_1": {
+    "name": "勇士营帐",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 31,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 40,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 41,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 44,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 43,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 42,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 50,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 51,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "warrior_households_2": {
+    "name": "勇士营帐 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 87,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 92,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 96,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 97,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 100,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 99,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 98,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 106,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 107,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "warrior_households_3": {
+    "name": "勇士营帐 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 146,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 151,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 155,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 156,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 159,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 158,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 157,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 165,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 166,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "warrior_households_4": {
+    "name": "勇士营帐 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 205,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 210,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 214,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 215,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 218,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 217,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 216,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 224,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 225,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "warrior_households_5": {
+    "name": "勇士营帐 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 264,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 268,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 272,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 273,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 276,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 275,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 274,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 282,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 283,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "armed_clans_1": {
+    "name": "带甲勇士营帐",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 322,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 330,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 331,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 334,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 333,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 332,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 340,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 341,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "armed_clans_2": {
+    "name": "带甲勇士营帐 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 395,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 400,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 403,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 404,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 407,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 406,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 405,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 413,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 414,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "armed_clans_3": {
+    "name": "带甲勇士营帐 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 474,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 479,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 482,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 483,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 486,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 485,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 484,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 492,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 493,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "armed_clans_4": {
+    "name": "带甲勇士营帐 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 553,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 558,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 561,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 562,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 565,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 564,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 563,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 571,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 572,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "armed_clans_5": {
+    "name": "带甲勇士营帐 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 632,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 636,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 639,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 640,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 643,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 642,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 641,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 649,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 650,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "hunter_lodgings_1": {
+    "name": "猎人住所",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 710,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化不能具有「素食主义者」赋予的肉类建筑限制，同时地块采用的信仰礼仪不能禁止肉类；原版的「允许鱼类」「禁止所有肉食」「禁止杀生」都不通过这项肉类门槛。此处不以地产持有者或伯爵领持有者个人文化、信仰替代；已建有该建筑等级或更高等级：部落建筑；地产持有者：不满足（政体须具备该规则（原版赋予来源：村社制））",
+        "line": 718,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_meat_allowed",
+            "v": "yes",
+            "line": 719,
+            "op": "="
+          },
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 720,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 723,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 722,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 721,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 553,
+            "trigger": "building_requirement_meat_allowed"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 573,
+            "trigger": "special_doctrine_meat_forbidden_fish:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 629,
+            "trigger": "special_doctrine_meat_forbidden:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 685,
+            "trigger": "special_doctrine_nothing_of_the_slain:meat_forbidden"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 882,
+            "trigger": "tradition_vegetarianism:vegetarianism_no_meat_buildings"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 729,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 730,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "hunter_lodgings_2": {
+    "name": "猎人住所 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 767,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 772,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化不能具有「素食主义者」赋予的肉类建筑限制，同时地块采用的信仰礼仪不能禁止肉类；原版的「允许鱼类」「禁止所有肉食」「禁止杀生」都不通过这项肉类门槛。此处不以地产持有者或伯爵领持有者个人文化、信仰替代；已建有该建筑等级或更高等级：部落建筑；地产持有者：不满足（政体须具备该规则（原版赋予来源：村社制））",
+        "line": 775,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_meat_allowed",
+            "v": "yes",
+            "line": 776,
+            "op": "="
+          },
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 777,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 780,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 779,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 778,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 553,
+            "trigger": "building_requirement_meat_allowed"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 573,
+            "trigger": "special_doctrine_meat_forbidden_fish:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 629,
+            "trigger": "special_doctrine_meat_forbidden:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 685,
+            "trigger": "special_doctrine_nothing_of_the_slain:meat_forbidden"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 882,
+            "trigger": "tradition_vegetarianism:vegetarianism_no_meat_buildings"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 786,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 787,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "hunter_lodgings_3": {
+    "name": "猎人住所 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 827,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 832,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化不能具有「素食主义者」赋予的肉类建筑限制，同时地块采用的信仰礼仪不能禁止肉类；原版的「允许鱼类」「禁止所有肉食」「禁止杀生」都不通过这项肉类门槛。此处不以地产持有者或伯爵领持有者个人文化、信仰替代；已建有该建筑等级或更高等级：部落建筑；地产持有者：不满足（政体须具备该规则（原版赋予来源：村社制））",
+        "line": 835,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_meat_allowed",
+            "v": "yes",
+            "line": 836,
+            "op": "="
+          },
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 837,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 840,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 839,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 838,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 553,
+            "trigger": "building_requirement_meat_allowed"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 573,
+            "trigger": "special_doctrine_meat_forbidden_fish:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 629,
+            "trigger": "special_doctrine_meat_forbidden:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 685,
+            "trigger": "special_doctrine_nothing_of_the_slain:meat_forbidden"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 882,
+            "trigger": "tradition_vegetarianism:vegetarianism_no_meat_buildings"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 846,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 847,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "hunter_lodgings_4": {
+    "name": "猎人住所 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 887,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 892,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化不能具有「素食主义者」赋予的肉类建筑限制，同时地块采用的信仰礼仪不能禁止肉类；原版的「允许鱼类」「禁止所有肉食」「禁止杀生」都不通过这项肉类门槛。此处不以地产持有者或伯爵领持有者个人文化、信仰替代；已建有该建筑等级或更高等级：部落建筑；地产持有者：不满足（政体须具备该规则（原版赋予来源：村社制））",
+        "line": 895,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_meat_allowed",
+            "v": "yes",
+            "line": 896,
+            "op": "="
+          },
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 897,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 900,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 899,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 898,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 553,
+            "trigger": "building_requirement_meat_allowed"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 573,
+            "trigger": "special_doctrine_meat_forbidden_fish:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 629,
+            "trigger": "special_doctrine_meat_forbidden:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 685,
+            "trigger": "special_doctrine_nothing_of_the_slain:meat_forbidden"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 882,
+            "trigger": "tradition_vegetarianism:vegetarianism_no_meat_buildings"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 906,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 907,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "hunter_lodgings_5": {
+    "name": "猎人住所 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 947,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 951,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化不能具有「素食主义者」赋予的肉类建筑限制，同时地块采用的信仰礼仪不能禁止肉类；原版的「允许鱼类」「禁止所有肉食」「禁止杀生」都不通过这项肉类门槛。此处不以地产持有者或伯爵领持有者个人文化、信仰替代；已建有该建筑等级或更高等级：部落建筑；地产持有者：不满足（政体须具备该规则（原版赋予来源：村社制））",
+        "line": 954,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_meat_allowed",
+            "v": "yes",
+            "line": 955,
+            "op": "="
+          },
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 956,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 959,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 958,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 957,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 553,
+            "trigger": "building_requirement_meat_allowed"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 573,
+            "trigger": "special_doctrine_meat_forbidden_fish:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 629,
+            "trigger": "special_doctrine_meat_forbidden:meat_forbidden"
+          },
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 685,
+            "trigger": "special_doctrine_nothing_of_the_slain:meat_forbidden"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 882,
+            "trigger": "tradition_vegetarianism:vegetarianism_no_meat_buildings"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 965,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 966,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "war_storage_1": {
+    "name": "战争储藏",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1006,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1012,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1016,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1017,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1020,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1019,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1018,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1026,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1027,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "war_storage_2": {
+    "name": "战争储藏 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1072,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1077,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1081,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1082,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1085,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1084,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1083,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1091,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1092,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "war_storage_3": {
+    "name": "战争储藏 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1143,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1148,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1152,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1153,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1156,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1155,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1154,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1162,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1163,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "war_storage_4": {
+    "name": "战争储藏 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1214,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1219,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1223,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1224,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1227,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1226,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1225,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1233,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1234,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "war_storage_5": {
+    "name": "战争储藏 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1285,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1289,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1293,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1294,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1297,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1296,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1295,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1303,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1304,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "martial_festivals_1": {
+    "name": "尚武节庆",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1355,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1361,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1364,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1365,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1368,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1367,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1366,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1374,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1375,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "martial_festivals_2": {
+    "name": "尚武节庆 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1417,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1422,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1425,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1426,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1429,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1428,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1427,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1435,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1436,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "martial_festivals_3": {
+    "name": "尚武节庆 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1481,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1486,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1489,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1490,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1493,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1492,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1491,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1499,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1500,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "martial_festivals_4": {
+    "name": "尚武节庆 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1545,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1550,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1553,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1554,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1557,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1556,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1555,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1563,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1564,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "martial_festivals_5": {
+    "name": "尚武节庆 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1609,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1613,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1616,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1617,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1620,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1619,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1618,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1626,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1627,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fortified_holds_1": {
+    "name": "坚固营寨",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1672,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1678,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1681,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1682,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1685,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1684,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1683,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1691,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1692,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fortified_holds_2": {
+    "name": "坚固营寨 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1738,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1743,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1746,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1747,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1750,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1749,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1748,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1756,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1757,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fortified_holds_3": {
+    "name": "坚固营寨 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1809,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1814,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1817,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1818,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1821,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1820,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1819,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1827,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1828,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fortified_holds_4": {
+    "name": "坚固营寨 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1880,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1885,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1888,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1889,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1892,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1891,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1890,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1898,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1899,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "fortified_holds_5": {
+    "name": "坚固营寨 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 1951,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1955,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 1958,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 1959,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 1962,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1961,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1960,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 1968,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 1969,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "keen_weapons_1": {
+    "name": "武器匠工坊",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2021,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2027,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2030,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2031,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2034,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2033,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2032,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2040,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2041,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "keen_weapons_2": {
+    "name": "武器匠工坊 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2077,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2082,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2085,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2086,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2089,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2088,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2087,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2095,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2096,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "keen_weapons_3": {
+    "name": "武器匠工坊 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2135,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2140,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2143,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2144,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2147,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2146,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2145,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2153,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2154,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "keen_weapons_4": {
+    "name": "武器匠工坊 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2193,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2198,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2201,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2202,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2205,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2204,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2203,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2211,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2212,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "keen_weapons_5": {
+    "name": "武器匠工坊 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2251,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2255,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2258,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2259,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2262,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2261,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2260,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2268,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2269,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "chiefly_armsmen_1": {
+    "name": "侍卫厅",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2308,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2314,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2317,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2318,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2321,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2320,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2319,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2327,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2328,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "chiefly_armsmen_2": {
+    "name": "侍卫厅 II",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2364,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2369,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2372,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2373,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2376,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2375,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2374,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2382,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2383,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "chiefly_armsmen_3": {
+    "name": "侍卫厅 III",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2422,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2427,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2430,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2431,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2434,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2433,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2432,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2440,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2441,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "chiefly_armsmen_4": {
+    "name": "侍卫厅 IV",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2480,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2485,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2488,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2489,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2492,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2491,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2490,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2498,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2499,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "chiefly_armsmen_5": {
+    "name": "侍卫厅 V",
+    "path": "common/buildings/regular_district_buildings/00_tribal_military_district_buildings.txt",
+    "line": 2538,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2542,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前地块须已有「部落建筑」I 级或更高；同时，当前地产持有者的政体不得符合村社制判定。此条检查的是地产持有者，不是所属伯爵领的头衔持有者。",
+        "line": 2545,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building_or_higher",
+            "v": "tribe_01",
+            "line": 2546,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_wanua",
+                    "line": 2549,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 2548,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2547,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：符合部落政体判定（原版的部落制、村社制均符合）。不改查所属伯爵领的头衔持有者。",
+        "line": 2555,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "yes",
+            "line": 2556,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  }
+}

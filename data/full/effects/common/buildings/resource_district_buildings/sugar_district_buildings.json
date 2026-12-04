@@ -1,0 +1,5440 @@
+{
+  "small_sugar_plantations_1": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 3,
+    "name": "小型甘蔗种植园",
+    "costs": [
+      {
+        "line": 25,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 4,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 28,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1901,
+            "key": "minor_sugar_output_1"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "minor_sugar_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 32,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 31,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 30,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 36,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 35,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 34,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 6,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 13,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 16,
+        "key": "is_enabled"
+      },
+      {
+        "line": 20,
+        "key": "show_disabled"
+      },
+      {
+        "line": 22,
+        "key": "can_construct"
+      },
+      {
+        "line": 39,
+        "key": "on_complete"
+      },
+      {
+        "line": 43,
+        "key": "next_building"
+      },
+      {
+        "line": 44,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "sugar_distillery_1": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 55,
+    "name": "蔗糖蒸馏坊",
+    "costs": [
+      {
+        "line": 68,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 57,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 78,
+        "resolution": "scalar-alias",
+        "name": "糖出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_sugar_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 71,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 70,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 69,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 75,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 74,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 73,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 86,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 85,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          },
+          {
+            "line": 90,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 89,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 80,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 81,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 82,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 82,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 58,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 59,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 63,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 65,
+        "key": "show_disabled"
+      },
+      {
+        "line": 66,
+        "key": "can_construct"
+      },
+      {
+        "line": 94,
+        "key": "on_complete"
+      },
+      {
+        "line": 96,
+        "key": "next_building"
+      },
+      {
+        "line": 97,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "sugar_distillery_2": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 108,
+    "name": null,
+    "costs": [
+      {
+        "line": 121,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 110,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 131,
+        "resolution": "scalar-alias",
+        "name": "糖出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_sugar_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 124,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 123,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 122,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 128,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 127,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 126,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 142,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 141,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          },
+          {
+            "line": 146,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 145,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 133,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 134,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 135,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 137,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 137,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 135,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 111,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 112,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 116,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 118,
+        "key": "show_disabled"
+      },
+      {
+        "line": 119,
+        "key": "can_construct"
+      },
+      {
+        "line": 150,
+        "key": "on_complete"
+      },
+      {
+        "line": 152,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_distillery_3": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 163,
+    "name": null,
+    "costs": [
+      {
+        "line": 176,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 165,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 186,
+        "resolution": "scalar-alias",
+        "name": "糖出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_sugar_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 179,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 178,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 177,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 183,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 182,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 181,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 197,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 196,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          },
+          {
+            "line": 201,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 200,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 188,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 189,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 190,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 192,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 192,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 190,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 166,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 167,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 171,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 173,
+        "key": "show_disabled"
+      },
+      {
+        "line": 174,
+        "key": "can_construct"
+      },
+      {
+        "line": 205,
+        "key": "on_complete"
+      },
+      {
+        "line": 207,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_distillery_4": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 218,
+    "name": null,
+    "costs": [
+      {
+        "line": 231,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 220,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 241,
+        "resolution": "scalar-alias",
+        "name": "糖出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_sugar_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 234,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 233,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 232,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 238,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 237,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 236,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 252,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 251,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          },
+          {
+            "line": 256,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 255,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 243,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 244,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 245,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 247,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 247,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 245,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 221,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 222,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 226,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 228,
+        "key": "show_disabled"
+      },
+      {
+        "line": 229,
+        "key": "can_construct"
+      },
+      {
+        "line": 260,
+        "key": "on_complete"
+      },
+      {
+        "line": 262,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_distillery_5": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 273,
+    "name": "蔗糖蒸馏坊 V",
+    "costs": [
+      {
+        "line": 286,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 275,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 296,
+        "resolution": "scalar-alias",
+        "name": "糖出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_sugar_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 289,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 288,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 287,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 293,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 292,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 291,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 307,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 306,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          },
+          {
+            "line": 311,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 310,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 298,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 299,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 300,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 302,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 302,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 300,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 276,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 277,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 281,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 283,
+        "key": "show_disabled"
+      },
+      {
+        "line": 284,
+        "key": "can_construct"
+      },
+      {
+        "line": 315,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "small_sugar_plantations_2": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 327,
+    "name": null,
+    "costs": [
+      {
+        "line": 350,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 328,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 353,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1902,
+            "key": "minor_sugar_output_2"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "minor_sugar_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 357,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 356,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 355,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 361,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 360,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 359,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 330,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 337,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 341,
+        "key": "is_enabled"
+      },
+      {
+        "line": 345,
+        "key": "show_disabled"
+      },
+      {
+        "line": 347,
+        "key": "can_construct"
+      },
+      {
+        "line": 364,
+        "key": "on_complete"
+      },
+      {
+        "line": 368,
+        "key": "next_building"
+      }
+    ]
+  },
+  "small_sugar_plantations_3": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 379,
+    "name": null,
+    "costs": [
+      {
+        "line": 402,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 380,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 405,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1903,
+            "key": "minor_sugar_output_3"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "minor_sugar_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 409,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 408,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 407,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 413,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 412,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 411,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 382,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 389,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 393,
+        "key": "is_enabled"
+      },
+      {
+        "line": 397,
+        "key": "show_disabled"
+      },
+      {
+        "line": 399,
+        "key": "can_construct"
+      },
+      {
+        "line": 416,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "sugar_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 430,
+    "name": "甘蔗种植园",
+    "costs": [
+      {
+        "line": 451,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 431,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 454,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 455,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 323,
+            "key": "precious_crops_tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_1_main_resource",
+        "value": 40
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 459,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_1_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 458,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 457,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 463,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_1_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 462,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 461,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 466,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 467,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 468,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 465,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 475,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 473,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 474,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 472,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 434,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 438,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 442,
+        "key": "is_enabled"
+      },
+      {
+        "line": 446,
+        "key": "show_disabled"
+      },
+      {
+        "line": 448,
+        "key": "can_construct"
+      },
+      {
+        "line": 478,
+        "key": "on_complete"
+      },
+      {
+        "line": 482,
+        "key": "next_building"
+      },
+      {
+        "line": 483,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "sugar_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 494,
+    "name": null,
+    "costs": [
+      {
+        "line": 514,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 495,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 517,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 518,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 324,
+            "key": "precious_crops_tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_2_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 522,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_2_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 521,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 520,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 526,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_2_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 525,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 524,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 529,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 530,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 531,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 528,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 534,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 554,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 552,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 553,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 551,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 497,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 501,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 505,
+        "key": "is_enabled"
+      },
+      {
+        "line": 509,
+        "key": "show_disabled"
+      },
+      {
+        "line": 511,
+        "key": "can_construct"
+      },
+      {
+        "line": 557,
+        "key": "on_complete"
+      },
+      {
+        "line": 561,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 572,
+    "name": null,
+    "costs": [
+      {
+        "line": 593,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 573,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 596,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 597,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 325,
+            "key": "precious_crops_tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_3_main_resource",
+        "value": 80
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 601,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_3_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 600,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 599,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 605,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_3_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 604,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 603,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 608,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 609,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 610,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 607,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 613,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 633,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 631,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 632,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 630,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 575,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 579,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 584,
+        "key": "is_enabled"
+      },
+      {
+        "line": 588,
+        "key": "show_disabled"
+      },
+      {
+        "line": 590,
+        "key": "can_construct"
+      },
+      {
+        "line": 636,
+        "key": "on_complete"
+      },
+      {
+        "line": 640,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 651,
+    "name": null,
+    "costs": [
+      {
+        "line": 672,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 652,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 675,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 676,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 326,
+            "key": "precious_crops_tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_4_main_resource",
+        "value": 100
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 680,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_4_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 679,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 678,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 684,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_4_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 683,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 682,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 687,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 688,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 689,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 686,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 692,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 712,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 710,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 711,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 709,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 654,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 658,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 663,
+        "key": "is_enabled"
+      },
+      {
+        "line": 667,
+        "key": "show_disabled"
+      },
+      {
+        "line": 669,
+        "key": "can_construct"
+      },
+      {
+        "line": 715,
+        "key": "on_complete"
+      },
+      {
+        "line": 719,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 730,
+    "name": "甘蔗种植园 V",
+    "costs": [
+      {
+        "line": 751,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 731,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 754,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 755,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 327,
+            "key": "precious_crops_tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_5_main_resource",
+        "value": 120
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 759,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_5_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 758,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 757,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 763,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_5_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 762,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 761,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 766,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 767,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 768,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 765,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 771,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 791,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 789,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 790,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 788,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 733,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 737,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 742,
+        "key": "is_enabled"
+      },
+      {
+        "line": 746,
+        "key": "show_disabled"
+      },
+      {
+        "line": 748,
+        "key": "can_construct"
+      },
+      {
+        "line": 794,
+        "key": "on_complete"
+      },
+      {
+        "line": 798,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 809,
+    "name": null,
+    "costs": [
+      {
+        "line": 830,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 810,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 833,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 834,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 328,
+            "key": "precious_crops_tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_6_main_resource",
+        "value": 140
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 838,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 387,
+                "key": "luxuries_resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_6_main_income",
+            "value": 1.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 837,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 836,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 842,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 24,
+                "key": "luxuries_resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_6_main_income_tribal",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 841,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 840,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 845,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 846,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 847,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 844,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 850,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 870,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 868,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 869,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 867,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 812,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 816,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 821,
+        "key": "is_enabled"
+      },
+      {
+        "line": 825,
+        "key": "show_disabled"
+      },
+      {
+        "line": 827,
+        "key": "can_construct"
+      },
+      {
+        "line": 873,
+        "key": "on_complete"
+      },
+      {
+        "line": 877,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 888,
+    "name": null,
+    "costs": [
+      {
+        "line": 909,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 889,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 912,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 913,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 329,
+            "key": "precious_crops_tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_7_main_resource",
+        "value": 160
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 917,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 388,
+                "key": "luxuries_resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_7_main_income",
+            "value": 1.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 916,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 915,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 921,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 25,
+                "key": "luxuries_resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_7_main_income_tribal",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 920,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 919,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 924,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 925,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 926,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 923,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 929,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 949,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 947,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 948,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 946,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 891,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 895,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 900,
+        "key": "is_enabled"
+      },
+      {
+        "line": 904,
+        "key": "show_disabled"
+      },
+      {
+        "line": 906,
+        "key": "can_construct"
+      },
+      {
+        "line": 952,
+        "key": "on_complete"
+      },
+      {
+        "line": 956,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 967,
+    "name": null,
+    "costs": [
+      {
+        "line": 988,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 968,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 991,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 992,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 330,
+            "key": "precious_crops_tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_8_main_resource",
+        "value": 180
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 996,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 389,
+                "key": "luxuries_resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_8_main_income",
+            "value": 1.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 995,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 994,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1000,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 26,
+                "key": "luxuries_resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_8_main_income_tribal",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 999,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 998,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 1003,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 1004,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 1005,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1002,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 1008,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1028,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 1026,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 1027,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1025,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 970,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 974,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 979,
+        "key": "is_enabled"
+      },
+      {
+        "line": 983,
+        "key": "show_disabled"
+      },
+      {
+        "line": 985,
+        "key": "can_construct"
+      },
+      {
+        "line": 1031,
+        "key": "on_complete"
+      },
+      {
+        "line": 1035,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1046,
+    "name": null,
+    "costs": [
+      {
+        "line": 1067,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 1047,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1070,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 1071,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 331,
+            "key": "precious_crops_tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_9_main_resource",
+        "value": 200
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1075,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 390,
+                "key": "luxuries_resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_9_main_income",
+            "value": 1.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1074,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1073,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1079,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 27,
+                "key": "luxuries_resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_9_main_income_tribal",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1078,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1077,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 1082,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 1083,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 1084,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1081,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 1087,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1107,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 1105,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 1106,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1104,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1049,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1053,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1058,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1062,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1064,
+        "key": "can_construct"
+      },
+      {
+        "line": 1110,
+        "key": "on_complete"
+      },
+      {
+        "line": 1114,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sugar_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1125,
+    "name": "甘蔗种植园 X",
+    "costs": [
+      {
+        "line": 1146,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 1126,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1149,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 1150,
+        "resolution": "scalar-alias",
+        "name": "糖生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 332,
+            "key": "precious_crops_tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_sugar_production_add",
+        "raw": "precious_crops_tier_10_main_resource",
+        "value": 240
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1154,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 391,
+                "key": "luxuries_resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_10_main_income",
+            "value": 2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1153,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1152,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1158,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 28,
+                "key": "luxuries_resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "luxuries_resource_tier_10_main_income_tribal",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1157,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1156,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 1161,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 1162,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 1163,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1160,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 1166,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1186,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 1184,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 1185,
+            "k": "trade_good_sugar_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 1183,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1128,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1132,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1137,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1141,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1143,
+        "key": "can_construct"
+      },
+      {
+        "line": 1189,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "confectionary_1": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1203,
+    "name": "糖果坊",
+    "costs": [
+      {
+        "line": 1217,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1204,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1220,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1614,
+                "key": "rice_confectionary_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1219,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1218,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1224,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 411,
+                "key": "rice_confectionary_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1223,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1222,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1233,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1232,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1905,
+                "key": "confectionary_artisan_income_per_sugar_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1237,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1236,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 512,
+                "key": "confectionary_artisan_income_per_sugar_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1227,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1228,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1229,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1229,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1206,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1209,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1212,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1214,
+        "key": "can_construct"
+      },
+      {
+        "line": 1242,
+        "key": "on_complete"
+      },
+      {
+        "line": 1246,
+        "key": "next_building"
+      },
+      {
+        "line": 1247,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "confectionary_2": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1258,
+    "name": null,
+    "costs": [
+      {
+        "line": 1274,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1259,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1277,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1615,
+                "key": "rice_confectionary_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1276,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1275,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1281,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 412,
+                "key": "rice_confectionary_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1280,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1279,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1292,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1291,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1905,
+                "key": "confectionary_artisan_income_per_sugar_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1296,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1295,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 512,
+                "key": "confectionary_artisan_income_per_sugar_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1284,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1285,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1286,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1288,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1288,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1286,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1261,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1262,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1266,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1269,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1271,
+        "key": "can_construct"
+      },
+      {
+        "line": 1301,
+        "key": "on_complete"
+      },
+      {
+        "line": 1305,
+        "key": "next_building"
+      }
+    ]
+  },
+  "confectionary_3": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1316,
+    "name": null,
+    "costs": [
+      {
+        "line": 1332,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1317,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1335,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1616,
+                "key": "rice_confectionary_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1334,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1333,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1339,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 413,
+                "key": "rice_confectionary_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1338,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1337,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1350,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1349,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1905,
+                "key": "confectionary_artisan_income_per_sugar_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1354,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1353,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 512,
+                "key": "confectionary_artisan_income_per_sugar_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1342,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1343,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1344,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1346,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1346,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1344,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1319,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1320,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1324,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1327,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1329,
+        "key": "can_construct"
+      },
+      {
+        "line": 1359,
+        "key": "on_complete"
+      },
+      {
+        "line": 1363,
+        "key": "next_building"
+      }
+    ]
+  },
+  "confectionary_4": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1374,
+    "name": null,
+    "costs": [
+      {
+        "line": 1390,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1375,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1393,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1617,
+                "key": "rice_confectionary_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1392,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1391,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1397,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 414,
+                "key": "rice_confectionary_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1396,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1395,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1408,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1407,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1905,
+                "key": "confectionary_artisan_income_per_sugar_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1412,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1411,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 512,
+                "key": "confectionary_artisan_income_per_sugar_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1400,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1401,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1402,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1404,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1404,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1402,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1377,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1378,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1382,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1385,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1387,
+        "key": "can_construct"
+      },
+      {
+        "line": 1417,
+        "key": "on_complete"
+      },
+      {
+        "line": 1421,
+        "key": "next_building"
+      }
+    ]
+  },
+  "confectionary_5": {
+    "path": "common/buildings/resource_district_buildings/sugar_district_buildings.txt",
+    "line": 1432,
+    "name": "糖果坊 V",
+    "costs": [
+      {
+        "line": 1448,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1433,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1451,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1618,
+                "key": "rice_confectionary_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1450,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1449,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1455,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 415,
+                "key": "rice_confectionary_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "rice_confectionary_income_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1454,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1453,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1466,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1465,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1905,
+                "key": "confectionary_artisan_income_per_sugar_need"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need",
+            "value": 0.05
+          },
+          {
+            "line": 1470,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1469,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 512,
+                "key": "confectionary_artisan_income_per_sugar_need_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "confectionary_artisan_income_per_sugar_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1458,
+        "tests": [
+          {
+            "v": "trade_good_sugar",
+            "l": 1459,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1460,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1462,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "糖"
+        ],
+        "times": {
+          "line": 1462,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_sugar"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1460,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1435,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1436,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1440,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1443,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1445,
+        "key": "can_construct"
+      },
+      {
+        "line": 1475,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6388 @@
+{
+  "horse_grazing_1": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1,
+    "name": "牧马场",
+    "costs": [
+      {
+        "line": 23,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 2,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 26,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1323,
+            "key": "minor_horses_output_1"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "minor_horses_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 30,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 29,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 28,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 34,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 33,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 32,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 11,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 14,
+        "key": "is_enabled"
+      },
+      {
+        "line": 18,
+        "key": "show_disabled"
+      },
+      {
+        "line": 20,
+        "key": "can_construct"
+      },
+      {
+        "line": 37,
+        "key": "on_complete"
+      },
+      {
+        "line": 41,
+        "key": "next_building"
+      },
+      {
+        "line": 42,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "horse_grazing_2": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 53,
+    "name": null,
+    "costs": [
+      {
+        "line": 76,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 54,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 79,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1324,
+            "key": "minor_horses_output_2"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "minor_horses_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 83,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 82,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 81,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 87,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 86,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 85,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 56,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 63,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 67,
+        "key": "is_enabled"
+      },
+      {
+        "line": 71,
+        "key": "show_disabled"
+      },
+      {
+        "line": 73,
+        "key": "can_construct"
+      },
+      {
+        "line": 90,
+        "key": "on_complete"
+      },
+      {
+        "line": 94,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horse_grazing_3": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 105,
+    "name": null,
+    "costs": [
+      {
+        "line": 128,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 106,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 131,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1325,
+            "key": "minor_horses_output_3"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "minor_horses_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 135,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 134,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 133,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 139,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 138,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 137,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 108,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 115,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 119,
+        "key": "is_enabled"
+      },
+      {
+        "line": 123,
+        "key": "show_disabled"
+      },
+      {
+        "line": 125,
+        "key": "can_construct"
+      },
+      {
+        "line": 142,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "horses_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 156,
+    "name": "马场",
+    "costs": [
+      {
+        "line": 177,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 157,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 180,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 181,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 212,
+            "key": "tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_1_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 185,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 184,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 183,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 189,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 188,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 187,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 192,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 193,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 194,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 191,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 201,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 199,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 200,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 198,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 206,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 207,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 208,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 209,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.01",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 205,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 204,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 214,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1311,
+                "key": "horse_breeder_tier_1_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_1_tradition_tax_bonus",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 213,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 212,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 160,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 164,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 168,
+        "key": "is_enabled"
+      },
+      {
+        "line": 172,
+        "key": "show_disabled"
+      },
+      {
+        "line": 174,
+        "key": "can_construct"
+      },
+      {
+        "line": 217,
+        "key": "on_complete"
+      },
+      {
+        "line": 221,
+        "key": "next_building"
+      },
+      {
+        "line": 222,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "horses_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 233,
+    "name": null,
+    "costs": [
+      {
+        "line": 249,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 234,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 252,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 253,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 213,
+            "key": "tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_2_main_resource",
+        "value": 105
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 257,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 256,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 255,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 261,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 260,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 259,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 264,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 265,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 266,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 263,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 272,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 270,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 271,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 269,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 277,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 278,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 279,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.02",
+            "value": 0.02
+          },
+          {
+            "line": 280,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 276,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 275,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 285,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1312,
+                "key": "horse_breeder_tier_2_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_2_tradition_tax_bonus",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 284,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 283,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 236,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 240,
+        "key": "is_enabled"
+      },
+      {
+        "line": 244,
+        "key": "show_disabled"
+      },
+      {
+        "line": 246,
+        "key": "can_construct"
+      },
+      {
+        "line": 288,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 299,
+    "name": null,
+    "costs": [
+      {
+        "line": 316,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 300,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 319,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 320,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 214,
+            "key": "tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_3_main_resource",
+        "value": 150
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 324,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 323,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 322,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 328,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 327,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 326,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 331,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 332,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 333,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 330,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 339,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 337,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 338,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 336,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 344,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 345,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 346,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.03",
+            "value": 0.03
+          },
+          {
+            "line": 347,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.03",
+            "value": 0.03
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 343,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 342,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 352,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1313,
+                "key": "horse_breeder_tier_3_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_3_tradition_tax_bonus",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 351,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 350,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 302,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 307,
+        "key": "is_enabled"
+      },
+      {
+        "line": 311,
+        "key": "show_disabled"
+      },
+      {
+        "line": 313,
+        "key": "can_construct"
+      },
+      {
+        "line": 355,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 366,
+    "name": null,
+    "costs": [
+      {
+        "line": 379,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 367,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 382,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 383,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 215,
+            "key": "tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_4_main_resource",
+        "value": 195
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 387,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 386,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 385,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 391,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 390,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 389,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 394,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 395,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 396,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 393,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 402,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 400,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 401,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 399,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 407,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 408,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 409,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.04",
+            "value": 0.04
+          },
+          {
+            "line": 410,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.04",
+            "value": 0.04
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 406,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 405,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 415,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1314,
+                "key": "horse_breeder_tier_4_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_4_tradition_tax_bonus",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 414,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 413,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 369,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 374,
+        "key": "show_disabled"
+      },
+      {
+        "line": 376,
+        "key": "can_construct"
+      },
+      {
+        "line": 418,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 429,
+    "name": "马场 V",
+    "costs": [
+      {
+        "line": 442,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 430,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 445,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 446,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 216,
+            "key": "tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_5_main_resource",
+        "value": 240
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 450,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 449,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 448,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 454,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 453,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 452,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 457,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 458,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 459,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 456,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 465,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 463,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 464,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 462,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 470,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 471,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 472,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.05",
+            "value": 0.05
+          },
+          {
+            "line": 473,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 469,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 468,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 478,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1315,
+                "key": "horse_breeder_tier_5_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_5_tradition_tax_bonus",
+            "value": 0.125
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 477,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 476,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 432,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 437,
+        "key": "show_disabled"
+      },
+      {
+        "line": 439,
+        "key": "can_construct"
+      },
+      {
+        "line": 481,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 492,
+    "name": null,
+    "costs": [
+      {
+        "line": 505,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 493,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 508,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 509,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 217,
+            "key": "tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_6_main_resource",
+        "value": 285
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 513,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 512,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 511,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 517,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 516,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 515,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 520,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 521,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 522,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 519,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 528,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 526,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 527,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 525,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 533,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 534,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 535,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.06",
+            "value": 0.06
+          },
+          {
+            "line": 536,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.06",
+            "value": 0.06
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 532,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 531,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 541,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1316,
+                "key": "horse_breeder_tier_6_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_6_tradition_tax_bonus",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 540,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 539,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 495,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 500,
+        "key": "show_disabled"
+      },
+      {
+        "line": 502,
+        "key": "can_construct"
+      },
+      {
+        "line": 544,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 555,
+    "name": null,
+    "costs": [
+      {
+        "line": 568,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 556,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 571,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 572,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 218,
+            "key": "tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_7_main_resource",
+        "value": 330
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 576,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 575,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 574,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 580,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 579,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 578,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 583,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 584,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 585,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 582,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 591,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 589,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 590,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 588,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 596,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 597,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 598,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.07",
+            "value": 0.07
+          },
+          {
+            "line": 599,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.07",
+            "value": 0.07
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 595,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 594,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 604,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1317,
+                "key": "horse_breeder_tier_7_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_7_tradition_tax_bonus",
+            "value": 0.175
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 603,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 602,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 558,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 563,
+        "key": "show_disabled"
+      },
+      {
+        "line": 565,
+        "key": "can_construct"
+      },
+      {
+        "line": 607,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 618,
+    "name": null,
+    "costs": [
+      {
+        "line": 630,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 619,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 633,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 634,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 219,
+            "key": "tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_8_main_resource",
+        "value": 375
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 638,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 377,
+                "key": "resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 637,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 636,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 642,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 16,
+                "key": "resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_8_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 641,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 640,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 645,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 646,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 647,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 644,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 653,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 651,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 652,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 650,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 658,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 659,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 660,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.08",
+            "value": 0.08
+          },
+          {
+            "line": 661,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.08",
+            "value": 0.08
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 657,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 656,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 666,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1318,
+                "key": "horse_breeder_tier_8_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_8_tradition_tax_bonus",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 665,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 664,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 621,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 625,
+        "key": "show_disabled"
+      },
+      {
+        "line": 627,
+        "key": "can_construct"
+      },
+      {
+        "line": 669,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 680,
+    "name": null,
+    "costs": [
+      {
+        "line": 691,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 681,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 694,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 695,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 220,
+            "key": "tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_9_main_resource",
+        "value": 420
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 699,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 378,
+                "key": "resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 698,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 697,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 703,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 17,
+                "key": "resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_9_main_income_tribal",
+            "value": 0.45
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 702,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 701,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 706,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 707,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 708,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 705,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 714,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 712,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 713,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 711,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 719,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 720,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 721,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.09",
+            "value": 0.09
+          },
+          {
+            "line": 722,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.09",
+            "value": 0.09
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 718,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 717,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 727,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1319,
+                "key": "horse_breeder_tier_9_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_9_tradition_tax_bonus",
+            "value": 0.225
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 726,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 725,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 683,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 689,
+        "key": "show_disabled"
+      },
+      {
+        "line": 730,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horses_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 741,
+    "name": "马场 X",
+    "costs": [
+      {
+        "line": 758,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 742,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 761,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 762,
+        "resolution": "scalar-alias",
+        "name": "马生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 221,
+            "key": "tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_horses_production_add",
+        "raw": "tier_10_main_resource",
+        "value": 465
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 766,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 379,
+                "key": "resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 765,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 764,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 770,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 18,
+                "key": "resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_10_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 769,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 768,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 773,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 774,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 775,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 772,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 783,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 781,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 782,
+            "k": "trade_good_horses_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 780,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 788,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 789,
+            "resolution": "literal",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_culture_modifier",
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "-0.02",
+            "value": -0.02
+          },
+          {
+            "line": 790,
+            "resolution": "literal",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "key": "agricultural_tax_mult",
+            "raw": "0.1",
+            "value": 0.1
+          },
+          {
+            "line": 791,
+            "resolution": "literal",
+            "name": "征召兵规模",
+            "scope": "province_culture_modifier",
+            "key": "levy_size",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "pastoralists_district_bonuses",
+            "l": 787,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 786,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 796,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1320,
+                "key": "horse_breeder_tier_10_tradition_tax_bonus"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "horse_breeder_tier_10_tradition_tax_bonus",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "horse_breeder_productivity_bonus",
+            "l": 795,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 794,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 744,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 749,
+        "key": "is_enabled"
+      },
+      {
+        "line": 753,
+        "key": "show_disabled"
+      },
+      {
+        "line": 755,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "warhorse_training_1": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 808,
+    "name": "战马训练场",
+    "costs": [
+      {
+        "line": 822,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 809,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 826,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1327,
+                "key": "warhorse_training_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 825,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 824,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 830,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 292,
+                "key": "warhorse_training_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 829,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 828,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 838,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 839,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 840,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 841,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 842,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 843,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 847,
+            "tests": [
+              {
+                "v": "unlock_maa_horse_archers",
+                "l": 846,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 833,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 834,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 835,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 835,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 811,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 814,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 817,
+        "key": "show_disabled"
+      },
+      {
+        "line": 819,
+        "key": "can_construct"
+      },
+      {
+        "line": 852,
+        "key": "on_complete"
+      },
+      {
+        "line": 856,
+        "key": "next_building"
+      },
+      {
+        "line": 857,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "warhorse_training_2": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 868,
+    "name": null,
+    "costs": [
+      {
+        "line": 884,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 869,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 888,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1328,
+                "key": "warhorse_training_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 887,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 886,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 892,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 293,
+                "key": "warhorse_training_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 891,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 890,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 902,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 903,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 904,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 905,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 906,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 907,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 911,
+            "tests": [
+              {
+                "v": "unlock_maa_horse_archers",
+                "l": 910,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 895,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 896,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 897,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 899,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 899,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 897,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 871,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 872,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 876,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 879,
+        "key": "show_disabled"
+      },
+      {
+        "line": 881,
+        "key": "can_construct"
+      },
+      {
+        "line": 916,
+        "key": "on_complete"
+      },
+      {
+        "line": 920,
+        "key": "next_building"
+      }
+    ]
+  },
+  "warhorse_training_3": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 931,
+    "name": null,
+    "costs": [
+      {
+        "line": 947,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 932,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 951,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1329,
+                "key": "warhorse_training_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 950,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 949,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 955,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 294,
+                "key": "warhorse_training_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 954,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 953,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 965,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 966,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 967,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 968,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 969,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 970,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 974,
+            "tests": [
+              {
+                "v": "unlock_maa_horse_archers",
+                "l": 973,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 958,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 959,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 960,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 962,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 962,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 960,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 934,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 935,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 939,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 942,
+        "key": "show_disabled"
+      },
+      {
+        "line": 944,
+        "key": "can_construct"
+      },
+      {
+        "line": 979,
+        "key": "on_complete"
+      },
+      {
+        "line": 983,
+        "key": "next_building"
+      }
+    ]
+  },
+  "warhorse_training_4": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 994,
+    "name": null,
+    "costs": [
+      {
+        "line": 1010,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 995,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1014,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1330,
+                "key": "warhorse_training_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1013,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1012,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1018,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 295,
+                "key": "warhorse_training_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1017,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1016,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1028,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1029,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1030,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1031,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1032,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 1033,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 1037,
+            "tests": [
+              {
+                "v": "unlock_maa_horse_archers",
+                "l": 1036,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 1021,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1022,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1023,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1025,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1025,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1023,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 997,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 998,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1002,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1005,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1007,
+        "key": "can_construct"
+      },
+      {
+        "line": 1042,
+        "key": "on_complete"
+      },
+      {
+        "line": 1046,
+        "key": "next_building"
+      }
+    ]
+  },
+  "warhorse_training_5": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1057,
+    "name": "战马训练场 V",
+    "costs": [
+      {
+        "line": 1073,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1058,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1077,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1331,
+                "key": "warhorse_training_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1076,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1075,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1081,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 296,
+                "key": "warhorse_training_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "warhorse_training_income_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1080,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1079,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1091,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1092,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_light_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1093,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_low_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1094,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 144,
+                "key": "stationed_maa_need_maintenance_reduction"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_maintenance_high_modifier",
+            "raw": "stationed_maa_need_maintenance_reduction",
+            "value": -0.02
+          },
+          {
+            "line": 1095,
+            "resolution": "scalar-alias",
+            "name": "驻扎轻骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_light_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 1096,
+            "resolution": "scalar-alias",
+            "name": "驻扎重骑兵伤害",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_heavy_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          },
+          {
+            "line": 1100,
+            "tests": [
+              {
+                "v": "unlock_maa_horse_archers",
+                "l": 1099,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "驻扎弓骑兵伤害",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1077,
+                "key": "low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 803,
+                "key": "@low_maa_damage_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 131,
+                "key": "low_damage_mult_base"
+              }
+            ],
+            "key": "stationed_archer_cavalry_damage_mult",
+            "raw": "low_maa_damage_tier_1",
+            "value": 0.025
+          }
+        ],
+        "line": 1084,
+        "tests": [
+          {
+            "v": "trade_good_horses",
+            "l": 1085,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1086,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1088,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "马"
+        ],
+        "times": {
+          "line": 1088,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_horses"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1086,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1060,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1061,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1065,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1068,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1070,
+        "key": "can_construct"
+      },
+      {
+        "line": 1105,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "horse_studfarm_1": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1119,
+    "name": "种马场",
+    "costs": [
+      {
+        "line": 1133,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1120,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1137,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1136,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1135,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1141,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1140,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1139,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1149,
+            "resolution": "scalar-alias",
+            "name": "马生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1332,
+                "key": "horse_studfarm_horse_mult_per_grain_need"
+              }
+            ],
+            "key": "trade_good_horses_production_mult",
+            "raw": "horse_studfarm_horse_mult_per_grain_need",
+            "value": 0.08
+          },
+          {
+            "line": 1150,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1144,
+        "tests": [
+          {
+            "v": "trade_good_grain",
+            "l": 1145,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1146,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麦"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_grain"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1146,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1122,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1125,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1128,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1130,
+        "key": "can_construct"
+      },
+      {
+        "line": 1154,
+        "key": "on_complete"
+      },
+      {
+        "line": 1158,
+        "key": "next_building"
+      },
+      {
+        "line": 1159,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "horse_studfarm_2": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1172,
+    "name": null,
+    "costs": [
+      {
+        "line": 1188,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1173,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1192,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1191,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1190,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1196,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1195,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1194,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1206,
+            "resolution": "scalar-alias",
+            "name": "马生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1332,
+                "key": "horse_studfarm_horse_mult_per_grain_need"
+              }
+            ],
+            "key": "trade_good_horses_production_mult",
+            "raw": "horse_studfarm_horse_mult_per_grain_need",
+            "value": 0.08
+          },
+          {
+            "line": 1207,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1199,
+        "tests": [
+          {
+            "v": "trade_good_grain",
+            "l": 1200,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1201,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1203,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麦"
+        ],
+        "times": {
+          "line": 1203,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_grain"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1201,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1175,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1176,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1180,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1183,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1185,
+        "key": "can_construct"
+      },
+      {
+        "line": 1211,
+        "key": "on_complete"
+      },
+      {
+        "line": 1215,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horse_studfarm_3": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1228,
+    "name": null,
+    "costs": [
+      {
+        "line": 1244,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1229,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1248,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1247,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1246,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1252,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1251,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1250,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1262,
+            "resolution": "scalar-alias",
+            "name": "马生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1332,
+                "key": "horse_studfarm_horse_mult_per_grain_need"
+              }
+            ],
+            "key": "trade_good_horses_production_mult",
+            "raw": "horse_studfarm_horse_mult_per_grain_need",
+            "value": 0.08
+          },
+          {
+            "line": 1263,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1255,
+        "tests": [
+          {
+            "v": "trade_good_grain",
+            "l": 1256,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1257,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1259,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麦"
+        ],
+        "times": {
+          "line": 1259,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_grain"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1257,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1231,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1232,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1236,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1239,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1241,
+        "key": "can_construct"
+      },
+      {
+        "line": 1267,
+        "key": "on_complete"
+      },
+      {
+        "line": 1271,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horse_studfarm_4": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1284,
+    "name": null,
+    "costs": [
+      {
+        "line": 1300,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1285,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1304,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1303,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1302,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1308,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1307,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1306,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1318,
+            "resolution": "scalar-alias",
+            "name": "马生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1332,
+                "key": "horse_studfarm_horse_mult_per_grain_need"
+              }
+            ],
+            "key": "trade_good_horses_production_mult",
+            "raw": "horse_studfarm_horse_mult_per_grain_need",
+            "value": 0.08
+          },
+          {
+            "line": 1319,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1311,
+        "tests": [
+          {
+            "v": "trade_good_grain",
+            "l": 1312,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1313,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1315,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麦"
+        ],
+        "times": {
+          "line": 1315,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_grain"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1313,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1287,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1288,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1292,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1295,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1297,
+        "key": "can_construct"
+      },
+      {
+        "line": 1323,
+        "key": "on_complete"
+      },
+      {
+        "line": 1327,
+        "key": "next_building"
+      }
+    ]
+  },
+  "horse_studfarm_5": {
+    "path": "common/buildings/resource_district_buildings/horse_district_buildings.txt",
+    "line": 1340,
+    "name": "种马场 V",
+    "costs": [
+      {
+        "line": 1356,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1341,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1360,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1359,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1358,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1364,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_agricultural_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1363,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1362,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1374,
+            "resolution": "scalar-alias",
+            "name": "马生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1332,
+                "key": "horse_studfarm_horse_mult_per_grain_need"
+              }
+            ],
+            "key": "trade_good_horses_production_mult",
+            "raw": "horse_studfarm_horse_mult_per_grain_need",
+            "value": 0.08
+          },
+          {
+            "line": 1375,
+            "resolution": "scalar-alias",
+            "name": "农业税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "agricultural_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1367,
+        "tests": [
+          {
+            "v": "trade_good_grain",
+            "l": 1368,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1369,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1371,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麦"
+        ],
+        "times": {
+          "line": 1371,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_grain"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1369,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1343,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1344,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1348,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1351,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1353,
+        "key": "can_construct"
+      },
+      {
+        "line": 1379,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

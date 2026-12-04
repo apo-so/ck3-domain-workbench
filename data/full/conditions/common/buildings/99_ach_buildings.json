@@ -1,0 +1,414 @@
+{
+  "oath_warriors_building_01": {
+    "name": "老兵勋田",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的地产持有者必须有「供养战士」加冕誓言的个人记录。选择该誓言会写入这条人物记录；本项只查记录是否存在，不要求已经完成誓言，也不检查当前是否还有倒计时。建造或持续生效的其他条件另算。",
+        "line": 4,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_variable",
+                "v": "provide_for_the_warriors_oath",
+                "line": 6,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 5,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_warriors_building_02": {
+    "name": "军事庄园",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 45,
+    "conditions": []
+  },
+  "oath_warriors_building_03": {
+    "name": "村庄封邑",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 75,
+    "conditions": []
+  },
+  "oath_warriors_building_04": {
+    "name": "广袤军事地产",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 106,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块必须有完成「供养战士」所授予的对应地块修正。原版完成誓言的决议，会给执行者当时直接拥有且已有该誓言建筑至少Ⅱ级的各地块加上修正。仅有持有者本人的誓言记录、其他地块有修正，或只看当前倒计时，均不能代替本项。此项是建造或升级检查，不是已建后的持续生效条件。",
+        "line": 108,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "oath_warriors_building_04_tooltip",
+                "line": 110,
+                "op": "="
+              },
+              {
+                "k": "has_province_modifier",
+                "v": "oath_provide_for_the_warriors_province",
+                "line": 111,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 109,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_faithful_building_01": {
+    "name": "路边神龛",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 142,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的地产持有者必须有「供养信徒」加冕誓言的个人记录。选择该誓言会写入这条人物记录；本项只查记录是否存在，不要求已经完成誓言，也不检查当前是否还有倒计时。建造或持续生效的其他条件另算。",
+        "line": 144,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_variable",
+                "v": "provide_for_the_faithful_oath",
+                "line": 146,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 145,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 150,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 151,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 154,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 155,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_faithful_building_02": {
+    "name": "圣饰门楼",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 193,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 195,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 196,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 199,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 200,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_faithful_building_03": {
+    "name": "神殿圣所",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 228,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 230,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 231,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 236,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 237,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_faithful_building_04": {
+    "name": "圣迹广场",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 263,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。",
+        "line": 265,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 266,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的信仰须与地产持有者本人的信仰相同；仅同属一个宗教并不满足。 此外，本地块须有完成「供养信徒」誓言所得的对应修正。",
+        "line": 269,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "faith",
+            "v": "scope:holder.faith",
+            "line": 270,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "oath_faithful_building_04_tooltip",
+                "line": 272,
+                "op": "="
+              },
+              {
+                "k": "has_province_modifier",
+                "v": "oath_provide_for_the_faithful_province",
+                "line": 273,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 271,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_poor_building_01": {
+    "name": "慈善习俗",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 302,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此地块的地产持有者必须有「供养贫民」加冕誓言的个人记录。选择该誓言会写入这条人物记录；本项只查记录是否存在，不要求已经完成誓言，也不检查当前是否还有倒计时。建造或持续生效的其他条件另算。",
+        "line": 304,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_variable",
+                "v": "provide_for_the_poor_oath",
+                "line": 306,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 305,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "oath_poor_building_02": {
+    "name": "济贫院",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 335,
+    "conditions": []
+  },
+  "oath_poor_building_03": {
+    "name": "慈善部门",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 361,
+    "conditions": []
+  },
+  "oath_poor_building_04": {
+    "name": "慈善机构",
+    "path": "common/buildings/99_ach_buildings.txt",
+    "line": 387,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块必须有完成「供养贫民」所授予的对应地块修正。原版完成誓言的决议，会给执行者当时直接拥有且已有该誓言建筑至少Ⅱ级的各地块加上修正。仅有持有者本人的誓言记录、其他地块有修正，或只看当前倒计时，均不能代替本项。此项是建造或升级检查，不是已建后的持续生效条件。",
+        "line": 389,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "oath_poor_building_04_tooltip",
+                "line": 391,
+                "op": "="
+              },
+              {
+                "k": "has_province_modifier",
+                "v": "oath_provide_for_the_poor_province",
+                "line": 392,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 390,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

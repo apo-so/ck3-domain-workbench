@@ -1,0 +1,711 @@
+{
+  "legendary_shrine": {
+    "name": "传奇神龛",
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 5,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "始终成立",
+        "line": 41,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "always",
+            "v": "yes",
+            "line": 42,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "完工时作用于该地块所属伯爵领的持有者，不查付款者。尚无「朝圣者」则先授予该特质；已有或刚获得的，均向该特质 30 特质经验的指令。以上为原版脚本指令，未实机验证。",
+        "line": 79,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "save_scope_as",
+                "v": "legendary_province",
+                "line": 80,
+                "op": "="
+              }
+            ],
+            "k": "root",
+            "v": "{",
+            "line": 80,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_trait",
+                        "v": "pilgrim",
+                        "line": 85,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 84,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "pilgrim",
+                        "line": 88,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 89,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 87,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 83,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_trait",
+                    "v": "pilgrim",
+                    "line": 93,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "pilgrim",
+                        "line": 95,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 96,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 94,
+                    "op": "="
+                  }
+                ],
+                "k": "else",
+                "v": "{",
+                "line": 92,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 82,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "legendary_palace": {
+    "name": "传奇宫殿",
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 106,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "始终成立",
+        "line": 129,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "always",
+            "v": "yes",
+            "line": 130,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "完工时作用于该地块所属伯爵领的持有者，不查付款者。尚无「狂欢者」则先授予该特质；已有或刚获得的，均向该特质 30 特质经验的指令。以上为原版脚本指令，未实机验证。",
+        "line": 153,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "save_scope_as",
+                "v": "legendary_province",
+                "line": 154,
+                "op": "="
+              }
+            ],
+            "k": "root",
+            "v": "{",
+            "line": 154,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_trait",
+                        "v": "lifestyle_reveler",
+                        "line": 159,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 158,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_reveler",
+                        "line": 162,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 163,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 161,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 157,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_trait",
+                    "v": "lifestyle_reveler",
+                    "line": 167,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_reveler",
+                        "line": 169,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 170,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 168,
+                    "op": "="
+                  }
+                ],
+                "k": "else",
+                "v": "{",
+                "line": 166,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 156,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "legendary_statue": {
+    "name": "传奇雕像",
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 192,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "始终成立",
+        "line": 215,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "always",
+            "v": "yes",
+            "line": 216,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "完工时作用于该地块所属伯爵领的持有者，不查付款者。已有「贵不可言」则发出增加 400 威望的指令；尚无该特质则只发出授予特质的指令，不同时发放这 400 威望。以上为原版脚本指令，未实机验证。",
+        "line": 247,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "save_scope_as",
+                "v": "legendary_province",
+                "line": 248,
+                "op": "="
+              }
+            ],
+            "k": "root",
+            "v": "{",
+            "line": 248,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_trait",
+                        "v": "august",
+                        "line": 253,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 252,
+                    "op": "="
+                  },
+                  {
+                    "k": "add_prestige",
+                    "v": "400",
+                    "line": 255,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 251,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_trait",
+                    "v": "august",
+                    "line": 258,
+                    "op": "="
+                  }
+                ],
+                "k": "else",
+                "v": "{",
+                "line": 257,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 250,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "legendary_watchtower": {
+    "name": "传奇瞭望塔",
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 267,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "建造时，地产持有者所属宗族必须已解锁「英雄血脉传承」第五项「载入史册」。这不要求持有者本人拥有某个特质；原版未将此宗族传承列为建成后的持续生效条件。",
+        "line": 278,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_dynasty_perk",
+                    "v": "ce1_heroic_legacy_5",
+                    "line": 281,
+                    "op": "="
+                  }
+                ],
+                "k": "dynasty",
+                "v": "{",
+                "line": 280,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 279,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "始终成立",
+        "line": 286,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "always",
+            "v": "yes",
+            "line": 287,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "完工时作用于该地块所属伯爵领的持有者，不查付款者。尚无「剑术大师」则先授予该特质；已有或刚获得的，均向该特质 30 特质经验的指令。以上为原版脚本指令，未实机验证。",
+        "line": 323,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "save_scope_as",
+                "v": "legendary_province",
+                "line": 324,
+                "op": "="
+              }
+            ],
+            "k": "root",
+            "v": "{",
+            "line": 324,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_trait",
+                        "v": "lifestyle_blademaster",
+                        "line": 329,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 328,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_blademaster",
+                        "line": 332,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 333,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 331,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 327,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_trait",
+                    "v": "lifestyle_blademaster",
+                    "line": 337,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_blademaster",
+                        "line": 339,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 340,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 338,
+                    "op": "="
+                  }
+                ],
+                "k": "else",
+                "v": "{",
+                "line": 336,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 326,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "legendary_hunting_lodge": {
+    "name": "传奇狩猎馆舍",
+    "path": "common/buildings/special_buildings/00_legendary_buildings.txt",
+    "line": 362,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "始终成立",
+        "line": 386,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "always",
+            "v": "yes",
+            "line": 387,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "当前建筑的完工或变动事件",
+        "text": "完工时作用于该地块所属伯爵领的持有者，不查付款者。尚无「猎人」则先授予该特质；已有或刚获得的，均向该特质 30 特质经验的指令。以上为原版脚本指令，未实机验证。",
+        "line": 414,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "save_scope_as",
+                "v": "legendary_province",
+                "line": 415,
+                "op": "="
+              }
+            ],
+            "k": "root",
+            "v": "{",
+            "line": 415,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_trait",
+                        "v": "lifestyle_hunter",
+                        "line": 420,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 419,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_hunter",
+                        "line": 423,
+                        "op": "="
+                      },
+                      {
+                        "k": "track",
+                        "v": "hunter",
+                        "line": 424,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 425,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 422,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 418,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "add_trait",
+                    "v": "lifestyle_hunter",
+                    "line": 429,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "trait",
+                        "v": "lifestyle_hunter",
+                        "line": 431,
+                        "op": "="
+                      },
+                      {
+                        "k": "track",
+                        "v": "hunter",
+                        "line": 432,
+                        "op": "="
+                      },
+                      {
+                        "k": "value",
+                        "v": "30",
+                        "line": 433,
+                        "op": "="
+                      }
+                    ],
+                    "k": "add_trait_xp",
+                    "v": "{",
+                    "line": 430,
+                    "op": "="
+                  }
+                ],
+                "k": "else",
+                "v": "{",
+                "line": 428,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 417,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

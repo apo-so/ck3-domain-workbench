@@ -1,0 +1,5160 @@
+{
+  "copper_freeminers_1": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 1,
+    "name": "自由铜矿工",
+    "costs": [
+      {
+        "line": 17,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 3,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 19,
+        "resolution": "scalar-alias",
+        "name": "铜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 804,
+            "key": "minor_copper_output_1"
+          }
+        ],
+        "key": "trade_good_copper_production_add",
+        "raw": "minor_copper_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 23,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 22,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 21,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 27,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 26,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 25,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 10,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 12,
+        "key": "is_enabled"
+      },
+      {
+        "line": 14,
+        "key": "show_disabled"
+      },
+      {
+        "line": 15,
+        "key": "can_construct"
+      },
+      {
+        "line": 29,
+        "key": "on_complete"
+      },
+      {
+        "line": 31,
+        "key": "next_building"
+      },
+      {
+        "line": 32,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "copper_freeminers_2": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 43,
+    "name": null,
+    "costs": [
+      {
+        "line": 60,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 45,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 62,
+        "resolution": "scalar-alias",
+        "name": "铜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 805,
+            "key": "minor_copper_output_2"
+          }
+        ],
+        "key": "trade_good_copper_production_add",
+        "raw": "minor_copper_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 66,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 65,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 64,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 70,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 69,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 68,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 46,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 52,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 55,
+        "key": "is_enabled"
+      },
+      {
+        "line": 57,
+        "key": "show_disabled"
+      },
+      {
+        "line": 58,
+        "key": "can_construct"
+      },
+      {
+        "line": 72,
+        "key": "on_complete"
+      },
+      {
+        "line": 74,
+        "key": "next_building"
+      }
+    ]
+  },
+  "copper_freeminers_3": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 85,
+    "name": null,
+    "costs": [
+      {
+        "line": 102,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 87,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 104,
+        "resolution": "scalar-alias",
+        "name": "铜生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 806,
+            "key": "minor_copper_output_3"
+          }
+        ],
+        "key": "trade_good_copper_production_add",
+        "raw": "minor_copper_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 108,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 107,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 106,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 112,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 111,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 110,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 88,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 94,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 97,
+        "key": "is_enabled"
+      },
+      {
+        "line": 99,
+        "key": "show_disabled"
+      },
+      {
+        "line": 100,
+        "key": "can_construct"
+      },
+      {
+        "line": 114,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "bronze_artisan_workshop_1": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 128,
+    "name": "青铜工匠",
+    "costs": [
+      {
+        "line": 146,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 130,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 149,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 148,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 147,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 153,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 152,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 151,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 160,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 164,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 163,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 168,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 167,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 155,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 156,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 157,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 157,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 131,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 138,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 140,
+        "key": "is_enabled"
+      },
+      {
+        "line": 143,
+        "key": "show_disabled"
+      },
+      {
+        "line": 144,
+        "key": "can_construct"
+      },
+      {
+        "line": 172,
+        "key": "next_building"
+      },
+      {
+        "line": 173,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "bronze_artisan_workshop_2": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 184,
+    "name": null,
+    "costs": [
+      {
+        "line": 203,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 186,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 206,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 205,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 204,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 210,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 209,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 208,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 219,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 223,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 222,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 227,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 226,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 212,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 213,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 214,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 216,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 216,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 214,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 187,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 188,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 195,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 197,
+        "key": "is_enabled"
+      },
+      {
+        "line": 200,
+        "key": "show_disabled"
+      },
+      {
+        "line": 201,
+        "key": "can_construct"
+      },
+      {
+        "line": 231,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bronze_artisan_workshop_3": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 242,
+    "name": null,
+    "costs": [
+      {
+        "line": 261,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 244,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 264,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 263,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 262,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 268,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 267,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 266,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 277,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 281,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 280,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 285,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 284,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 270,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 271,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 272,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 274,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 274,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 272,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 245,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 246,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 253,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 255,
+        "key": "is_enabled"
+      },
+      {
+        "line": 258,
+        "key": "show_disabled"
+      },
+      {
+        "line": 259,
+        "key": "can_construct"
+      },
+      {
+        "line": 289,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bronze_artisan_workshop_4": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 300,
+    "name": null,
+    "costs": [
+      {
+        "line": 319,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 302,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 322,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 321,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 320,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 326,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 325,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 324,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 335,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 339,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 338,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 343,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 342,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 328,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 329,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 330,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 332,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 332,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 330,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 303,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 304,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 311,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 313,
+        "key": "is_enabled"
+      },
+      {
+        "line": 316,
+        "key": "show_disabled"
+      },
+      {
+        "line": 317,
+        "key": "can_construct"
+      },
+      {
+        "line": 347,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bronze_artisan_workshop_5": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 358,
+    "name": "青铜工匠 V",
+    "costs": [
+      {
+        "line": 377,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 360,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 380,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 379,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 378,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 384,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 383,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 382,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 393,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 397,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 396,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 401,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 400,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 386,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 387,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 388,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 390,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 390,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 388,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 361,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 362,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 369,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 371,
+        "key": "is_enabled"
+      },
+      {
+        "line": 374,
+        "key": "show_disabled"
+      },
+      {
+        "line": 375,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "bell_foundry_1": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 415,
+    "name": "铸钟厂",
+    "costs": [
+      {
+        "line": 434,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 417,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 437,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 436,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 435,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 441,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 440,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 439,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 448,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 452,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 451,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 456,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 455,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 443,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 444,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 445,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 445,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 418,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 419,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 426,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 428,
+        "key": "is_enabled"
+      },
+      {
+        "line": 431,
+        "key": "show_disabled"
+      },
+      {
+        "line": 432,
+        "key": "can_construct"
+      },
+      {
+        "line": 460,
+        "key": "next_building"
+      },
+      {
+        "line": 461,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "bell_foundry_2": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 472,
+    "name": null,
+    "costs": [
+      {
+        "line": 491,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 474,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 494,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 493,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 492,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 498,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 497,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 496,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 505,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 509,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 508,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 513,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 512,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 500,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 501,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 502,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 502,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 475,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 476,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 483,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 485,
+        "key": "is_enabled"
+      },
+      {
+        "line": 488,
+        "key": "show_disabled"
+      },
+      {
+        "line": 489,
+        "key": "can_construct"
+      },
+      {
+        "line": 517,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bell_foundry_3": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 528,
+    "name": null,
+    "costs": [
+      {
+        "line": 547,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 530,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 550,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 549,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 548,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 554,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 553,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 552,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 561,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_modifier",
+            "key": "prosperity_growth",
+            "raw": "0.01",
+            "value": 0.01
+          },
+          {
+            "line": 565,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 564,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          },
+          {
+            "line": 569,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 568,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 556,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 557,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 558,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 558,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 531,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 532,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 539,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 541,
+        "key": "is_enabled"
+      },
+      {
+        "line": 544,
+        "key": "show_disabled"
+      },
+      {
+        "line": 545,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "artillery_works_1": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 585,
+    "name": "炮兵工坊",
+    "costs": [
+      {
+        "line": 601,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 587,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 604,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 603,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 602,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 608,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 607,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 606,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 616,
+            "resolution": "scalar-alias",
+            "name": "驻扎的攻城武器",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1285,
+                "key": "very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 993,
+                "key": "@very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 220,
+                "key": "very_high_siege_value_mult_base"
+              }
+            ],
+            "key": "stationed_siege_weapon_siege_value_mult",
+            "raw": "very_high_maa_siege_value_tier_1",
+            "value": 0.2
+          }
+        ],
+        "line": 611,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 612,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "massive_metal_need",
+            "l": 613,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 613,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 23,
+              "key": "massive_metal_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "massive_metal_need",
+          "value": 15
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 588,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 591,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 598,
+        "key": "show_disabled"
+      },
+      {
+        "line": 599,
+        "key": "can_construct"
+      },
+      {
+        "line": 620,
+        "key": "on_complete"
+      },
+      {
+        "line": 622,
+        "key": "next_building"
+      },
+      {
+        "line": 623,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "artillery_works_2": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 634,
+    "name": null,
+    "costs": [
+      {
+        "line": 646,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 636,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 649,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 648,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 647,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 653,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 652,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 651,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 662,
+            "resolution": "scalar-alias",
+            "name": "驻扎的攻城武器",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1285,
+                "key": "very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 993,
+                "key": "@very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 220,
+                "key": "very_high_siege_value_mult_base"
+              }
+            ],
+            "key": "stationed_siege_weapon_siege_value_mult",
+            "raw": "very_high_maa_siege_value_tier_1",
+            "value": 0.2
+          }
+        ],
+        "line": 656,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 657,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "massive_metal_need",
+            "l": 658,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 659,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 659,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 658,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 23,
+              "key": "massive_metal_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "massive_metal_need",
+          "value": 15
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 637,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 640,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 643,
+        "key": "show_disabled"
+      },
+      {
+        "line": 644,
+        "key": "can_construct"
+      },
+      {
+        "line": 666,
+        "key": "on_complete"
+      },
+      {
+        "line": 668,
+        "key": "next_building"
+      }
+    ]
+  },
+  "artillery_works_3": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 679,
+    "name": null,
+    "costs": [
+      {
+        "line": 691,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 681,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 694,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 693,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 692,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 698,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 697,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 696,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 708,
+            "resolution": "scalar-alias",
+            "name": "驻扎的攻城武器",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1285,
+                "key": "very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 993,
+                "key": "@very_high_maa_siege_value_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 220,
+                "key": "very_high_siege_value_mult_base"
+              }
+            ],
+            "key": "stationed_siege_weapon_siege_value_mult",
+            "raw": "very_high_maa_siege_value_tier_1",
+            "value": 0.2
+          }
+        ],
+        "line": 701,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 702,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "massive_metal_need",
+            "l": 703,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 705,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 705,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 703,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 23,
+              "key": "massive_metal_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "massive_metal_need",
+          "value": 15
+        },
+        "scale": null,
+        "total_amount": 45
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 682,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 685,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 688,
+        "key": "show_disabled"
+      },
+      {
+        "line": 689,
+        "key": "can_construct"
+      },
+      {
+        "line": 712,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "mint_1": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 728,
+    "name": "铸币厂",
+    "costs": [
+      {
+        "line": 758,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 730,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 760,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.01",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 768,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_low_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          }
+        ],
+        "line": 763,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 764,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 765,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 765,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 778,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_high_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          },
+          {
+            "line": 782,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 781,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 364,
+                "key": "tax_per_silver"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver",
+            "value": 0.1
+          },
+          {
+            "line": 786,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 785,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 7,
+                "key": "tax_per_silver_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 773,
+        "tests": [
+          {
+            "v": "trade_good_silver",
+            "l": 774,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 775,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "白银"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_silver"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 775,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 797,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 796,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 365,
+                "key": "tax_per_gold"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold",
+            "value": 0.2
+          },
+          {
+            "line": 801,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 800,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 8,
+                "key": "tax_per_gold_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 791,
+        "tests": [
+          {
+            "v": "trade_good_gold",
+            "l": 792,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 793,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "黄金"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_gold"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 793,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 731,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 748,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 755,
+        "key": "show_disabled"
+      },
+      {
+        "line": 756,
+        "key": "can_construct"
+      },
+      {
+        "line": 805,
+        "key": "on_complete"
+      },
+      {
+        "line": 807,
+        "key": "next_building"
+      },
+      {
+        "line": 808,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "mint_2": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 820,
+    "name": null,
+    "costs": [
+      {
+        "line": 836,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 822,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 838,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.02",
+        "value": 0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 847,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_low_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          }
+        ],
+        "line": 841,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 842,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 843,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 844,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 844,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 843,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      },
+      {
+        "effects": [
+          {
+            "line": 858,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_high_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          },
+          {
+            "line": 862,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 861,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 364,
+                "key": "tax_per_silver"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver",
+            "value": 0.1
+          },
+          {
+            "line": 866,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 865,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 7,
+                "key": "tax_per_silver_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 852,
+        "tests": [
+          {
+            "v": "trade_good_silver",
+            "l": 853,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 854,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 855,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "白银"
+        ],
+        "times": {
+          "line": 855,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_silver"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 854,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      },
+      {
+        "effects": [
+          {
+            "line": 878,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 877,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 365,
+                "key": "tax_per_gold"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold",
+            "value": 0.2
+          },
+          {
+            "line": 882,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 881,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 8,
+                "key": "tax_per_gold_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 871,
+        "tests": [
+          {
+            "v": "trade_good_gold",
+            "l": 872,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 873,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 874,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "黄金"
+        ],
+        "times": {
+          "line": 874,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_gold"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 873,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 823,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 826,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 833,
+        "key": "show_disabled"
+      },
+      {
+        "line": 834,
+        "key": "can_construct"
+      },
+      {
+        "line": 886,
+        "key": "on_complete"
+      },
+      {
+        "line": 888,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mint_3": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 900,
+    "name": null,
+    "costs": [
+      {
+        "line": 914,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 902,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 916,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.03",
+        "value": 0.03
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 925,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_low_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          }
+        ],
+        "line": 919,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 920,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 921,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 922,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 922,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 921,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      },
+      {
+        "effects": [
+          {
+            "line": 936,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_high_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          },
+          {
+            "line": 940,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 939,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 364,
+                "key": "tax_per_silver"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver",
+            "value": 0.1
+          },
+          {
+            "line": 944,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 943,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 7,
+                "key": "tax_per_silver_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 930,
+        "tests": [
+          {
+            "v": "trade_good_silver",
+            "l": 931,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 932,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 933,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "白银"
+        ],
+        "times": {
+          "line": 933,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_silver"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 932,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      },
+      {
+        "effects": [
+          {
+            "line": 956,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 955,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 365,
+                "key": "tax_per_gold"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold",
+            "value": 0.2
+          },
+          {
+            "line": 960,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 959,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 8,
+                "key": "tax_per_gold_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 949,
+        "tests": [
+          {
+            "v": "trade_good_gold",
+            "l": 950,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 951,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 952,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "黄金"
+        ],
+        "times": {
+          "line": 952,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_gold"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 951,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 903,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 906,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 913,
+        "key": "show_disabled"
+      },
+      {
+        "line": 964,
+        "key": "on_complete"
+      },
+      {
+        "line": 966,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mint_4": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 978,
+    "name": null,
+    "costs": [
+      {
+        "line": 994,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 980,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 996,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.04",
+        "value": 0.04
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1005,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_low_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          }
+        ],
+        "line": 999,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 1000,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1001,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1002,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 1002,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1001,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 1016,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_high_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          },
+          {
+            "line": 1020,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1019,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 364,
+                "key": "tax_per_silver"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver",
+            "value": 0.1
+          },
+          {
+            "line": 1024,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1023,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 7,
+                "key": "tax_per_silver_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 1010,
+        "tests": [
+          {
+            "v": "trade_good_silver",
+            "l": 1011,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1012,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1013,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "白银"
+        ],
+        "times": {
+          "line": 1013,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_silver"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1012,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 1036,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1035,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 365,
+                "key": "tax_per_gold"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold",
+            "value": 0.2
+          },
+          {
+            "line": 1040,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1039,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 8,
+                "key": "tax_per_gold_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 1029,
+        "tests": [
+          {
+            "v": "trade_good_gold",
+            "l": 1030,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1031,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1032,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "黄金"
+        ],
+        "times": {
+          "line": 1032,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_gold"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1031,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 981,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 984,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 991,
+        "key": "show_disabled"
+      },
+      {
+        "line": 992,
+        "key": "can_construct"
+      },
+      {
+        "line": 1044,
+        "key": "on_complete"
+      },
+      {
+        "line": 1046,
+        "key": "next_building"
+      }
+    ]
+  },
+  "mint_5": {
+    "path": "common/buildings/resource_district_buildings/copper_district_buildings.txt",
+    "line": 1058,
+    "name": "铸币厂 V",
+    "costs": [
+      {
+        "line": 1074,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1060,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1076,
+        "resolution": "literal",
+        "name": null,
+        "scope": "province_modifier",
+        "key": "prosperity_growth",
+        "raw": "0.05",
+        "value": 0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1085,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士减额维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_low_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          }
+        ],
+        "line": 1079,
+        "tests": [
+          {
+            "v": "trade_good_copper",
+            "l": 1080,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1081,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1082,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铜"
+        ],
+        "times": {
+          "line": 1082,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_copper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1081,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 1096,
+            "resolution": "scalar-alias",
+            "name": "驻扎兵士完全维护费",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1900,
+                "key": "normal_building_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 690,
+                "key": "normal_maa_maintenance_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 79,
+                "key": "normal_maa_maintenance_base"
+              }
+            ],
+            "key": "stationed_maa_maintenance_high_modifier",
+            "raw": "normal_building_maa_maintenance_tier_1",
+            "value": -0.01
+          },
+          {
+            "line": 1100,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1099,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 364,
+                "key": "tax_per_silver"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver",
+            "value": 0.1
+          },
+          {
+            "line": 1104,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1103,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 7,
+                "key": "tax_per_silver_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_silver_tribal",
+            "value": 0.05
+          }
+        ],
+        "line": 1090,
+        "tests": [
+          {
+            "v": "trade_good_silver",
+            "l": 1091,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1092,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1093,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "白银"
+        ],
+        "times": {
+          "line": 1093,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_silver"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1092,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 1116,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1115,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 365,
+                "key": "tax_per_gold"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold",
+            "value": 0.2
+          },
+          {
+            "line": 1120,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1119,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 8,
+                "key": "tax_per_gold_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "tax_per_gold_tribal",
+            "value": 0.1
+          }
+        ],
+        "line": 1109,
+        "tests": [
+          {
+            "v": "trade_good_gold",
+            "l": 1110,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1111,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1112,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "黄金"
+        ],
+        "times": {
+          "line": 1112,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_gold"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1111,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1061,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1064,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1071,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1072,
+        "key": "can_construct"
+      },
+      {
+        "line": 1124,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

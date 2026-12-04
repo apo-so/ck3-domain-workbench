@@ -1,0 +1,6021 @@
+{
+  "governance_district": {
+    "name": "衙署",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 4,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 22,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。另外，当前地产持有者必须是天朝制，此项与伯爵领持有者的公共条件分别检查。",
+        "line": 24,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_celestial",
+                "line": 25,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 25,
+            "op": "="
+          },
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 26,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1031,
+            "trigger": "celestial_government:government_is_celestial"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：天朝制）",
+        "line": 29,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_celestial",
+                "line": 30,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 30,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1031,
+            "trigger": "celestial_government:government_is_celestial"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 33,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "assay_district": {
+    "name": "验金区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 49,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 60,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。",
+        "line": 62,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 63,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：不满足（政体须具备该规则（原版赋予来源：天朝制））",
+        "line": 66,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_celestial",
+                    "line": 68,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 68,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 67,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1031,
+            "trigger": "celestial_government:government_is_celestial"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 72,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bailiwick_district": {
+    "name": "执达吏辖区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 84,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 94,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。",
+        "line": 96,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 97,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 100,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "theodosian_walls_01_district": {
+    "name": "狄奥多西城墙",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 113,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 123,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "aurelian_walls_01_district": {
+    "name": "奥勒良城墙",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 136,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 146,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "staple_district": {
+    "name": "贸易中心区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 159,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 205,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。",
+        "line": 207,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 208,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 211,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "endowment_district": {
+    "name": "供奉区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 224,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 242,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。",
+        "line": 244,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 245,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 248,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "military_duchy_capital_district": {
+    "name": "集合场区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 261,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 299,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。",
+        "line": 301,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 302,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 305,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "ducal_residence_district": {
+    "name": "公爵官邸区",
+    "path": "common/districts/duchy_capital_districts.txt",
+    "line": 318,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 361,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "此项检查当前地块所属伯爵领的头衔持有者。若该持有者是共和制，其首府所在伯爵领必须正是本伯爵领，且最高头衔至少为公爵级；否则，他必须亲自持有当前地块所对应的公国头衔。另外，当前地产持有者的政体必须允许王家宫廷区划。",
+        "line": 363,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "can_have_duchy_capital_building_trigger",
+            "v": "yes",
+            "line": 364,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "household_government_trigger",
+                "v": "yes",
+                "line": 365,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 365,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 648,
+            "trigger": "administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 538,
+            "trigger": "can_have_duchy_capital_building_trigger"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1032,
+            "trigger": "celestial_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 219,
+            "trigger": "clan_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 32,
+            "trigger": "feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 13,
+            "trigger": "household_government_trigger"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 76,
+            "trigger": "japan_administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 176,
+            "trigger": "japan_feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1512,
+            "trigger": "meritocratic_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 368,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：满足（政体须具备该规则（原版赋予来源：封建制、律令制、氏族制、天朝制、贤能制、行政制、总领制））",
+        "line": 370,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "household_government_trigger",
+                "v": "yes",
+                "line": 371,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 371,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 648,
+            "trigger": "administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1032,
+            "trigger": "celestial_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 219,
+            "trigger": "clan_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 32,
+            "trigger": "feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 13,
+            "trigger": "household_government_trigger"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 76,
+            "trigger": "japan_administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 176,
+            "trigger": "japan_feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1512,
+            "trigger": "meritocratic_government:government_has_regal_household_district"
+          }
+        ]
+      }
+    ]
+  },
+  "entrepot_location_district": {
+    "name": "货栈区",
+    "path": "common/districts/entrepot_districts.txt",
+    "line": 3,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "no",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "否",
+        "line": 13,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_capital_01_district": {
+    "name": "曼荼罗寺庙群",
+    "path": "common/districts/great_districts.txt",
+    "line": 1,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "重建条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "重建由当前地块所属伯爵领的头衔持有者接受检查。以其首府所在伯爵领对应的法理王国为范围，在其本人首府所属伯爵领之外，按男爵领统计已有且未毁也未在重建的曼荼罗寺庙群，或处于进行中／已完成的对应工程。其余符合的男爵领须少于2个才能通过此重建限制。",
+        "line": 28,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_rebuild",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "not_already_full_on_mandala_capitals",
+                    "line": 31,
+                    "op": "="
+                  },
+                  {
+                    "k": "less_than_max_amount_of_mandala_capitals_trigger",
+                    "v": "yes",
+                    "line": 32,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_tooltip",
+                "v": "{",
+                "line": 30,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 29,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_01_district": {
+    "name": "长城",
+    "path": "common/districts/great_districts.txt",
+    "line": 38,
+    "conditions": []
+  },
+  "the_great_wall_04_district": {
+    "name": "长城",
+    "path": "common/districts/great_districts.txt",
+    "line": 49,
+    "conditions": []
+  },
+  "the_great_wall_shanhai_pass_district": {
+    "name": "长城",
+    "path": "common/districts/great_districts.txt",
+    "line": 60,
+    "conditions": []
+  },
+  "the_great_wall_liaodong_district": {
+    "name": "长城",
+    "path": "common/districts/great_districts.txt",
+    "line": 71,
+    "conditions": []
+  },
+  "great_project_cathedral_01_district": {
+    "name": "罗马式大座堂",
+    "path": "common/districts/great_districts.txt",
+    "line": 82,
+    "conditions": []
+  },
+  "republic_great_plaza_district": {
+    "name": "大广场区",
+    "path": "common/districts/great_districts.txt",
+    "line": 93,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：共和制）",
+        "line": 113,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_republic",
+                "line": 115,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 114,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      }
+    ]
+  },
+  "forbidden_city_01_district": {
+    "name": "紫禁城",
+    "path": "common/districts/great_districts.txt",
+    "line": 137,
+    "conditions": []
+  },
+  "castle_holding_district": {
+    "name": "城堡地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 1,
+    "conditions": []
+  },
+  "tribal_holding_district": {
+    "name": "部落地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 70,
+    "conditions": []
+  },
+  "city_holding_district": {
+    "name": "城市地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 89,
+    "conditions": []
+  },
+  "temple_holding_district": {
+    "name": "神殿地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 154,
+    "conditions": []
+  },
+  "nomad_holding_district": {
+    "name": "游牧聚落地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 235,
+    "conditions": []
+  },
+  "herder_holding_district": {
+    "name": "牧民定居点地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 246,
+    "conditions": []
+  },
+  "temple_citadel_holding_district": {
+    "name": "寺庙城塞地产区",
+    "path": "common/districts/holding_districts.txt",
+    "line": 257,
+    "conditions": []
+  },
+  "legendary_shrine_district": {
+    "name": "传奇神龛",
+    "path": "common/districts/legendary_districts.txt",
+    "line": 1,
+    "conditions": []
+  },
+  "legendary_palace_district": {
+    "name": "传奇宫殿",
+    "path": "common/districts/legendary_districts.txt",
+    "line": 44,
+    "conditions": []
+  },
+  "legendary_statue_district": {
+    "name": "传奇雕像",
+    "path": "common/districts/legendary_districts.txt",
+    "line": 91,
+    "conditions": []
+  },
+  "legendary_watchtower_district": {
+    "name": "传奇瞭望塔",
+    "path": "common/districts/legendary_districts.txt",
+    "line": 102,
+    "conditions": []
+  },
+  "legendary_hunting_lodge_district": {
+    "name": "传奇狩猎馆舍",
+    "path": "common/districts/legendary_districts.txt",
+    "line": 121,
+    "conditions": []
+  },
+  "drassanes_01_district": {
+    "name": "巴塞罗那王家造船厂",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 3,
+    "conditions": []
+  },
+  "kyz_kala_01_district": {
+    "name": "大少女堡",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 14,
+    "conditions": []
+  },
+  "cluny_abbey_01_district": {
+    "name": "克吕尼修道院",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 25,
+    "conditions": []
+  },
+  "york_walls_01_district": {
+    "name": "约克城墙",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 36,
+    "conditions": []
+  },
+  "damascus_mosque_01_district": {
+    "name": "大马士革大清真寺",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 47,
+    "conditions": []
+  },
+  "jokhang_01_district": {
+    "name": "大昭寺",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 58,
+    "conditions": []
+  },
+  "wartburg_01_district": {
+    "name": "瓦尔特堡",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 69,
+    "conditions": []
+  },
+  "beta_giyorgis_01_district": {
+    "name": "拉利贝拉圣乔治教堂",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 80,
+    "conditions": []
+  },
+  "holy_wisdom_01_district": {
+    "name": "圣智教堂",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 91,
+    "conditions": []
+  },
+  "kano_walls_01_district": {
+    "name": "卡诺土垒",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 102,
+    "conditions": []
+  },
+  "somapura_university_01_district": {
+    "name": "苏摩补罗大学",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 113,
+    "conditions": []
+  },
+  "duomo_florence_01_district": {
+    "name": "佛罗伦萨大教堂",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 124,
+    "conditions": []
+  },
+  "konark_temple_01_district": {
+    "name": "拘拿罗迦太阳神庙",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 135,
+    "conditions": []
+  },
+  "al_qarawiyyin_university_01_district": {
+    "name": "卡拉维因大学",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 146,
+    "conditions": []
+  },
+  "kairouan_basins_01_district": {
+    "name": "凯鲁万蓄水池",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 157,
+    "conditions": []
+  },
+  "ghana_palace_01_district": {
+    "name": "加纳宫",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 168,
+    "conditions": []
+  },
+  "visegrad_castle_01_district": {
+    "name": "维谢格拉德城堡",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 179,
+    "conditions": []
+  },
+  "wawel_cathedral_01_district": {
+    "name": "圣玛利亚圣亚肋叔咏祷司铎座堂",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 190,
+    "conditions": []
+  },
+  "vatapi_caves_01_district": {
+    "name": "伐多比窟",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 201,
+    "conditions": []
+  },
+  "jaisalmer_fort_01_district": {
+    "name": "金色堡",
+    "path": "common/districts/other_special_districts.txt",
+    "line": 212,
+    "conditions": []
+  },
+  "guild_district": {
+    "name": "行会区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 4,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 43,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 45,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "market_district": {
+    "name": "市场区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 71,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 131,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 133,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "port_district": {
+    "name": "港口区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 149,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 188,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（地块沿海；地块临河）；是伯爵领首府）；若满足（地产类型为部落），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：航海家、沿海战士））",
+        "line": 190,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "port_district_trigger",
+            "v": "yes",
+            "line": 191,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_holding_type",
+                    "v": "tribal_holding",
+                    "line": 193,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 193,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "port_district_enabled_for_tribals",
+                    "line": 194,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 194,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 192,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 49,
+            "trigger": "port_district_trigger"
+          },
+          {
+            "path": "common/culture/traditions/01_fp1_traditions.txt",
+            "line": 72,
+            "trigger": "tradition_fp1_coastal_warriors:port_district_enabled_for_tribals"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 1012,
+            "trigger": "tradition_seafaring:port_district_enabled_for_tribals"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（地块沿海；地块临河）；是伯爵领首府）；若满足（地产类型为部落），则（该对象的文化：所检查的文化须具备该规则（原版赋予来源：航海家、沿海战士））",
+        "line": 198,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "port_district_trigger",
+            "v": "yes",
+            "line": 199,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_holding_type",
+                    "v": "tribal_holding",
+                    "line": 201,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 201,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "port_district_enabled_for_tribals",
+                    "line": 202,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 202,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 200,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 49,
+            "trigger": "port_district_trigger"
+          },
+          {
+            "path": "common/culture/traditions/01_fp1_traditions.txt",
+            "line": 72,
+            "trigger": "tradition_fp1_coastal_warriors:port_district_enabled_for_tribals"
+          },
+          {
+            "path": "common/culture/traditions/00_societal_traditions.txt",
+            "line": 1012,
+            "trigger": "tradition_seafaring:port_district_enabled_for_tribals"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 206,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 208,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "border_forts_district": {
+    "name": "边境堡垒区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 222,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 282,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：土垒）",
+        "line": 284,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_fortification_tribal_trigger",
+            "v": "yes",
+            "line": 285,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 694,
+            "trigger": "building_fortification_tribal_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：当前检查对象不等于地产持有者最高领主的首府伯爵领；至少一个相邻伯爵领同时满足：存在：持有者；持有者的最高领主不等于地产持有者的最高领主",
+        "line": 288,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "this",
+                "v": "scope:holder.top_liege.capital_county",
+                "line": 290,
+                "op": "!="
+              },
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "holder",
+                    "line": 292,
+                    "op": "="
+                  },
+                  {
+                    "k": "holder.top_liege",
+                    "v": "scope:holder.top_liege",
+                    "line": 293,
+                    "op": "!="
+                  }
+                ],
+                "k": "any_neighboring_county",
+                "v": "{",
+                "line": 291,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 289,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "walls_district": {
+    "name": "城墙区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 310,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 346,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 348,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 349,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；满足（该对象的文化：已解锁革新：土垒）；是伯爵领首府",
+        "line": 352,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 353,
+            "op": "="
+          },
+          {
+            "k": "building_fortification_tribal_trigger",
+            "v": "yes",
+            "line": 354,
+            "op": "="
+          },
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 355,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 694,
+            "trigger": "building_fortification_tribal_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "bureaucratic_district": {
+    "name": "官僚区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 414,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 458,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块及地产持有者",
+        "text": "当前地块须为地产持有者的领国首都，且该持有者拥有至少王国级头衔；附庸国王也可。若地产所有者不是行政制，则地块文化还须解锁分类账簿。失去这些条件将不再满足区划的持续生效要求。",
+        "line": 460,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "bureaucratic_district_trigger",
+            "v": "yes",
+            "line": 461,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "bureaucratic_district_ledger_or_administrative_trigger",
+                "line": 463,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "c": [
+                              {
+                                "k": "government_has_flag",
+                                "v": "government_is_administrative",
+                                "line": 466,
+                                "op": "="
+                              }
+                            ],
+                            "k": "NOT",
+                            "v": "{",
+                            "line": 466,
+                            "op": "="
+                          }
+                        ],
+                        "k": "province_owner",
+                        "v": "{",
+                        "line": 466,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 465,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_innovation",
+                        "v": "innovation_ledger",
+                        "line": 468,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 468,
+                    "op": "="
+                  }
+                ],
+                "k": "trigger_if",
+                "v": "{",
+                "line": 464,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 462,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 2,
+            "trigger": "bureaucratic_district_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "首建菜单可见；升级未达时提示",
+        "scope": "当前地块及地产持有者",
+        "text": "当前地块须为地产持有者的领国首都，且该持有者拥有至少王国级头衔；附庸国王也可。若地产所有者不是行政制，则地块文化还须解锁分类账簿。失去这些条件将不再满足区划的持续生效要求。",
+        "line": 474,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "bureaucratic_district_trigger",
+            "v": "yes",
+            "line": 475,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "bureaucratic_district_ledger_or_administrative_trigger",
+                "line": 477,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "c": [
+                              {
+                                "k": "government_has_flag",
+                                "v": "government_is_administrative",
+                                "line": 480,
+                                "op": "="
+                              }
+                            ],
+                            "k": "NOT",
+                            "v": "{",
+                            "line": 480,
+                            "op": "="
+                          }
+                        ],
+                        "k": "province_owner",
+                        "v": "{",
+                        "line": 480,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 479,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_innovation",
+                        "v": "innovation_ledger",
+                        "line": 482,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 482,
+                    "op": "="
+                  }
+                ],
+                "k": "trigger_if",
+                "v": "{",
+                "line": 478,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 476,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 2,
+            "trigger": "bureaucratic_district_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 487,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "household_district": {
+    "name": "王城区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 505,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 603,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（地产持有者：持有的最高头衔等级不低于国王；满足（政体须具备该规则（原版赋予来源：封建制、律令制、氏族制、天朝制、贤能制、行政制、总领制））；若满足（政体须具备该规则（原版赋予来源：天朝制、贤能制、行政制）），则（是独立统治者）；当前检查对象为地产持有者的首府地块）",
+        "line": 605,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "household_district_trigger",
+            "v": "yes",
+            "line": 606,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 648,
+            "trigger": "administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 649,
+            "trigger": "administrative_government:government_regal_household_district_independent_rulers_only"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1032,
+            "trigger": "celestial_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1033,
+            "trigger": "celestial_government:government_regal_household_district_independent_rulers_only"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 219,
+            "trigger": "clan_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 32,
+            "trigger": "feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 20,
+            "trigger": "household_district_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 13,
+            "trigger": "household_government_trigger"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 76,
+            "trigger": "japan_administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 176,
+            "trigger": "japan_feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1512,
+            "trigger": "meritocratic_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1513,
+            "trigger": "meritocratic_government:government_regal_household_district_independent_rulers_only"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 609,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（地产持有者：持有的最高头衔等级不低于国王；满足（政体须具备该规则（原版赋予来源：封建制、律令制、氏族制、天朝制、贤能制、行政制、总领制））；若满足（政体须具备该规则（原版赋予来源：天朝制、贤能制、行政制）），则（是独立统治者）；当前检查对象为地产持有者的首府地块）",
+        "line": 611,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "household_district_trigger",
+            "v": "yes",
+            "line": 612,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 648,
+            "trigger": "administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 649,
+            "trigger": "administrative_government:government_regal_household_district_independent_rulers_only"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1032,
+            "trigger": "celestial_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1033,
+            "trigger": "celestial_government:government_regal_household_district_independent_rulers_only"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 219,
+            "trigger": "clan_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 32,
+            "trigger": "feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 20,
+            "trigger": "household_district_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 13,
+            "trigger": "household_government_trigger"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 76,
+            "trigger": "japan_administrative_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/01_japan_government_types.txt",
+            "line": 176,
+            "trigger": "japan_feudal_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1512,
+            "trigger": "meritocratic_government:government_has_regal_household_district"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1513,
+            "trigger": "meritocratic_government:government_regal_household_district_independent_rulers_only"
+          }
+        ]
+      }
+    ]
+  },
+  "temple_district": {
+    "name": "宗教区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 631,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 730,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 732,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（该对象的文化：所检查的文化须具备该规则（原版赋予来源：公民宗教）），则（至少满足一项（地产类型为神殿；地产类型为寺庙城塞；地产持有者：政体须具备该规则（原版赋予来源：教会制、神权制）））",
+        "line": 734,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_cultural_parameter",
+                        "v": "civic_religion_temple_district_restriction",
+                        "line": 737,
+                        "op": "="
+                      }
+                    ],
+                    "k": "culture",
+                    "v": "{",
+                    "line": 737,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 736,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_holding_type",
+                    "v": "church_holding",
+                    "line": 740,
+                    "op": "="
+                  },
+                  {
+                    "k": "has_holding_type",
+                    "v": "temple_citadel_holding",
+                    "line": 741,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_theocracy",
+                        "line": 743,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 742,
+                    "op": "="
+                  }
+                ],
+                "k": "OR",
+                "v": "{",
+                "line": 739,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 735,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/02_theocratic_government_types.txt",
+            "line": 123,
+            "trigger": "ecclesiastical_government:government_is_theocracy"
+          },
+          {
+            "path": "common/governments/02_theocratic_government_types.txt",
+            "line": 32,
+            "trigger": "theocracy_government:government_is_theocracy"
+          },
+          {
+            "path": "common/culture/traditions/11_gdp_traditions.txt",
+            "line": 812,
+            "trigger": "tradition_civic_religion:civic_religion_temple_district_restriction"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 749,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "religious_community_district": {
+    "name": "宗教社区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 769,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 840,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "villages_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有村庄区",
+        "line": 842,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_district": {
+    "name": "曼荼罗区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 864,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 872,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产类型为寺庙城塞；地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；是伯爵领首府",
+        "line": 874,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "has_holding_type",
+            "v": "temple_citadel_holding",
+            "line": 875,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 877,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 876,
+            "op": "="
+          },
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 879,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产类型为寺庙城塞；地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；是伯爵领首府",
+        "line": 882,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_holding_type",
+            "v": "temple_citadel_holding",
+            "line": 883,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 885,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 884,
+            "op": "="
+          },
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 887,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 890,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "patrician_district": {
+    "name": "贵族区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 906,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 941,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（是伯爵领首府；地产是城市））",
+        "line": 943,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "metropolitan_type_district_trigger",
+            "v": "yes",
+            "line": 944,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 39,
+            "trigger": "metropolitan_type_district_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 947,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 949,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "entertainment_district": {
+    "name": "娱乐区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 969,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1048,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（是伯爵领首府；地产是城市））",
+        "line": 1050,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "metropolitan_type_district_trigger",
+            "v": "yes",
+            "line": 1051,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 39,
+            "trigger": "metropolitan_type_district_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "urban_housing_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区",
+        "line": 1054,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1056,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "urban_housing_district": {
+    "name": "住宅区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1072,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1155,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（至少满足一项（是伯爵领首府；地产是城市））",
+        "line": 1157,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "metropolitan_type_district_trigger",
+            "v": "yes",
+            "line": 1158,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 39,
+            "trigger": "metropolitan_type_district_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1161,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "manor_houses_district": {
+    "name": "庄园宅邸区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1176,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1227,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：庄园制度）",
+        "line": 1229,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_rural_early_medieval_trigger",
+            "v": "yes",
+            "line": 1230,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 646,
+            "trigger": "building_rural_early_medieval_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "villages_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有村庄区",
+        "line": 1233,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "villages_district": {
+    "name": "村庄区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1248,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1305,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tribal_economy_prestige_district": {
+    "name": "宴会大厅区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1337,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1396,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：部落制、村社制）",
+        "line": 1398,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_tribal",
+                "line": 1400,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1399,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：部落制、村社制）",
+        "line": 1404,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_tribal",
+                "line": 1406,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1405,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      }
+    ]
+  },
+  "tribal_military_district": {
+    "name": "战争营地区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1425,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1441,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：部落制、村社制）",
+        "line": 1443,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_tribal",
+                "line": 1445,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1444,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：部落制）",
+        "line": 1449,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_tribal_excluding_wanua",
+                "line": 1451,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1450,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 312,
+            "trigger": "tribal_government:government_is_tribal_excluding_wanua"
+          }
+        ]
+      }
+    ]
+  },
+  "tribal_wanua_district": {
+    "name": "万蒂兰区",
+    "path": "common/districts/regular_districts.txt",
+    "line": 1469,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1477,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：村社制）",
+        "line": 1479,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_wanua",
+                "line": 1481,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1480,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：村社制）",
+        "line": 1485,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_wanua",
+                "line": 1487,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1486,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 409,
+            "trigger": "wanua_government:government_is_wanua"
+          }
+        ]
+      }
+    ]
+  },
+  "forestry_district": {
+    "name": "林业区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 12,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 37,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为木料",
+        "line": 39,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_wood",
+                "line": 40,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 40,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "grain_district": {
+    "name": "小麦种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 96,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 105,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麦",
+        "line": 110,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_grain",
+                "line": 111,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wool_district": {
+    "name": "绵羊养殖区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 176,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 185,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为羊毛",
+        "line": 187,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_wool",
+                "line": 188,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 188,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cattle_district": {
+    "name": "牲畜养殖区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 251,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 260,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为牛",
+        "line": 262,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_cattle",
+                "line": 263,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 263,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "cotton_district": {
+    "name": "棉花种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 322,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 331,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为棉花",
+        "line": 333,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_cotton",
+                "line": 334,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 334,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "stone_district": {
+    "name": "采石区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 394,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 403,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为石料",
+        "line": 405,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_stone",
+                "line": 406,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 406,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fish_district": {
+    "name": "渔业区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 464,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 481,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为鱼",
+        "line": 483,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_fish",
+                "line": 484,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 484,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "wine_district": {
+    "name": "葡萄种植区",
+    "path": "common/districts/resource_districts.txt",
+    "line": 543,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 552,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）；该地块所属伯爵领：本地具备商品生产潜力为葡萄酒",
+        "line": 554,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 555,
+                    "op": "="
+                  }
+                ],
+                "k": "rite",
+                "v": "{",
+                "line": 555,
+                "op": "="
+              }
+            ],
+            "k": "NOT",
+            "v": "{",
+            "line": 555,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_wine",
+                "line": 556,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 556,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
+            "line": 339,
+            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
+          }
+        ]
+      }
+    ]
+  },
+  "oil_district": {
+    "name": "橄榄种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 613,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 622,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为橄榄油",
+        "line": 624,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_oil",
+                "line": 625,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 625,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "rice_district": {
+    "name": "水稻种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 681,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 690,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为稻",
+        "line": 695,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_rice",
+                "line": 696,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 696,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "millet_district": {
+    "name": "粟米种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 762,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 771,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为粟",
+        "line": 776,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_millet",
+                "line": 777,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 777,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_district": {
+    "name": "矿业区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 839,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 848,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所在伯爵领具备铁、铜、金、银、宝石、明矾、玉的任一种潜力，或该伯爵领既具备盐的潜力，且领内任一地块有标记为特建盐矿的建筑，才通过此候选资格。",
+        "line": 850,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 852,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 852,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 853,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 853,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 854,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 854,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 855,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 855,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 856,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 856,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_alum",
+                    "line": 857,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 857,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 858,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 858,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_salt",
+                    "line": 860,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_building_with_flag",
+                        "v": "special_mine_salt",
+                        "line": 861,
+                        "op": "="
+                      }
+                    ],
+                    "k": "any_county_province",
+                    "v": "{",
+                    "line": 861,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 859,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 851,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "salt_district": {
+    "name": "盐业区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 933,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 970,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所在伯爵领必须具备盐的潜力，且该伯爵领内任何地块都不能已有标记为特建盐矿的建筑。",
+        "line": 972,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_salt",
+                "line": 974,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "has_building_with_flag",
+                        "v": "special_mine_salt",
+                        "line": 975,
+                        "op": "="
+                      }
+                    ],
+                    "k": "any_county_province",
+                    "v": "{",
+                    "line": 975,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 975,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 973,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "amber_district": {
+    "name": "琥珀采集区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1029,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1038,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为琥珀",
+        "line": 1040,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_amber",
+                "line": 1041,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1041,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "silk_district": {
+    "name": "桑蚕养殖区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1096,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1105,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为丝绸",
+        "line": 1107,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_silk",
+                "line": 1108,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1108,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "furs_district": {
+    "name": "毛皮加工区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1165,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1174,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为毛皮",
+        "line": 1176,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_furs",
+                "line": 1177,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1177,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "spices_district": {
+    "name": "香料种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1237,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1246,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为香料",
+        "line": 1248,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_spices",
+                "line": 1249,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1249,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "tea_district": {
+    "name": "茶叶种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1305,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1314,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为茶叶",
+        "line": 1316,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_tea",
+                "line": 1317,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1317,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "dyes_district": {
+    "name": "染料加工区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1372,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1381,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为染料",
+        "line": 1383,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_dyes",
+                "line": 1384,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1384,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "ivory_district": {
+    "name": "象牙狩猎区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1439,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1448,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为象牙",
+        "line": 1450,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_ivory",
+                "line": 1451,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1451,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "sugar_district": {
+    "name": "糖料种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1505,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1514,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为糖",
+        "line": 1516,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_sugar",
+                "line": 1517,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1517,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "incense_district": {
+    "name": "熏香采集区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1574,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1583,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为熏香",
+        "line": 1585,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_incense",
+                "line": 1586,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1586,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "medicaments_district": {
+    "name": "药材采集区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1641,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1689,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为药物",
+        "line": 1691,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_medicaments",
+                "line": 1692,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1692,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "ceramics_district": {
+    "name": "陶瓷制造区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1748,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1785,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为陶瓷",
+        "line": 1787,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_ceramics",
+                "line": 1788,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1788,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "hemp_district": {
+    "name": "线麻种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1845,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1854,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为麻",
+        "line": 1856,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_hemp",
+                "line": 1857,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1857,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "flax_district": {
+    "name": "亚麻种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1913,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1922,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为亚麻",
+        "line": 1924,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_flax",
+                "line": 1925,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 1925,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "honey_district": {
+    "name": "养蜂区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 1984,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2004,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为蜂蜜",
+        "line": 2006,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_honey",
+                "line": 2007,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 2007,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "fruit_district": {
+    "name": "水果种植区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 2062,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2079,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为水果",
+        "line": 2081,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_fruit",
+                "line": 2082,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 2082,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "horses_district": {
+    "name": "马匹养殖区划",
+    "path": "common/districts/resource_districts.txt",
+    "line": 2143,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2152,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：本地具备商品生产潜力为马",
+        "line": 2154,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_potential_for_trade_good",
+                "v": "trade_good_type:trade_good_horses",
+                "line": 2155,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 2155,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "holy_site_cathedral_01_district": {
+    "name": "大宗座圣殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 1,
+    "conditions": []
+  },
+  "holy_site_mosque_01_district": {
+    "name": "大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 28,
+    "conditions": []
+  },
+  "holy_site_fire_temple_01_district": {
+    "name": "大祆祠",
+    "path": "common/districts/special_districts.txt",
+    "line": 39,
+    "conditions": []
+  },
+  "holy_site_pagan_grand_temple_01_district": {
+    "name": "大神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 50,
+    "conditions": []
+  },
+  "holy_site_indian_grand_temple_01_district": {
+    "name": "大神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 61,
+    "conditions": []
+  },
+  "holy_site_buddhist_grand_temple_01_district": {
+    "name": "大寺庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 72,
+    "conditions": []
+  },
+  "holy_site_japanese_temple_01_district": {
+    "name": "大社",
+    "path": "common/districts/special_districts.txt",
+    "line": 83,
+    "conditions": []
+  },
+  "holy_site_chinese_temple_01_district": {
+    "name": "大寺庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 94,
+    "conditions": []
+  },
+  "holy_site_se_asia_pagan_temple_01_district": {
+    "name": "大神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 105,
+    "conditions": []
+  },
+  "holy_site_other_grand_temple_01_district": {
+    "name": "大神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 116,
+    "conditions": []
+  },
+  "holy_site_mahabodhi_temple_01_district": {
+    "name": "摩诃菩提寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 127,
+    "conditions": []
+  },
+  "holy_site_imam_ali_mosque_01_district": {
+    "name": "伊玛目阿里清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 138,
+    "conditions": []
+  },
+  "holy_site_great_mosque_of_mecca_01_district": {
+    "name": "麦加大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 149,
+    "conditions": []
+  },
+  "holy_site_great_mosque_of_cordoba_01_district": {
+    "name": "科尔多瓦大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 160,
+    "conditions": []
+  },
+  "holy_site_great_mosque_of_djenne_01_district": {
+    "name": "杰内大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 171,
+    "conditions": []
+  },
+  "holy_site_great_mosque_of_samarra_01_district": {
+    "name": "萨迈拉大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 182,
+    "conditions": []
+  },
+  "holy_site_cologne_cathedral_01_district": {
+    "name": "科隆大教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 193,
+    "conditions": []
+  },
+  "holy_site_canterbury_cathedral_01_district": {
+    "name": "坎特伯雷主教座堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 204,
+    "conditions": []
+  },
+  "holy_site_prophetic_mosque_01_district": {
+    "name": "先知清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 215,
+    "conditions": []
+  },
+  "doges_palace_01_district": {
+    "name": "总督宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 226,
+    "conditions": []
+  },
+  "walls_of_genoa_01_district": {
+    "name": "热那亚城墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 237,
+    "conditions": []
+  },
+  "visby_ringmur_01_district": {
+    "name": "维斯比城墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 248,
+    "conditions": []
+  },
+  "walls_of_benin_01_district": {
+    "name": "贝宁墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 259,
+    "conditions": []
+  },
+  "the_colosseum_01_district": {
+    "name": "罗马圆形大剧场",
+    "path": "common/districts/special_districts.txt",
+    "line": 270,
+    "conditions": []
+  },
+  "iron_pillar_of_delhi_01_district": {
+    "name": "德里铁柱",
+    "path": "common/districts/special_districts.txt",
+    "line": 281,
+    "conditions": []
+  },
+  "iron_pillar_of_dhar_01_district": {
+    "name": "达罗铁柱",
+    "path": "common/districts/special_districts.txt",
+    "line": 292,
+    "conditions": []
+  },
+  "the_pyramids_01_district": {
+    "name": "金字塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 303,
+    "conditions": []
+  },
+  "stonehenge_01_district": {
+    "name": "巨石阵",
+    "path": "common/districts/special_districts.txt",
+    "line": 314,
+    "conditions": []
+  },
+  "offas_dyke_01_district": {
+    "name": "奥法堤",
+    "path": "common/districts/special_districts.txt",
+    "line": 325,
+    "conditions": []
+  },
+  "hadrians_wall_01_district": {
+    "name": "哈德良长城",
+    "path": "common/districts/special_districts.txt",
+    "line": 336,
+    "conditions": []
+  },
+  "petra_01_district": {
+    "name": "佩特拉",
+    "path": "common/districts/special_districts.txt",
+    "line": 347,
+    "conditions": []
+  },
+  "buddhas_of_bamian_01_district": {
+    "name": "梵衍那大佛",
+    "path": "common/districts/special_districts.txt",
+    "line": 358,
+    "conditions": []
+  },
+  "alhambra_01_district": {
+    "name": "阿尔罕布拉",
+    "path": "common/districts/special_districts.txt",
+    "line": 369,
+    "conditions": []
+  },
+  "citadel_of_aleppo_01_district": {
+    "name": "阿勒颇城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 380,
+    "conditions": []
+  },
+  "house_of_wisdom_01_district": {
+    "name": "智慧宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 391,
+    "conditions": []
+  },
+  "the_tower_of_london_01_district": {
+    "name": "伦敦塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 402,
+    "conditions": []
+  },
+  "london_bridge_01_district": {
+    "name": "伦敦桥",
+    "path": "common/districts/special_districts.txt",
+    "line": 413,
+    "conditions": []
+  },
+  "notre_dame_01_district": {
+    "name": "巴黎圣母院",
+    "path": "common/districts/special_districts.txt",
+    "line": 424,
+    "conditions": []
+  },
+  "brihadeeswarar_temple_01_district": {
+    "name": "苾利诃地湿伐罗神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 435,
+    "conditions": []
+  },
+  "shwedagon_pagoda_01_district": {
+    "name": "瑞德宫大金塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 446,
+    "conditions": []
+  },
+  "ananda_temple_01_district": {
+    "name": "阿难陀寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 457,
+    "conditions": []
+  },
+  "the_friday_mosque_01_district": {
+    "name": "星期五清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 468,
+    "conditions": []
+  },
+  "khajuraho_01_district": {
+    "name": "神庙之城",
+    "path": "common/districts/special_districts.txt",
+    "line": 479,
+    "conditions": []
+  },
+  "palace_of_aachen_01_district": {
+    "name": "亚琛宫殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 490,
+    "conditions": []
+  },
+  "hagia_sophia_01_district": {
+    "name": "圣索菲亚大教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 501,
+    "conditions": []
+  },
+  "dome_of_the_rock_01_district": {
+    "name": "耶路撒冷圣殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 512,
+    "conditions": []
+  },
+  "hall_of_heroes_01_district": {
+    "name": "英雄殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 523,
+    "conditions": []
+  },
+  "generic_university_district": {
+    "name": "大学",
+    "path": "common/districts/special_districts.txt",
+    "line": 534,
+    "conditions": []
+  },
+  "al_azhar_university_district": {
+    "name": "爱资哈尔大学",
+    "path": "common/districts/special_districts.txt",
+    "line": 573,
+    "conditions": []
+  },
+  "sankore_university_district": {
+    "name": "桑科雷大学",
+    "path": "common/districts/special_districts.txt",
+    "line": 584,
+    "conditions": []
+  },
+  "siena_university_district": {
+    "name": "锡耶纳大学",
+    "path": "common/districts/special_districts.txt",
+    "line": 595,
+    "conditions": []
+  },
+  "nalanda_university_district": {
+    "name": "那烂陀大学",
+    "path": "common/districts/special_districts.txt",
+    "line": 606,
+    "conditions": []
+  },
+  "special_sicilian_parliament_01_district": {
+    "name": "议会宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 617,
+    "conditions": []
+  },
+  "special_greenhouse_01_district": {
+    "name": "玻璃建筑物",
+    "path": "common/districts/special_districts.txt",
+    "line": 628,
+    "conditions": []
+  },
+  "hotin_fort_01_district": {
+    "name": "霍京工事",
+    "path": "common/districts/special_districts.txt",
+    "line": 639,
+    "conditions": []
+  },
+  "golden_gate_of_kiev_01_district": {
+    "name": "基辅金门",
+    "path": "common/districts/special_districts.txt",
+    "line": 650,
+    "conditions": []
+  },
+  "heddal_stave_church_01_district": {
+    "name": "海达尔木板教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 661,
+    "conditions": []
+  },
+  "temple_of_uppsala_01_district": {
+    "name": "乌普萨拉神庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 672,
+    "conditions": []
+  },
+  "lund_cathedral_01_district": {
+    "name": "隆德大教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 683,
+    "conditions": []
+  },
+  "danevirke_01_district": {
+    "name": "丹麦边墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 694,
+    "conditions": []
+  },
+  "roman_wall_of_lugo_01_district": {
+    "name": "卢戈的罗马城墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 705,
+    "conditions": []
+  },
+  "rock_of_gibraltar_01_district": {
+    "name": "直布罗陀巨岩",
+    "path": "common/districts/special_districts.txt",
+    "line": 716,
+    "conditions": []
+  },
+  "aljaferia_palace_01_district": {
+    "name": "阿尔哈费里亚",
+    "path": "common/districts/special_districts.txt",
+    "line": 727,
+    "conditions": []
+  },
+  "tower_of_hercules_01_district": {
+    "name": "布里甘提乌姆灯塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 738,
+    "conditions": []
+  },
+  "city_wall_of_toledo_01_district": {
+    "name": "托莱多城墙",
+    "path": "common/districts/special_districts.txt",
+    "line": 749,
+    "conditions": []
+  },
+  "alcazar_of_segovia_01_district": {
+    "name": "塞哥维亚城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 760,
+    "conditions": []
+  },
+  "holy_site_basilica_santiago_01_district": {
+    "name": "圣地亚哥‑德孔波斯特拉主教座堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 771,
+    "conditions": []
+  },
+  "imam_reza_shrine_01_district": {
+    "name": "伊玛目里达圣陵",
+    "path": "common/districts/special_districts.txt",
+    "line": 782,
+    "conditions": []
+  },
+  "soltaniyeh_01_district": {
+    "name": "苏丹尼耶拱北",
+    "path": "common/districts/special_districts.txt",
+    "line": 793,
+    "conditions": []
+  },
+  "palace_of_ctesiphon_01_district": {
+    "name": "泰西封王宫遗迹",
+    "path": "common/districts/special_districts.txt",
+    "line": 804,
+    "conditions": []
+  },
+  "falak_ol_aflak_citadel_01_district": {
+    "name": "诸天之天城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 815,
+    "conditions": []
+  },
+  "minarets_and_remains_of_jam_01_district": {
+    "name": "贾姆宣礼塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 826,
+    "conditions": []
+  },
+  "great_wall_of_gorgan_01_district": {
+    "name": "戈尔甘长城",
+    "path": "common/districts/special_districts.txt",
+    "line": 837,
+    "conditions": []
+  },
+  "maharloo_lake_01_district": {
+    "name": "马哈尔卢湖",
+    "path": "common/districts/special_districts.txt",
+    "line": 848,
+    "conditions": []
+  },
+  "rainbow_mountains_01_district": {
+    "name": "彩虹山脉",
+    "path": "common/districts/special_districts.txt",
+    "line": 859,
+    "conditions": []
+  },
+  "mount_damavand_01_district": {
+    "name": "达马万德山",
+    "path": "common/districts/special_districts.txt",
+    "line": 870,
+    "conditions": []
+  },
+  "tomb_of_cyrus_01_district": {
+    "name": "拔示巴之墓",
+    "path": "common/districts/special_districts.txt",
+    "line": 881,
+    "conditions": []
+  },
+  "ark_of_bukhara_01_district": {
+    "name": "布哈拉城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 892,
+    "conditions": []
+  },
+  "shah_i_zinda_01_district": {
+    "name": "沙阿津达",
+    "path": "common/districts/special_districts.txt",
+    "line": 903,
+    "conditions": []
+  },
+  "alamut_castle_01_district": {
+    "name": "阿拉穆特城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 914,
+    "conditions": []
+  },
+  "assassin_castle_01_district": {
+    "name": "阿萨辛城堡 IV",
+    "path": "common/districts/special_districts.txt",
+    "line": 925,
+    "conditions": []
+  },
+  "event_tower_of_silence_01_district": {
+    "name": "寂静之塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 936,
+    "conditions": []
+  },
+  "church_of_the_theotokos_district": {
+    "name": "诞神女教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 947,
+    "conditions": []
+  },
+  "hagios_demetrios_district": {
+    "name": "圣迪弥特里教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 958,
+    "conditions": []
+  },
+  "kassiopi_castle_district": {
+    "name": "卡西奥皮城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 969,
+    "conditions": []
+  },
+  "saint_lazarus_district": {
+    "name": "圣拉匝若教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 980,
+    "conditions": []
+  },
+  "sumela_monastery_01_district": {
+    "name": "苏梅拉修道院",
+    "path": "common/districts/special_districts.txt",
+    "line": 991,
+    "conditions": []
+  },
+  "patras_castle_district": {
+    "name": "帕特雷城堡",
+    "path": "common/districts/special_districts.txt",
+    "line": 1002,
+    "conditions": []
+  },
+  "maiden_tower_district": {
+    "name": "少女塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1013,
+    "conditions": []
+  },
+  "despot_palace_district": {
+    "name": "专制君主宫殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 1024,
+    "conditions": []
+  },
+  "meteora_01_district": {
+    "name": "迈泰奥拉",
+    "path": "common/districts/special_districts.txt",
+    "line": 1035,
+    "conditions": []
+  },
+  "mount_athos_01_district": {
+    "name": "阿索斯山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1046,
+    "conditions": []
+  },
+  "apollinare_nuovo_district": {
+    "name": "新圣亚坡理纳圣殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 1057,
+    "conditions": []
+  },
+  "saint_catherine_district": {
+    "name": "圣埃卡特里纳修道院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1068,
+    "conditions": []
+  },
+  "jvari_monastery_district": {
+    "name": "十字圣架修道院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1079,
+    "conditions": []
+  },
+  "etchmiadzin_cathedral_district": {
+    "name": "瓦加尔沙帕特主教座堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 1090,
+    "conditions": []
+  },
+  "cattolica_stilo_district": {
+    "name": "斯蒂洛教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 1101,
+    "conditions": []
+  },
+  "hosios_loukas_district": {
+    "name": "成德者路喀修道院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1112,
+    "conditions": []
+  },
+  "sofia_ohrid_district": {
+    "name": "圣索菲亚教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 1123,
+    "conditions": []
+  },
+  "fairy_chimneys_district": {
+    "name": "穴居聚落",
+    "path": "common/districts/special_districts.txt",
+    "line": 1134,
+    "conditions": []
+  },
+  "cilician_gates_district": {
+    "name": "奇里乞亚门",
+    "path": "common/districts/special_districts.txt",
+    "line": 1145,
+    "conditions": []
+  },
+  "pleasure_dome_district": {
+    "name": "大安阁",
+    "path": "common/districts/special_districts.txt",
+    "line": 1156,
+    "conditions": []
+  },
+  "burkhan_khaldun_01_district": {
+    "name": "不儿罕合勒敦山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1167,
+    "conditions": []
+  },
+  "swahili_port_pemba_district": {
+    "name": "奔巴贸易港群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1178,
+    "conditions": []
+  },
+  "swahili_port_zanzibar_district": {
+    "name": "层拔贸易港群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1189,
+    "conditions": []
+  },
+  "swahili_port_mombasa_district": {
+    "name": "慢八撒港",
+    "path": "common/districts/special_districts.txt",
+    "line": 1200,
+    "conditions": []
+  },
+  "swahili_port_pate_district": {
+    "name": "帕泰岛贸易港群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1211,
+    "conditions": []
+  },
+  "swahili_port_lamu_district": {
+    "name": "拉穆贸易港群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1222,
+    "conditions": []
+  },
+  "wulingyuan_01_district": {
+    "name": "武陵源",
+    "path": "common/districts/special_districts.txt",
+    "line": 1233,
+    "conditions": []
+  },
+  "leshan_giant_buddha_01_district": {
+    "name": "乐山大佛",
+    "path": "common/districts/special_districts.txt",
+    "line": 1244,
+    "conditions": []
+  },
+  "yungang_grottoes_01_district": {
+    "name": "云冈石窟",
+    "path": "common/districts/special_districts.txt",
+    "line": 1255,
+    "conditions": []
+  },
+  "wudang_mountain_temples_01_district": {
+    "name": "武当山道观",
+    "path": "common/districts/special_districts.txt",
+    "line": 1266,
+    "conditions": []
+  },
+  "shaolin_monastery_01_district": {
+    "name": "少林寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1277,
+    "conditions": []
+  },
+  "lingyin_temple_01_district": {
+    "name": "灵隐寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1288,
+    "conditions": []
+  },
+  "giant_wild_goose_pagoda_01_district": {
+    "name": "大雁塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1299,
+    "conditions": []
+  },
+  "kaifeng_palace_01_district": {
+    "name": "开封皇城",
+    "path": "common/districts/special_districts.txt",
+    "line": 1310,
+    "conditions": []
+  },
+  "qianling_mausoleum_01_district": {
+    "name": "乾陵",
+    "path": "common/districts/special_districts.txt",
+    "line": 1321,
+    "conditions": []
+  },
+  "quanzhou_seaport_01_district": {
+    "name": "泉州港",
+    "path": "common/districts/special_districts.txt",
+    "line": 1332,
+    "conditions": []
+  },
+  "angkor_wat_01_district": {
+    "name": "吴哥窟",
+    "path": "common/districts/special_districts.txt",
+    "line": 1343,
+    "conditions": []
+  },
+  "citadel_thang_long_01_district": {
+    "name": "升龙城",
+    "path": "common/districts/special_districts.txt",
+    "line": 1354,
+    "conditions": []
+  },
+  "po_klong_garai_01_district": {
+    "name": "波克朗加莱塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1365,
+    "conditions": []
+  },
+  "krakatoa_01_district": {
+    "name": "喀拉喀托火山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1376,
+    "conditions": []
+  },
+  "borobudur_01_district": {
+    "name": "婆罗浮屠",
+    "path": "common/districts/special_districts.txt",
+    "line": 1387,
+    "conditions": []
+  },
+  "hoshi_ryokan_01_district": {
+    "name": "法师旅馆",
+    "path": "common/districts/special_districts.txt",
+    "line": 1398,
+    "conditions": []
+  },
+  "herat_bazaar_01_district": {
+    "name": "赫拉特市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1409,
+    "conditions": []
+  },
+  "tabriz_bazaar_01_district": {
+    "name": "大不里士市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1420,
+    "conditions": []
+  },
+  "lhasa_market_01_district": {
+    "name": "逻些市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1431,
+    "conditions": []
+  },
+  "gurganj_bazaar_01_district": {
+    "name": "玉龙杰赤市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1442,
+    "conditions": []
+  },
+  "changan_market_01_district": {
+    "name": "长安市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1453,
+    "conditions": []
+  },
+  "lahur_bazaar_01_district": {
+    "name": "拉合尔市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1464,
+    "conditions": []
+  },
+  "hamadan_bazaar_01_district": {
+    "name": "哈马丹市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1475,
+    "conditions": []
+  },
+  "dunhuang_market_01_district": {
+    "name": "敦煌市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1486,
+    "conditions": []
+  },
+  "sunday_bazaar_01_district": {
+    "name": "可失合儿周日市集",
+    "path": "common/districts/special_districts.txt",
+    "line": 1497,
+    "conditions": []
+  },
+  "mount_fuji_01_district": {
+    "name": "富士山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1508,
+    "conditions": []
+  },
+  "itsukushima_jinja_01_district": {
+    "name": "严岛神社",
+    "path": "common/districts/special_districts.txt",
+    "line": 1519,
+    "conditions": []
+  },
+  "heian_palace_01_district": {
+    "name": "平安宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 1530,
+    "conditions": []
+  },
+  "ise_jingu_01_district": {
+    "name": "伊势神宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 1541,
+    "conditions": []
+  },
+  "kofuku_ji_01_district": {
+    "name": "兴福寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1552,
+    "conditions": []
+  },
+  "enryaku_ji_01_district": {
+    "name": "延历寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1563,
+    "conditions": []
+  },
+  "dazaifu_01_district": {
+    "name": "太宰府政厅",
+    "path": "common/districts/special_districts.txt",
+    "line": 1574,
+    "conditions": []
+  },
+  "chinjufu_01_district": {
+    "name": "镇守府政区",
+    "path": "common/districts/special_districts.txt",
+    "line": 1585,
+    "conditions": []
+  },
+  "hakata_port_01_district": {
+    "name": "博多港",
+    "path": "common/districts/special_districts.txt",
+    "line": 1596,
+    "conditions": []
+  },
+  "hwangnyongsa_01_district": {
+    "name": "皇龙寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1607,
+    "conditions": []
+  },
+  "byeokran_port_01_district": {
+    "name": "碧澜渡",
+    "path": "common/districts/special_districts.txt",
+    "line": 1618,
+    "conditions": []
+  },
+  "mount_baekdu_01_district": {
+    "name": "白头山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1629,
+    "conditions": []
+  },
+  "dau_temple_01_district": {
+    "name": "桑寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1640,
+    "conditions": []
+  },
+  "liuhe_pagoda_01_district": {
+    "name": "六和塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1651,
+    "conditions": []
+  },
+  "muaro_jambi_01_district": {
+    "name": "穆阿罗占卑建筑群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1662,
+    "conditions": []
+  },
+  "hanging_temple_01_district": {
+    "name": "悬空寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1673,
+    "conditions": []
+  },
+  "pagoda_of_fogong_temple_01_district": {
+    "name": "佛宫寺释迦塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1684,
+    "conditions": []
+  },
+  "plain_of_jars_01_district": {
+    "name": "石缸平原",
+    "path": "common/districts/special_districts.txt",
+    "line": 1695,
+    "conditions": []
+  },
+  "dieng_plateau_01_district": {
+    "name": "迪延高原",
+    "path": "common/districts/special_districts.txt",
+    "line": 1706,
+    "conditions": []
+  },
+  "mount_apo_01_district": {
+    "name": "阿波山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1717,
+    "conditions": []
+  },
+  "besakih_temple_01_district": {
+    "name": "布撒基寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1728,
+    "conditions": []
+  },
+  "gongsanseong_fortress_01_district": {
+    "name": "公山城",
+    "path": "common/districts/special_districts.txt",
+    "line": 1739,
+    "conditions": []
+  },
+  "white_deer_grotto_academy_01_district": {
+    "name": "白鹿洞书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1750,
+    "conditions": []
+  },
+  "shigu_academy_01_district": {
+    "name": "石鼓书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1761,
+    "conditions": []
+  },
+  "culai_academy_01_district": {
+    "name": "徂徕书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1772,
+    "conditions": []
+  },
+  "lize_academy_01_district": {
+    "name": "丽泽书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1783,
+    "conditions": []
+  },
+  "maoshan_academy_01_district": {
+    "name": "茅山书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1794,
+    "conditions": []
+  },
+  "tiantai_monasteries_01_district": {
+    "name": "天台宗寺院",
+    "path": "common/districts/special_districts.txt",
+    "line": 1805,
+    "conditions": []
+  },
+  "jizu_shan_temples_01_district": {
+    "name": "鸡足山寺庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 1816,
+    "conditions": []
+  },
+  "nanhua_temple_01_district": {
+    "name": "南华寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1827,
+    "conditions": []
+  },
+  "mozu_tombs_district": {
+    "name": "百舌鸟古坟群",
+    "path": "common/districts/special_districts.txt",
+    "line": 1838,
+    "conditions": []
+  },
+  "holy_site_st_peters_basilica_01_district": {
+    "name": "圣伯多禄大殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 1849,
+    "conditions": []
+  },
+  "boudhanath_01_district": {
+    "name": "觉主塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1860,
+    "conditions": []
+  },
+  "qutb_minar_01_district": {
+    "name": "德里铁柱",
+    "path": "common/districts/special_districts.txt",
+    "line": 1871,
+    "conditions": []
+  },
+  "sanchi_stupa_01_district": {
+    "name": "散脂大佛塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1882,
+    "conditions": []
+  },
+  "yazd_mosque_01_district": {
+    "name": "亚兹德大清真寺",
+    "path": "common/districts/special_districts.txt",
+    "line": 1893,
+    "conditions": []
+  },
+  "mont_st_michel_01_district": {
+    "name": "圣米歇尔山",
+    "path": "common/districts/special_districts.txt",
+    "line": 1904,
+    "conditions": []
+  },
+  "goguryeo_tomb_01_district": {
+    "name": "高句丽王陵",
+    "path": "common/districts/special_districts.txt",
+    "line": 1915,
+    "conditions": []
+  },
+  "buddha_kamakura_01_district": {
+    "name": "镰仓大佛",
+    "path": "common/districts/special_districts.txt",
+    "line": 1926,
+    "conditions": []
+  },
+  "pyramid_lingapura_01_district": {
+    "name": "陵伽补罗金字塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1937,
+    "conditions": []
+  },
+  "maijishan_grottoes_01_district": {
+    "name": "麦积山石窟",
+    "path": "common/districts/special_districts.txt",
+    "line": 1948,
+    "conditions": []
+  },
+  "three_pagodas_dali_01_district": {
+    "name": "大理三塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 1959,
+    "conditions": []
+  },
+  "iron_lion_cangzhou_01_district": {
+    "name": "沧州铁狮子",
+    "path": "common/districts/special_districts.txt",
+    "line": 1970,
+    "conditions": []
+  },
+  "dengfeng_observatory_01_district": {
+    "name": "告成天文台",
+    "path": "common/districts/special_districts.txt",
+    "line": 1981,
+    "conditions": []
+  },
+  "muara_takus_01_district": {
+    "name": "麻拉塔库斯禅邸",
+    "path": "common/districts/special_districts.txt",
+    "line": 1992,
+    "conditions": []
+  },
+  "stone_pagoda_01_district": {
+    "name": "弥勒寺石塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 2003,
+    "conditions": []
+  },
+  "thuriang_kilns_01_district": {
+    "name": "图良窑",
+    "path": "common/districts/special_districts.txt",
+    "line": 2014,
+    "conditions": []
+  },
+  "yuelu_academy_01_district": {
+    "name": "岳麓书院",
+    "path": "common/districts/special_districts.txt",
+    "line": 2025,
+    "conditions": []
+  },
+  "chocolate_hills_01_district": {
+    "name": "枯叶山坡",
+    "path": "common/districts/special_districts.txt",
+    "line": 2036,
+    "conditions": []
+  },
+  "fanfang_guangzhou_01_district": {
+    "name": "广州蕃坊",
+    "path": "common/districts/special_districts.txt",
+    "line": 2047,
+    "conditions": []
+  },
+  "wilwatikta_palace_01_district": {
+    "name": "苦枳宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 2058,
+    "conditions": []
+  },
+  "ha_long_bay_01_district": {
+    "name": "下龙湾",
+    "path": "common/districts/special_districts.txt",
+    "line": 2069,
+    "conditions": []
+  },
+  "my_son_sanctuary_01_district": {
+    "name": "美山圣地",
+    "path": "common/districts/special_districts.txt",
+    "line": 2080,
+    "conditions": []
+  },
+  "gunung_api_01_district": {
+    "name": "阿比山",
+    "path": "common/districts/special_districts.txt",
+    "line": 2091,
+    "conditions": []
+  },
+  "suwalesi_megaliths_01_district": {
+    "name": "苏拉威西巨石",
+    "path": "common/districts/special_districts.txt",
+    "line": 2102,
+    "conditions": []
+  },
+  "izumo_taisha_01_district": {
+    "name": "杵筑大社",
+    "path": "common/districts/special_districts.txt",
+    "line": 2113,
+    "conditions": []
+  },
+  "confucius_temple_01_district": {
+    "name": "孔庙",
+    "path": "common/districts/special_districts.txt",
+    "line": 2124,
+    "conditions": []
+  },
+  "citadel_linan_01_district": {
+    "name": "临安皇城",
+    "path": "common/districts/special_districts.txt",
+    "line": 2135,
+    "conditions": []
+  },
+  "temples_angkor_01_district": {
+    "name": "吴哥窟",
+    "path": "common/districts/special_districts.txt",
+    "line": 2146,
+    "conditions": []
+  },
+  "tower_of_pisa_district": {
+    "name": "比萨塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 2157,
+    "conditions": []
+  },
+  "tower_of_pisa_leaning_district": {
+    "name": "比萨斜塔",
+    "path": "common/districts/special_districts.txt",
+    "line": 2168,
+    "conditions": []
+  },
+  "pam_abbey_of_st_gall_01_district": {
+    "name": "圣加仑修道院",
+    "path": "common/districts/special_districts.txt",
+    "line": 2180,
+    "conditions": []
+  },
+  "pam_palais_de_papes_01_district": {
+    "name": "教宗宫",
+    "path": "common/districts/special_districts.txt",
+    "line": 2191,
+    "conditions": []
+  },
+  "pam_lateran_basilica_01_district": {
+    "name": "拉特朗圣若望大殿",
+    "path": "common/districts/special_districts.txt",
+    "line": 2202,
+    "conditions": []
+  },
+  "pam_reims_cathedral_01_district": {
+    "name": "兰斯大教堂",
+    "path": "common/districts/special_districts.txt",
+    "line": 2213,
+    "conditions": []
+  },
+  "generic_copper_mines_01_district": {
+    "name": "铜矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 1,
+    "conditions": []
+  },
+  "generic_silver_mines_01_district": {
+    "name": "银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 12,
+    "conditions": []
+  },
+  "generic_gold_mines_01_district": {
+    "name": "金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 23,
+    "conditions": []
+  },
+  "rammelsberg_mines_01_district": {
+    "name": "拉默尔斯贝格银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 34,
+    "conditions": []
+  },
+  "kutna_hora_mines_01_district": {
+    "name": "库特纳霍拉银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 45,
+    "conditions": []
+  },
+  "baofeng_mines_01_district": {
+    "name": "宝丰银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 56,
+    "conditions": []
+  },
+  "kremnica_mines_01_district": {
+    "name": "克雷姆尼察金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 67,
+    "conditions": []
+  },
+  "zijinshan_mines_01_district": {
+    "name": "紫金山矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 78,
+    "conditions": []
+  },
+  "jiaodong_mines_01_district": {
+    "name": "胶东矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 89,
+    "conditions": []
+  },
+  "falun_mines_01_district": {
+    "name": "法伦铜矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 100,
+    "conditions": []
+  },
+  "schwaz_mines_01_district": {
+    "name": "施瓦茨银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 111,
+    "conditions": []
+  },
+  "liangzhe_mines_01_district": {
+    "name": "两浙矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 122,
+    "conditions": []
+  },
+  "argentiera_mines_01_district": {
+    "name": "阿真蒂耶拉银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 133,
+    "conditions": []
+  },
+  "kollur_mines_01_district": {
+    "name": "拘露卢钻石矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 144,
+    "conditions": []
+  },
+  "siderokausia_mines_01_district": {
+    "name": "锡季罗卡夫西亚矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 155,
+    "conditions": []
+  },
+  "mali_mines_01_district": {
+    "name": "马里金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 166,
+    "conditions": []
+  },
+  "konasamudram_mines_01_district": {
+    "name": "拘拿三慕达罗铁矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 177,
+    "conditions": []
+  },
+  "dean_mines_01_district": {
+    "name": "迪恩森林铁矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 188,
+    "conditions": []
+  },
+  "phnom_dek_mines_01_district": {
+    "name": "代克山铁矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 199,
+    "conditions": []
+  },
+  "hanxing_mines_01_district": {
+    "name": "汉兴矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 210,
+    "conditions": []
+  },
+  "chihu_mines_01_district": {
+    "name": "赤湖铁矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 221,
+    "conditions": []
+  },
+  "zawar_mines_01_district": {
+    "name": "阇婆罗矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 232,
+    "conditions": []
+  },
+  "takkeda_mines_01_district": {
+    "name": "塔凯达铜矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 243,
+    "conditions": []
+  },
+  "khetri_mines_01_district": {
+    "name": "刹底哩铜矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 254,
+    "conditions": []
+  },
+  "taghaza_mines_01_district": {
+    "name": "塔加扎盐田",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 265,
+    "conditions": []
+  },
+  "ijil_mines_01_district": {
+    "name": "伊吉勒盐矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 276,
+    "conditions": []
+  },
+  "turda_mines_01_district": {
+    "name": "托尔道盐矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 287,
+    "conditions": []
+  },
+  "wieliczka_mines_01_district": {
+    "name": "维利奇卡盐矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 298,
+    "conditions": []
+  },
+  "zigong_mines_01_district": {
+    "name": "自流井与贡井",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 309,
+    "conditions": []
+  },
+  "phocaea_mines_01_district": {
+    "name": "福西亚矾矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 320,
+    "conditions": []
+  },
+  "pansjhir_mines_01_district": {
+    "name": "半制矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 331,
+    "conditions": []
+  },
+  "trepca_mines_01_district": {
+    "name": "特雷普查银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 342,
+    "conditions": []
+  },
+  "rudnik_mines_01_district": {
+    "name": "鲁德尼克矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 353,
+    "conditions": []
+  },
+  "cevennes_mines_01_district": {
+    "name": "塞文矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 364,
+    "conditions": []
+  },
+  "guiyang_mines_01_district": {
+    "name": "桂阳矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 375,
+    "conditions": []
+  },
+  "kaibao_mines_01_district": {
+    "name": "开宝矿区",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 386,
+    "conditions": []
+  },
+  "hetian_mines_01_district": {
+    "name": "于阗玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 397,
+    "conditions": []
+  },
+  "dushan_mines_01_district": {
+    "name": "独山玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 408,
+    "conditions": []
+  },
+  "xiuyan_mines_01_district": {
+    "name": "岫岩玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 419,
+    "conditions": []
+  },
+  "itoigawa_mines_01_district": {
+    "name": "丝鱼川玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 430,
+    "conditions": []
+  },
+  "lantian_mines_01_district": {
+    "name": "蓝田玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 441,
+    "conditions": []
+  },
+  "fengtian_mines_01_district": {
+    "name": "丰田玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 452,
+    "conditions": []
+  },
+  "hpakant_mines_01_district": {
+    "name": "帕敢玉矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 463,
+    "conditions": []
+  },
+  "allaq_mines_01_district": {
+    "name": "阿拉吉干河金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 474,
+    "conditions": []
+  },
+  "verespatak_mines_01_district": {
+    "name": "韦赖什保陶克金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 485,
+    "conditions": []
+  },
+  "suvarnadvipa_mines_01_district": {
+    "name": "金洲金矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 496,
+    "conditions": []
+  },
+  "nishapur_mines_01_district": {
+    "name": "内沙布尔绿松石矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 507,
+    "conditions": []
+  },
+  "srebrenica_mines_01_district": {
+    "name": "斯雷布雷尼察银矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 518,
+    "conditions": []
+  },
+  "ratnapura_mines_01_district": {
+    "name": "剌那补罗宝石矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 529,
+    "conditions": []
+  },
+  "sar_i_sang_mines_01_district": {
+    "name": "萨尔桑格青金石矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 540,
+    "conditions": []
+  },
+  "mogok_mines_01_district": {
+    "name": "抹谷宝石矿",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 551,
+    "conditions": []
+  },
+  "koganeyama_mines_01_district": {
+    "name": "金华山矿井",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 562,
+    "conditions": []
+  },
+  "tsushima_mines_01_district": {
+    "name": "对马银山矿井",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 573,
+    "conditions": []
+  },
+  "sado_mines_01_district": {
+    "name": "佐渡金山矿井",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 584,
+    "conditions": []
+  },
+  "tada_mines_01_district": {
+    "name": "多田铜山矿井",
+    "path": "common/districts/special_mines_districts.txt",
+    "line": 595,
+    "conditions": []
+  },
+  "trade_post_location_district": {
+    "name": "贸易站区",
+    "path": "common/districts/trade_post_districts.txt",
+    "line": 3,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "no",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "否",
+        "line": 11,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该地块所属伯爵领：始终成立",
+        "line": 13,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "always",
+                "v": "yes",
+                "line": 14,
+                "op": "="
+              }
+            ],
+            "k": "county",
+            "v": "{",
+            "line": 14,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若当地已有贸易站区划，这一项按贸易站所有者检查：须与该地块的地产持有者处于外交距离内。没有贸易站区划时，这个分支不适用。",
+        "line": 17,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "exists",
+                    "v": "trade_post_district",
+                    "line": 20,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 19,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "in_diplomatic_range",
+                    "v": "scope:holder",
+                    "line": 23,
+                    "op": "="
+                  }
+                ],
+                "k": "trade_post_owner",
+                "v": "{",
+                "line": 22,
+                "op": "?="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 18,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "military_district": {
+    "name": "军事区划",
+    "path": "common/districts/regular_districts.txt",
+    "line": 372,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "允许替换",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 380,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_be_replaced",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 382,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 383,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是伯爵领首府",
+        "line": 386,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 387,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 390,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

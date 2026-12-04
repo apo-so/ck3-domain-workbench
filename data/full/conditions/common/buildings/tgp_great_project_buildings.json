@@ -1,0 +1,722 @@
+{
+  "mandala_capital_01": {
+    "name": "华饰主殿",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 6,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该分支不成立",
+        "line": 16,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "always",
+            "v": "no",
+            "line": 17,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "指定伯爵领的持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；首府地块为本地块",
+        "line": 20,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 23,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 24,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 22,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 28,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_capital_02": {
+    "name": "巍峨宝殿",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 253,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块的地产持有者，其领国首都地块必须已有曼荼罗寺庙群第 Ⅰ 档对应建筑。检查的是持有者的领国首都上的上一档建筑，不是施工地块本身、不是伯爵领首府身份，也不是只要存在上一档伟大工程。此项只判断候选资格，持续生效和重建条件另查。",
+        "line": 263,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_with_flag",
+                "v": "first_tier_mandala_capital_building",
+                "line": 264,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.capital_province",
+            "v": "{",
+            "line": 264,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；首府地块为本地块",
+        "line": 267,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 270,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 271,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 269,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "重建条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "重建此建筑时，检查的是当前地块所属伯爵领的头衔持有者。以其首府所在伯爵领的法理王国为范围，排除其本人首府所在的整个伯爵领，按男爵领计数：有未损毁且不在重建的曼荼罗寺庙群建筑，或有正在施工、已经完成的对应曼荼罗工程，均计入；同一男爵领只计一次。其余符合范围的男爵领要少于 2 个，才能通过本建筑这条重建检查。仅规划中的工程不计入该工程分支。",
+        "line": 274,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_rebuild",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "not_already_full_on_mandala_capitals",
+                    "line": 277,
+                    "op": "="
+                  },
+                  {
+                    "k": "less_than_max_amount_of_mandala_capitals_trigger",
+                    "v": "yes",
+                    "line": 278,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_tooltip",
+                "v": "{",
+                "line": 276,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 275,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 283,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_capital_03": {
+    "name": "寮舍之地",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 522,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块的地产持有者，其领国首都地块必须已有曼荼罗寺庙群第 Ⅱ 档对应建筑。检查的是持有者的领国首都上的上一档建筑，不是施工地块本身、不是伯爵领首府身份，也不是只要存在上一档伟大工程。此项只判断候选资格，持续生效和重建条件另查。",
+        "line": 532,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_with_flag",
+                "v": "second_tier_mandala_capital_building",
+                "line": 533,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.capital_province",
+            "v": "{",
+            "line": 533,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；首府地块为本地块",
+        "line": 536,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 539,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 540,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 538,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "重建条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "重建此建筑时，检查的是当前地块所属伯爵领的头衔持有者。以其首府所在伯爵领的法理王国为范围，排除其本人首府所在的整个伯爵领，按男爵领计数：有未损毁且不在重建的曼荼罗寺庙群建筑，或有正在施工、已经完成的对应曼荼罗工程，均计入；同一男爵领只计一次。其余符合范围的男爵领要少于 2 个，才能通过本建筑这条重建检查。仅规划中的工程不计入该工程分支。",
+        "line": 543,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_rebuild",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "not_already_full_on_mandala_capitals",
+                    "line": 546,
+                    "op": "="
+                  },
+                  {
+                    "k": "less_than_max_amount_of_mandala_capitals_trigger",
+                    "v": "yes",
+                    "line": 547,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_tooltip",
+                "v": "{",
+                "line": 545,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 544,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 552,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_capital_04": {
+    "name": "曼荼罗补罗",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 792,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块的地产持有者，其领国首都地块必须已有曼荼罗寺庙群第 Ⅲ 档对应建筑。检查的是持有者的领国首都上的上一档建筑，不是施工地块本身、不是伯爵领首府身份，也不是只要存在上一档伟大工程。此项只判断候选资格，持续生效和重建条件另查。",
+        "line": 802,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_with_flag",
+                "v": "third_tier_mandala_capital_building",
+                "line": 803,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.capital_province",
+            "v": "{",
+            "line": 803,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；首府地块为本地块",
+        "line": 806,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 809,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 810,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 808,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "重建条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "重建此建筑时，检查的是当前地块所属伯爵领的头衔持有者。以其首府所在伯爵领的法理王国为范围，排除其本人首府所在的整个伯爵领，按男爵领计数：有未损毁且不在重建的曼荼罗寺庙群建筑，或有正在施工、已经完成的对应曼荼罗工程，均计入；同一男爵领只计一次。其余符合范围的男爵领要少于 2 个，才能通过本建筑这条重建检查。仅规划中的工程不计入该工程分支。",
+        "line": 813,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_rebuild",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "not_already_full_on_mandala_capitals",
+                    "line": 816,
+                    "op": "="
+                  },
+                  {
+                    "k": "less_than_max_amount_of_mandala_capitals_trigger",
+                    "v": "yes",
+                    "line": 817,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_tooltip",
+                "v": "{",
+                "line": 815,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 814,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 822,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mandala_capital_05": {
+    "name": "通天神宫",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1063,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块的地产持有者，其领国首都地块必须已有曼荼罗寺庙群第 Ⅳ 档对应建筑。检查的是持有者的领国首都上的上一档建筑，不是施工地块本身、不是伯爵领首府身份，也不是只要存在上一档伟大工程。此项只判断候选资格，持续生效和重建条件另查。",
+        "line": 1073,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_building_with_flag",
+                "v": "fourth_tier_mandala_capital_building",
+                "line": 1074,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder.capital_province",
+            "v": "{",
+            "line": 1074,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：曼荼罗制）；首府地块为本地块",
+        "line": 1077,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_mandala",
+                "line": 1080,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 1081,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1079,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 1223,
+            "trigger": "mandala_government:government_is_mandala"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "重建条件",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "重建此建筑时，检查的是当前地块所属伯爵领的头衔持有者。以其首府所在伯爵领的法理王国为范围，排除其本人首府所在的整个伯爵领，按男爵领计数：有未损毁且不在重建的曼荼罗寺庙群建筑，或有正在施工、已经完成的对应曼荼罗工程，均计入；同一男爵领只计一次。其余符合范围的男爵领要少于 2 个，才能通过本建筑这条重建检查。仅规划中的工程不计入该工程分支。",
+        "line": 1084,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_rebuild",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "text",
+                    "v": "not_already_full_on_mandala_capitals",
+                    "line": 1087,
+                    "op": "="
+                  },
+                  {
+                    "k": "less_than_max_amount_of_mandala_capitals_trigger",
+                    "v": "yes",
+                    "line": 1088,
+                    "op": "="
+                  }
+                ],
+                "k": "custom_tooltip",
+                "v": "{",
+                "line": 1086,
+                "op": "="
+              }
+            ],
+            "k": "scope:county.holder",
+            "v": "{",
+            "line": 1085,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1093,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_01": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1334,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1343,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_02": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1354,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1363,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_03": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1375,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1384,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_04": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1396,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1405,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_shanhai_pass": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1416,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1430,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "the_great_wall_liaodong": {
+    "name": "长城",
+    "path": "common/buildings/tgp_great_project_buildings.txt",
+    "line": 1441,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1455,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

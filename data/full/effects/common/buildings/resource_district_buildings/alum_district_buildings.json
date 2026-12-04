@@ -1,0 +1,1968 @@
+{
+  "minor_alum_mine_1": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 3,
+    "name": "小型明矾矿井",
+    "costs": [
+      {
+        "line": 19,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 5,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 21,
+        "resolution": "scalar-alias",
+        "name": "明矾生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 601,
+            "key": "minor_alum_output_1"
+          }
+        ],
+        "key": "trade_good_alum_production_add",
+        "raw": "minor_alum_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 25,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 24,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 23,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 29,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 28,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 27,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 6,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 12,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 14,
+        "key": "is_enabled"
+      },
+      {
+        "line": 16,
+        "key": "show_disabled"
+      },
+      {
+        "line": 17,
+        "key": "can_construct"
+      },
+      {
+        "line": 31,
+        "key": "on_complete"
+      },
+      {
+        "line": 33,
+        "key": "next_building"
+      },
+      {
+        "line": 34,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "minor_alum_mine_2": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 45,
+    "name": null,
+    "costs": [
+      {
+        "line": 56,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 47,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 58,
+        "resolution": "scalar-alias",
+        "name": "明矾生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 602,
+            "key": "minor_alum_output_2"
+          }
+        ],
+        "key": "trade_good_alum_production_add",
+        "raw": "minor_alum_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 62,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 61,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 60,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 66,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 65,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 64,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 48,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 51,
+        "key": "is_enabled"
+      },
+      {
+        "line": 53,
+        "key": "show_disabled"
+      },
+      {
+        "line": 54,
+        "key": "can_construct"
+      },
+      {
+        "line": 68,
+        "key": "on_complete"
+      },
+      {
+        "line": 70,
+        "key": "next_building"
+      }
+    ]
+  },
+  "minor_alum_mine_3": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 81,
+    "name": null,
+    "costs": [
+      {
+        "line": 92,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 83,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 94,
+        "resolution": "scalar-alias",
+        "name": "明矾生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 603,
+            "key": "minor_alum_output_3"
+          }
+        ],
+        "key": "trade_good_alum_production_add",
+        "raw": "minor_alum_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 98,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 97,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 96,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 102,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 101,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 100,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 84,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 87,
+        "key": "is_enabled"
+      },
+      {
+        "line": 89,
+        "key": "show_disabled"
+      },
+      {
+        "line": 90,
+        "key": "can_construct"
+      },
+      {
+        "line": 104,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "alum_apothecary_1": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 120,
+    "name": "明矾药剂坊",
+    "costs": [
+      {
+        "line": 135,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 122,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 145,
+        "resolution": "scalar-alias",
+        "name": "明矾出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_alum_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 138,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 606,
+                "key": "alum_apothecary_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 137,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 136,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 142,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 59,
+                "key": "alum_apothecary_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 141,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 140,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 152,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 611,
+                "key": "medicaments_output_from_alum_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_alum_per_level",
+            "value": 10
+          },
+          {
+            "line": 156,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 155,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 612,
+                "key": "monthly_tax_per_medicament_from_alum_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level",
+            "value": 0.05
+          },
+          {
+            "line": 160,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 159,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 64,
+                "key": "monthly_tax_per_medicament_from_alum_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 147,
+        "tests": [
+          {
+            "v": "trade_good_alum",
+            "l": 148,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 149,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "明矾"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_alum"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 149,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 123,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 130,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 132,
+        "key": "show_disabled"
+      },
+      {
+        "line": 133,
+        "key": "can_construct"
+      },
+      {
+        "line": 164,
+        "key": "on_complete"
+      },
+      {
+        "line": 166,
+        "key": "next_building"
+      },
+      {
+        "line": 167,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "alum_apothecary_2": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 180,
+    "name": null,
+    "costs": [
+      {
+        "line": 192,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 182,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 202,
+        "resolution": "scalar-alias",
+        "name": "明矾出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_alum_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 195,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 607,
+                "key": "alum_apothecary_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 194,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 193,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 199,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 60,
+                "key": "alum_apothecary_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 198,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 197,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 211,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 611,
+                "key": "medicaments_output_from_alum_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_alum_per_level",
+            "value": 10
+          },
+          {
+            "line": 215,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 214,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 612,
+                "key": "monthly_tax_per_medicament_from_alum_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level",
+            "value": 0.05
+          },
+          {
+            "line": 219,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 218,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 64,
+                "key": "monthly_tax_per_medicament_from_alum_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 204,
+        "tests": [
+          {
+            "v": "trade_good_alum",
+            "l": 205,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 206,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 208,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "明矾"
+        ],
+        "times": {
+          "line": 208,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_alum"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 206,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 183,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 184,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 187,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 189,
+        "key": "show_disabled"
+      },
+      {
+        "line": 190,
+        "key": "can_construct"
+      },
+      {
+        "line": 223,
+        "key": "on_complete"
+      },
+      {
+        "line": 225,
+        "key": "next_building"
+      }
+    ]
+  },
+  "alum_apothecary_3": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 238,
+    "name": null,
+    "costs": [
+      {
+        "line": 250,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 240,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 260,
+        "resolution": "scalar-alias",
+        "name": "明矾出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_alum_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 253,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 608,
+                "key": "alum_apothecary_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 252,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 251,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 257,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 61,
+                "key": "alum_apothecary_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 256,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 255,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 269,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 611,
+                "key": "medicaments_output_from_alum_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_alum_per_level",
+            "value": 10
+          },
+          {
+            "line": 273,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 272,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 612,
+                "key": "monthly_tax_per_medicament_from_alum_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level",
+            "value": 0.05
+          },
+          {
+            "line": 277,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 276,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 64,
+                "key": "monthly_tax_per_medicament_from_alum_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 262,
+        "tests": [
+          {
+            "v": "trade_good_alum",
+            "l": 263,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 264,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 266,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "明矾"
+        ],
+        "times": {
+          "line": 266,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_alum"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 264,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 241,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 242,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 245,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 247,
+        "key": "show_disabled"
+      },
+      {
+        "line": 248,
+        "key": "can_construct"
+      },
+      {
+        "line": 281,
+        "key": "on_complete"
+      },
+      {
+        "line": 283,
+        "key": "next_building"
+      }
+    ]
+  },
+  "alum_apothecary_4": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 296,
+    "name": null,
+    "costs": [
+      {
+        "line": 308,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 298,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 318,
+        "resolution": "scalar-alias",
+        "name": "明矾出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_alum_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 311,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 609,
+                "key": "alum_apothecary_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 310,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 309,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 315,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 62,
+                "key": "alum_apothecary_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 314,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 313,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 327,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 611,
+                "key": "medicaments_output_from_alum_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_alum_per_level",
+            "value": 10
+          },
+          {
+            "line": 331,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 330,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 612,
+                "key": "monthly_tax_per_medicament_from_alum_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level",
+            "value": 0.05
+          },
+          {
+            "line": 335,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 334,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 64,
+                "key": "monthly_tax_per_medicament_from_alum_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 320,
+        "tests": [
+          {
+            "v": "trade_good_alum",
+            "l": 321,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 322,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 324,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "明矾"
+        ],
+        "times": {
+          "line": 324,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_alum"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 322,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 299,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 300,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 303,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 305,
+        "key": "show_disabled"
+      },
+      {
+        "line": 306,
+        "key": "can_construct"
+      },
+      {
+        "line": 339,
+        "key": "on_complete"
+      },
+      {
+        "line": 341,
+        "key": "next_building"
+      }
+    ]
+  },
+  "alum_apothecary_5": {
+    "path": "common/buildings/resource_district_buildings/alum_district_buildings.txt",
+    "line": 354,
+    "name": "明矾药剂坊 V",
+    "costs": [
+      {
+        "line": 366,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 356,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 376,
+        "resolution": "scalar-alias",
+        "name": "明矾出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 130,
+            "key": "price_basic_building_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 124,
+            "key": "price_basic_1"
+          },
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 122,
+            "key": "price_basic_resource_need_base"
+          }
+        ],
+        "key": "trade_good_alum_sell_price_mult",
+        "raw": "price_basic_building_1",
+        "value": 0.005
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 369,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 610,
+                "key": "alum_apothecary_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 368,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 367,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 373,
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 63,
+                "key": "alum_apothecary_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "alum_apothecary_income_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 372,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 371,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 385,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 611,
+                "key": "medicaments_output_from_alum_per_level"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "medicaments_output_from_alum_per_level",
+            "value": 10
+          },
+          {
+            "line": 389,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 388,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 612,
+                "key": "monthly_tax_per_medicament_from_alum_level"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level",
+            "value": 0.05
+          },
+          {
+            "line": 393,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 392,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "工匠税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 64,
+                "key": "monthly_tax_per_medicament_from_alum_level_tribal"
+              }
+            ],
+            "key": "monthly_artisan_tax",
+            "raw": "monthly_tax_per_medicament_from_alum_level_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 378,
+        "tests": [
+          {
+            "v": "trade_good_alum",
+            "l": 379,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 380,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 382,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "明矾"
+        ],
+        "times": {
+          "line": 382,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_alum"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 380,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 357,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 358,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 361,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 363,
+        "key": "show_disabled"
+      },
+      {
+        "line": 364,
+        "key": "can_construct"
+      },
+      {
+        "line": 397,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

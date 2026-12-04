@@ -1,0 +1,5846 @@
+{
+  "city_town_market_1": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 12,
+    "name": "城镇市场",
+    "costs": [
+      {
+        "line": 15,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 16,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 24,
+        "resolution": "scalar-alias",
+        "name": "商业税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1806,
+            "key": "poor_building_tax_halved_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          }
+        ],
+        "key": "monthly_commerce_tax",
+        "raw": "poor_building_tax_halved_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 27,
+        "resolution": "scalar-alias",
+        "name": "纺织原料类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_fabrics_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 34,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 71,
+                "key": "low_prosperity_tier_1"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "low_prosperity_tier_1",
+            "value": 0.01
+          }
+        ],
+        "line": 29,
+        "tests": [
+          {
+            "v": "trade_category_fabrics",
+            "l": 30,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 31,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织原料类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_fabrics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 31,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 13,
+        "key": "type_icon"
+      },
+      {
+        "line": 14,
+        "key": "next_building"
+      },
+      {
+        "line": 17,
+        "key": "can_construct"
+      },
+      {
+        "line": 19,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 21,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_market_2": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 51,
+    "name": null,
+    "costs": [
+      {
+        "line": 53,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 54,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 63,
+        "resolution": "scalar-alias",
+        "name": "商业税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1807,
+            "key": "poor_building_tax_halved_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_commerce_tax",
+        "raw": "poor_building_tax_halved_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 66,
+        "resolution": "scalar-alias",
+        "name": "纺织原料类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_fabrics_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 76,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 71,
+                "key": "low_prosperity_tier_1"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "low_prosperity_tier_1",
+            "value": 0.01
+          }
+        ],
+        "line": 68,
+        "tests": [
+          {
+            "v": "trade_category_fabrics",
+            "l": 69,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 70,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 72,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织原料类"
+        ],
+        "times": {
+          "line": 72,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_fabrics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 70,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 52,
+        "key": "next_building"
+      },
+      {
+        "line": 55,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 56,
+        "key": "can_construct"
+      },
+      {
+        "line": 58,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 60,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_market_3": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 93,
+    "name": null,
+    "costs": [
+      {
+        "line": 95,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 96,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 105,
+        "resolution": "scalar-alias",
+        "name": "商业税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1808,
+            "key": "poor_building_tax_halved_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_commerce_tax",
+        "raw": "poor_building_tax_halved_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 108,
+        "resolution": "scalar-alias",
+        "name": "纺织原料类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_fabrics_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 118,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 71,
+                "key": "low_prosperity_tier_1"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "low_prosperity_tier_1",
+            "value": 0.01
+          }
+        ],
+        "line": 110,
+        "tests": [
+          {
+            "v": "trade_category_fabrics",
+            "l": 111,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 112,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 114,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织原料类"
+        ],
+        "times": {
+          "line": 114,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_fabrics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 112,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 94,
+        "key": "next_building"
+      },
+      {
+        "line": 97,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 98,
+        "key": "can_construct"
+      },
+      {
+        "line": 100,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 102,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_market_4": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 135,
+    "name": null,
+    "costs": [
+      {
+        "line": 137,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 138,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 147,
+        "resolution": "scalar-alias",
+        "name": "商业税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1809,
+            "key": "poor_building_tax_halved_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_commerce_tax",
+        "raw": "poor_building_tax_halved_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 150,
+        "resolution": "scalar-alias",
+        "name": "纺织原料类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_fabrics_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 160,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 71,
+                "key": "low_prosperity_tier_1"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "low_prosperity_tier_1",
+            "value": 0.01
+          }
+        ],
+        "line": 152,
+        "tests": [
+          {
+            "v": "trade_category_fabrics",
+            "l": 153,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 154,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 156,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织原料类"
+        ],
+        "times": {
+          "line": 156,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_fabrics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 154,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 136,
+        "key": "next_building"
+      },
+      {
+        "line": 139,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 140,
+        "key": "can_construct"
+      },
+      {
+        "line": 142,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 144,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_market_5": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 177,
+    "name": "城镇市场 V",
+    "costs": [
+      {
+        "line": 178,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 179,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 188,
+        "resolution": "scalar-alias",
+        "name": "商业税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1810,
+            "key": "poor_building_tax_halved_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 396,
+            "key": "poor_tax_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_commerce_tax",
+        "raw": "poor_building_tax_halved_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 191,
+        "resolution": "scalar-alias",
+        "name": "纺织原料类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_fabrics_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 201,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/regular_building_values.txt",
+                "line": 71,
+                "key": "low_prosperity_tier_1"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "low_prosperity_tier_1",
+            "value": 0.01
+          }
+        ],
+        "line": 193,
+        "tests": [
+          {
+            "v": "trade_category_fabrics",
+            "l": 194,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 195,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 197,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "纺织原料类"
+        ],
+        "times": {
+          "line": 197,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_fabrics"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 195,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 180,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 181,
+        "key": "can_construct"
+      },
+      {
+        "line": 183,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 185,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_watch_1": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 218,
+    "name": "城镇巡夜人",
+    "costs": [
+      {
+        "line": 221,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 222,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 223,
+        "resolution": "scalar-alias",
+        "name": "驻军上限",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2216,
+            "key": "poor_building_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 545,
+            "key": "poor_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 271,
+            "key": "poor_max_garrison_base"
+          }
+        ],
+        "key": "max_garrison",
+        "raw": "poor_building_max_garrison_tier_1",
+        "value": 75
+      },
+      {
+        "line": 231,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1806,
+            "key": "poor_building_tax_halved_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 232,
+        "resolution": "literal",
+        "name": "征召兵规模",
+        "scope": "province_modifier",
+        "key": "levy_size",
+        "raw": "0.025",
+        "value": 0.025
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 236,
+            "resolution": "scalar-alias",
+            "name": "谷物类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_cereals_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 235,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 234,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 240,
+            "resolution": "scalar-alias",
+            "name": "肉类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_meat_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 239,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 238,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 248,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 242,
+        "tests": [
+          {
+            "v": "trade_category_cereals",
+            "l": 243,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 244,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 245,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "谷物类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_cereals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 244,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      },
+      {
+        "effects": [
+          {
+            "line": 258,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 252,
+        "tests": [
+          {
+            "v": "trade_category_meat",
+            "l": 253,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 254,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 255,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "肉类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_meat"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 254,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 219,
+        "key": "type_icon"
+      },
+      {
+        "line": 220,
+        "key": "next_building"
+      },
+      {
+        "line": 224,
+        "key": "can_construct"
+      },
+      {
+        "line": 226,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 228,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_watch_2": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 275,
+    "name": null,
+    "costs": [
+      {
+        "line": 277,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 278,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 280,
+        "resolution": "scalar-alias",
+        "name": "驻军上限",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2217,
+            "key": "poor_building_max_garrison_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 546,
+            "key": "poor_max_garrison_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 545,
+            "key": "poor_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 271,
+            "key": "poor_max_garrison_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          }
+        ],
+        "key": "max_garrison",
+        "raw": "poor_building_max_garrison_tier_2",
+        "value": 150
+      },
+      {
+        "line": 288,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1807,
+            "key": "poor_building_tax_halved_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 289,
+        "resolution": "literal",
+        "name": "征召兵规模",
+        "scope": "province_modifier",
+        "key": "levy_size",
+        "raw": "0.05",
+        "value": 0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 293,
+            "resolution": "scalar-alias",
+            "name": "谷物类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_cereals_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 292,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 291,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 297,
+            "resolution": "scalar-alias",
+            "name": "肉类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_meat_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 296,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 295,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 308,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 299,
+        "tests": [
+          {
+            "v": "trade_category_cereals",
+            "l": 300,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 301,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 303,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 305,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "谷物类"
+        ],
+        "times": {
+          "line": 303,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_cereals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 301,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      },
+      {
+        "effects": [
+          {
+            "line": 321,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 312,
+        "tests": [
+          {
+            "v": "trade_category_meat",
+            "l": 313,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 314,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 316,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 318,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "肉类"
+        ],
+        "times": {
+          "line": 316,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_meat"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 314,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 276,
+        "key": "next_building"
+      },
+      {
+        "line": 279,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 281,
+        "key": "can_construct"
+      },
+      {
+        "line": 283,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 285,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_watch_3": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 338,
+    "name": null,
+    "costs": [
+      {
+        "line": 340,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 341,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 343,
+        "resolution": "scalar-alias",
+        "name": "驻军上限",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2218,
+            "key": "poor_building_max_garrison_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 547,
+            "key": "poor_max_garrison_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 546,
+            "key": "poor_max_garrison_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 545,
+            "key": "poor_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 271,
+            "key": "poor_max_garrison_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          }
+        ],
+        "key": "max_garrison",
+        "raw": "poor_building_max_garrison_tier_3",
+        "value": 225
+      },
+      {
+        "line": 351,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1808,
+            "key": "poor_building_tax_halved_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 352,
+        "resolution": "literal",
+        "name": "征召兵规模",
+        "scope": "province_modifier",
+        "key": "levy_size",
+        "raw": "0.075",
+        "value": 0.075
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 356,
+            "resolution": "scalar-alias",
+            "name": "谷物类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_cereals_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 355,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 354,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 360,
+            "resolution": "scalar-alias",
+            "name": "肉类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_meat_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 359,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 358,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 371,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 362,
+        "tests": [
+          {
+            "v": "trade_category_cereals",
+            "l": 363,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 364,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 366,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 368,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "谷物类"
+        ],
+        "times": {
+          "line": 366,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_cereals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 364,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      },
+      {
+        "effects": [
+          {
+            "line": 384,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 375,
+        "tests": [
+          {
+            "v": "trade_category_meat",
+            "l": 376,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 377,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 379,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 381,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "肉类"
+        ],
+        "times": {
+          "line": 379,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_meat"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 377,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 339,
+        "key": "next_building"
+      },
+      {
+        "line": 342,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 344,
+        "key": "can_construct"
+      },
+      {
+        "line": 346,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 348,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_watch_4": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 401,
+    "name": null,
+    "costs": [
+      {
+        "line": 403,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 404,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 406,
+        "resolution": "scalar-alias",
+        "name": "驻军上限",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2219,
+            "key": "poor_building_max_garrison_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 548,
+            "key": "poor_max_garrison_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 547,
+            "key": "poor_max_garrison_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 546,
+            "key": "poor_max_garrison_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 545,
+            "key": "poor_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 271,
+            "key": "poor_max_garrison_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          }
+        ],
+        "key": "max_garrison",
+        "raw": "poor_building_max_garrison_tier_4",
+        "value": 300
+      },
+      {
+        "line": 414,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1809,
+            "key": "poor_building_tax_halved_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 415,
+        "resolution": "literal",
+        "name": "征召兵规模",
+        "scope": "province_modifier",
+        "key": "levy_size",
+        "raw": "0.10",
+        "value": 0.1
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 419,
+            "resolution": "scalar-alias",
+            "name": "谷物类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_cereals_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 418,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 417,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 423,
+            "resolution": "scalar-alias",
+            "name": "肉类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_meat_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 422,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 421,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 434,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 425,
+        "tests": [
+          {
+            "v": "trade_category_cereals",
+            "l": 426,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 427,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 429,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 431,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "谷物类"
+        ],
+        "times": {
+          "line": 429,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_cereals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 427,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      },
+      {
+        "effects": [
+          {
+            "line": 447,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 438,
+        "tests": [
+          {
+            "v": "trade_category_meat",
+            "l": 439,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 440,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 442,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 444,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "肉类"
+        ],
+        "times": {
+          "line": 442,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_meat"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 440,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 402,
+        "key": "next_building"
+      },
+      {
+        "line": 405,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 407,
+        "key": "can_construct"
+      },
+      {
+        "line": 409,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 411,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_town_watch_5": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 464,
+    "name": "城镇巡夜人 V",
+    "costs": [
+      {
+        "line": 465,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 466,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 468,
+        "resolution": "scalar-alias",
+        "name": "驻军上限",
+        "scope": "building",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2220,
+            "key": "poor_building_max_garrison_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 549,
+            "key": "poor_max_garrison_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 548,
+            "key": "poor_max_garrison_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 547,
+            "key": "poor_max_garrison_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 546,
+            "key": "poor_max_garrison_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 545,
+            "key": "poor_max_garrison_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 271,
+            "key": "poor_max_garrison_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 276,
+            "key": "poor_max_garrison_scale_addition_per_tier"
+          }
+        ],
+        "key": "max_garrison",
+        "raw": "poor_building_max_garrison_tier_5",
+        "value": 375
+      },
+      {
+        "line": 476,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1810,
+            "key": "poor_building_tax_halved_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 396,
+            "key": "poor_tax_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 477,
+        "resolution": "literal",
+        "name": "征召兵规模",
+        "scope": "province_modifier",
+        "key": "levy_size",
+        "raw": "0.125",
+        "value": 0.125
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 481,
+            "resolution": "scalar-alias",
+            "name": "谷物类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_cereals_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 480,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 479,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 485,
+            "resolution": "scalar-alias",
+            "name": "肉类出售价格",
+            "scope": "market_rite_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 174,
+                "key": "price_holding_district_need"
+              }
+            ],
+            "key": "trade_category_meat_sell_price_mult",
+            "raw": "price_holding_district_need",
+            "value": 0.01
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cereals_forbidden",
+            "l": 484,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 483,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 496,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 487,
+        "tests": [
+          {
+            "v": "trade_category_cereals",
+            "l": 488,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 489,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 491,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 493,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "谷物类"
+        ],
+        "times": {
+          "line": 491,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_cereals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 489,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 509,
+            "resolution": "literal",
+            "name": "征召兵补员速率",
+            "scope": "province_modifier",
+            "key": "levy_reinforcement_rate",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 500,
+        "tests": [
+          {
+            "v": "trade_category_meat",
+            "l": 501,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 502,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 504,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "cereals_forbidden",
+            "l": 506,
+            "k": "rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "肉类"
+        ],
+        "times": {
+          "line": 504,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_meat"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 502,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 467,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 469,
+        "key": "can_construct"
+      },
+      {
+        "line": 471,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 473,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_local_shrine_1": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 526,
+    "name": "地方神祠",
+    "costs": [
+      {
+        "line": 529,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 530,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 550,
+        "resolution": "literal",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "key": "popular_opinion_add",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 553,
+        "resolution": "scalar-alias",
+        "name": "低于基准值时的民众好感度月度变化",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 123,
+            "key": "regular_building_popular_opinion_growth_tier_1"
+          }
+        ],
+        "key": "monthly_popular_opinion_change_when_below_baseline_add",
+        "raw": "regular_building_popular_opinion_growth_tier_1",
+        "value": 0.1
+      },
+      {
+        "line": 556,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 563,
+            "resolution": "literal",
+            "name": "低于基准值时的民众好感度月度变化",
+            "scope": "county_modifier",
+            "key": "monthly_popular_opinion_change_when_below_baseline_add",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "line": 558,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 559,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 560,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 560,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 527,
+        "key": "type_icon"
+      },
+      {
+        "line": 528,
+        "key": "next_building"
+      },
+      {
+        "line": 531,
+        "key": "triggered_name"
+      },
+      {
+        "line": 535,
+        "key": "triggered_name"
+      },
+      {
+        "line": 539,
+        "key": "can_construct"
+      },
+      {
+        "line": 541,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 547,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_local_shrine_2": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 579,
+    "name": null,
+    "costs": [
+      {
+        "line": 581,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 582,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 603,
+        "resolution": "literal",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "key": "popular_opinion_add",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 606,
+        "resolution": "scalar-alias",
+        "name": "低于基准值时的民众好感度月度变化",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 124,
+            "key": "regular_building_popular_opinion_growth_tier_2"
+          }
+        ],
+        "key": "monthly_popular_opinion_change_when_below_baseline_add",
+        "raw": "regular_building_popular_opinion_growth_tier_2",
+        "value": 0.2
+      },
+      {
+        "line": 609,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 619,
+            "resolution": "literal",
+            "name": "低于基准值时的民众好感度月度变化",
+            "scope": "county_modifier",
+            "key": "monthly_popular_opinion_change_when_below_baseline_add",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "line": 611,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 612,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 613,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 615,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 615,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 613,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 580,
+        "key": "next_building"
+      },
+      {
+        "line": 583,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 584,
+        "key": "triggered_name"
+      },
+      {
+        "line": 588,
+        "key": "triggered_name"
+      },
+      {
+        "line": 592,
+        "key": "can_construct"
+      },
+      {
+        "line": 594,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 600,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_local_shrine_3": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 635,
+    "name": null,
+    "costs": [
+      {
+        "line": 637,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 638,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 659,
+        "resolution": "literal",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "key": "popular_opinion_add",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 662,
+        "resolution": "scalar-alias",
+        "name": "低于基准值时的民众好感度月度变化",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 125,
+            "key": "regular_building_popular_opinion_growth_tier_3"
+          }
+        ],
+        "key": "monthly_popular_opinion_change_when_below_baseline_add",
+        "raw": "regular_building_popular_opinion_growth_tier_3",
+        "value": 0.3
+      },
+      {
+        "line": 665,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 675,
+            "resolution": "literal",
+            "name": "低于基准值时的民众好感度月度变化",
+            "scope": "county_modifier",
+            "key": "monthly_popular_opinion_change_when_below_baseline_add",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "line": 667,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 668,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 669,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 671,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 671,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 669,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 636,
+        "key": "next_building"
+      },
+      {
+        "line": 639,
+        "key": "triggered_name"
+      },
+      {
+        "line": 643,
+        "key": "triggered_name"
+      },
+      {
+        "line": 647,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 648,
+        "key": "can_construct"
+      },
+      {
+        "line": 650,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 656,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_local_shrine_4": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 691,
+    "name": null,
+    "costs": [
+      {
+        "line": 693,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 694,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 715,
+        "resolution": "literal",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "key": "popular_opinion_add",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 718,
+        "resolution": "scalar-alias",
+        "name": "低于基准值时的民众好感度月度变化",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 126,
+            "key": "regular_building_popular_opinion_growth_tier_4"
+          }
+        ],
+        "key": "monthly_popular_opinion_change_when_below_baseline_add",
+        "raw": "regular_building_popular_opinion_growth_tier_4",
+        "value": 0.4
+      },
+      {
+        "line": 721,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 731,
+            "resolution": "literal",
+            "name": "低于基准值时的民众好感度月度变化",
+            "scope": "county_modifier",
+            "key": "monthly_popular_opinion_change_when_below_baseline_add",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "line": 723,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 724,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 725,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 727,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 727,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 725,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 692,
+        "key": "next_building"
+      },
+      {
+        "line": 695,
+        "key": "triggered_name"
+      },
+      {
+        "line": 699,
+        "key": "triggered_name"
+      },
+      {
+        "line": 703,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 704,
+        "key": "can_construct"
+      },
+      {
+        "line": 706,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 712,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_local_shrine_5": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 747,
+    "name": "地方神祠 V",
+    "costs": [
+      {
+        "line": 748,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 749,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 770,
+        "resolution": "literal",
+        "name": "民众好感度基准值",
+        "scope": "province_modifier",
+        "key": "popular_opinion_add",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 773,
+        "resolution": "scalar-alias",
+        "name": "低于基准值时的民众好感度月度变化",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 127,
+            "key": "regular_building_popular_opinion_growth_tier_5"
+          }
+        ],
+        "key": "monthly_popular_opinion_change_when_below_baseline_add",
+        "raw": "regular_building_popular_opinion_growth_tier_5",
+        "value": 0.5
+      },
+      {
+        "line": 776,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 786,
+            "resolution": "literal",
+            "name": "低于基准值时的民众好感度月度变化",
+            "scope": "county_modifier",
+            "key": "monthly_popular_opinion_change_when_below_baseline_add",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "line": 778,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 779,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 780,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 782,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 782,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 780,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 750,
+        "key": "triggered_name"
+      },
+      {
+        "line": 754,
+        "key": "triggered_name"
+      },
+      {
+        "line": 758,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 759,
+        "key": "can_construct"
+      },
+      {
+        "line": 761,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 767,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_magistrate_1": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 802,
+    "name": "地方法官",
+    "costs": [
+      {
+        "line": 805,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 806,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 819,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1806,
+            "key": "poor_building_tax_halved_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_1",
+        "value": 0.05
+      },
+      {
+        "line": 820,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "province_modifier",
+        "key": "monthly_control_change_when_below_baseline_add",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 823,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_books_paper_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 830,
+            "resolution": "scalar-alias",
+            "name": "城镇税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_urban_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 825,
+        "tests": [
+          {
+            "v": "trade_good_books_paper",
+            "l": 826,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 827,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "书籍与纸张"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_books_paper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 827,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 803,
+        "key": "type_icon"
+      },
+      {
+        "line": 804,
+        "key": "next_building"
+      },
+      {
+        "line": 807,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 808,
+        "key": "can_construct"
+      },
+      {
+        "line": 810,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 816,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_magistrate_2": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 847,
+    "name": null,
+    "costs": [
+      {
+        "line": 849,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 850,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 863,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1807,
+            "key": "poor_building_tax_halved_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_2",
+        "value": 0.1
+      },
+      {
+        "line": 864,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "province_modifier",
+        "key": "monthly_control_change_when_below_baseline_add",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 867,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_books_paper_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 877,
+            "resolution": "scalar-alias",
+            "name": "城镇税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_urban_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 869,
+        "tests": [
+          {
+            "v": "trade_good_books_paper",
+            "l": 870,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 871,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 873,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "书籍与纸张"
+        ],
+        "times": {
+          "line": 873,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_books_paper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 871,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 848,
+        "key": "next_building"
+      },
+      {
+        "line": 851,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 852,
+        "key": "can_construct"
+      },
+      {
+        "line": 854,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 860,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_magistrate_3": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 894,
+    "name": null,
+    "costs": [
+      {
+        "line": 896,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 897,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 910,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1808,
+            "key": "poor_building_tax_halved_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_3",
+        "value": 0.15
+      },
+      {
+        "line": 911,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "province_modifier",
+        "key": "monthly_control_change_when_below_baseline_add",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 914,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_books_paper_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 924,
+            "resolution": "scalar-alias",
+            "name": "城镇税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_urban_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 916,
+        "tests": [
+          {
+            "v": "trade_good_books_paper",
+            "l": 917,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 918,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 920,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "书籍与纸张"
+        ],
+        "times": {
+          "line": 920,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_books_paper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 918,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 895,
+        "key": "next_building"
+      },
+      {
+        "line": 898,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 899,
+        "key": "can_construct"
+      },
+      {
+        "line": 901,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 907,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_magistrate_4": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 941,
+    "name": null,
+    "costs": [
+      {
+        "line": 943,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 944,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 957,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1809,
+            "key": "poor_building_tax_halved_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_4",
+        "value": 0.2
+      },
+      {
+        "line": 958,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "province_modifier",
+        "key": "monthly_control_change_when_below_baseline_add",
+        "raw": "0.4",
+        "value": 0.4
+      },
+      {
+        "line": 961,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_books_paper_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 971,
+            "resolution": "scalar-alias",
+            "name": "城镇税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_urban_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 963,
+        "tests": [
+          {
+            "v": "trade_good_books_paper",
+            "l": 964,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 965,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 967,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "书籍与纸张"
+        ],
+        "times": {
+          "line": 967,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_books_paper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 965,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 942,
+        "key": "next_building"
+      },
+      {
+        "line": 945,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 946,
+        "key": "can_construct"
+      },
+      {
+        "line": 948,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 954,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_magistrate_5": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 988,
+    "name": "地方法官 V",
+    "costs": [
+      {
+        "line": 989,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 990,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 1003,
+        "resolution": "scalar-alias",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1810,
+            "key": "poor_building_tax_halved_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 396,
+            "key": "poor_tax_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 395,
+            "key": "poor_tax_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 394,
+            "key": "poor_tax_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 393,
+            "key": "poor_tax_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 392,
+            "key": "poor_tax_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 19,
+            "key": "poor_tax_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 29,
+            "key": "poor_tax_scale_addition_per_tier"
+          }
+        ],
+        "key": "monthly_urban_tax",
+        "raw": "poor_building_tax_halved_tier_5",
+        "value": 0.25
+      },
+      {
+        "line": 1004,
+        "resolution": "literal",
+        "name": "控制力增长",
+        "scope": "province_modifier",
+        "key": "monthly_control_change_when_below_baseline_add",
+        "raw": "0.5",
+        "value": 0.5
+      },
+      {
+        "line": 1007,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_good_books_paper_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1017,
+            "resolution": "scalar-alias",
+            "name": "城镇税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1806,
+                "key": "poor_building_tax_halved_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              }
+            ],
+            "key": "monthly_urban_tax",
+            "raw": "poor_building_tax_halved_tier_1",
+            "value": 0.05
+          }
+        ],
+        "line": 1009,
+        "tests": [
+          {
+            "v": "trade_good_books_paper",
+            "l": 1010,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1011,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1013,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "书籍与纸张"
+        ],
+        "times": {
+          "line": 1013,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_books_paper"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1011,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 991,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 992,
+        "key": "can_construct"
+      },
+      {
+        "line": 994,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1000,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_council_hall_1": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 1034,
+    "name": "会议厅",
+    "costs": [
+      {
+        "line": 1037,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 1,
+            "key": "regular_building_cost_tier_1"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_1",
+        "currency": "gold",
+        "value": 30
+      }
+    ],
+    "days": {
+      "line": 1038,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1047,
+        "resolution": "literal",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "key": "urban_tax_mult",
+        "raw": "0.01",
+        "value": 0.01
+      },
+      {
+        "line": 1048,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 78,
+            "key": "province_size_tier_1"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "province_size_tier_1",
+        "value": 10
+      },
+      {
+        "line": 1051,
+        "resolution": "scalar-alias",
+        "name": "木工制品类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_carpentry_supplies_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1058,
+            "resolution": "literal",
+            "name": "低于基准值的聚居地规模月度变化",
+            "scope": "province_modifier",
+            "key": "monthly_province_size_change_when_below_baseline_add",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 1053,
+        "tests": [
+          {
+            "v": "trade_category_carpentry_supplies",
+            "l": 1054,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1055,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木工制品类"
+        ],
+        "times": null,
+        "good": [
+          "trade_category_carpentry_supplies"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1055,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1035,
+        "key": "type_icon"
+      },
+      {
+        "line": 1036,
+        "key": "next_building"
+      },
+      {
+        "line": 1039,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1040,
+        "key": "can_construct"
+      },
+      {
+        "line": 1042,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1044,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_council_hall_2": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 1075,
+    "name": null,
+    "costs": [
+      {
+        "line": 1077,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 2,
+            "key": "regular_building_cost_tier_2"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_2",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1078,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1087,
+        "resolution": "literal",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "key": "urban_tax_mult",
+        "raw": "0.02",
+        "value": 0.02
+      },
+      {
+        "line": 1088,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 79,
+            "key": "province_size_tier_2"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "province_size_tier_2",
+        "value": 20
+      },
+      {
+        "line": 1091,
+        "resolution": "scalar-alias",
+        "name": "木工制品类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_carpentry_supplies_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1101,
+            "resolution": "literal",
+            "name": "低于基准值的聚居地规模月度变化",
+            "scope": "province_modifier",
+            "key": "monthly_province_size_change_when_below_baseline_add",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 1093,
+        "tests": [
+          {
+            "v": "trade_category_carpentry_supplies",
+            "l": 1094,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1095,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1097,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木工制品类"
+        ],
+        "times": {
+          "line": 1097,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_category_carpentry_supplies"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1095,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1076,
+        "key": "next_building"
+      },
+      {
+        "line": 1079,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1080,
+        "key": "can_construct"
+      },
+      {
+        "line": 1082,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1084,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_council_hall_3": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 1118,
+    "name": null,
+    "costs": [
+      {
+        "line": 1120,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 3,
+            "key": "regular_building_cost_tier_3"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_3",
+        "currency": "gold",
+        "value": 120
+      }
+    ],
+    "days": {
+      "line": 1121,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1130,
+        "resolution": "literal",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "key": "urban_tax_mult",
+        "raw": "0.03",
+        "value": 0.03
+      },
+      {
+        "line": 1131,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 80,
+            "key": "province_size_tier_3"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "province_size_tier_3",
+        "value": 30
+      },
+      {
+        "line": 1134,
+        "resolution": "scalar-alias",
+        "name": "木工制品类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_carpentry_supplies_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1144,
+            "resolution": "literal",
+            "name": "低于基准值的聚居地规模月度变化",
+            "scope": "province_modifier",
+            "key": "monthly_province_size_change_when_below_baseline_add",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 1136,
+        "tests": [
+          {
+            "v": "trade_category_carpentry_supplies",
+            "l": 1137,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1138,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1140,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木工制品类"
+        ],
+        "times": {
+          "line": 1140,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_category_carpentry_supplies"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1138,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1119,
+        "key": "next_building"
+      },
+      {
+        "line": 1122,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1123,
+        "key": "can_construct"
+      },
+      {
+        "line": 1125,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1127,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_council_hall_4": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 1161,
+    "name": null,
+    "costs": [
+      {
+        "line": 1163,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 4,
+            "key": "regular_building_cost_tier_4"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_4",
+        "currency": "gold",
+        "value": 240
+      }
+    ],
+    "days": {
+      "line": 1164,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1173,
+        "resolution": "literal",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "key": "urban_tax_mult",
+        "raw": "0.04",
+        "value": 0.04
+      },
+      {
+        "line": 1174,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 81,
+            "key": "province_size_tier_4"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "province_size_tier_4",
+        "value": 40
+      },
+      {
+        "line": 1177,
+        "resolution": "scalar-alias",
+        "name": "木工制品类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_carpentry_supplies_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1187,
+            "resolution": "literal",
+            "name": "低于基准值的聚居地规模月度变化",
+            "scope": "province_modifier",
+            "key": "monthly_province_size_change_when_below_baseline_add",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 1179,
+        "tests": [
+          {
+            "v": "trade_category_carpentry_supplies",
+            "l": 1180,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1181,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1183,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木工制品类"
+        ],
+        "times": {
+          "line": 1183,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_category_carpentry_supplies"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1181,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1162,
+        "key": "next_building"
+      },
+      {
+        "line": 1165,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1166,
+        "key": "can_construct"
+      },
+      {
+        "line": 1168,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1170,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  },
+  "city_council_hall_5": {
+    "path": "common/buildings/holding_district_buildings/00_city_district_buildings.txt",
+    "line": 1204,
+    "name": "会议厅 V",
+    "costs": [
+      {
+        "line": 1205,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/regular_building_values.txt",
+            "line": 5,
+            "key": "regular_building_cost_tier_5"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "regular_building_cost_tier_5",
+        "currency": "gold",
+        "value": 480
+      }
+    ],
+    "days": {
+      "line": 1206,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 50,
+          "key": "construction_time_5_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_5_years",
+      "value": 1825
+    },
+    "base": [
+      {
+        "line": 1215,
+        "resolution": "literal",
+        "name": "城镇税",
+        "scope": "province_modifier",
+        "key": "urban_tax_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 1216,
+        "resolution": "scalar-alias",
+        "name": "聚居地规模基准值",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/district_values.txt",
+            "line": 82,
+            "key": "province_size_tier_5"
+          }
+        ],
+        "key": "province_size_baseline_add",
+        "raw": "province_size_tier_5",
+        "value": 50
+      },
+      {
+        "line": 1219,
+        "resolution": "scalar-alias",
+        "name": "木工制品类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 174,
+            "key": "price_holding_district_need"
+          }
+        ],
+        "key": "trade_category_carpentry_supplies_sell_price_mult",
+        "raw": "price_holding_district_need",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1229,
+            "resolution": "literal",
+            "name": "低于基准值的聚居地规模月度变化",
+            "scope": "province_modifier",
+            "key": "monthly_province_size_change_when_below_baseline_add",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 1221,
+        "tests": [
+          {
+            "v": "trade_category_carpentry_supplies",
+            "l": 1222,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "holding_district_resource_need",
+            "l": 1223,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1225,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木工制品类"
+        ],
+        "times": {
+          "line": 1225,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_carpentry_supplies"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1223,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 32,
+              "key": "holding_district_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "holding_district_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1207,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1208,
+        "key": "can_construct"
+      },
+      {
+        "line": 1210,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1212,
+        "key": "can_construct_showing_failures_only"
+      }
+    ]
+  }
+}

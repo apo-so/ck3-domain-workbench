@@ -1,0 +1,4088 @@
+{
+  "holy_site_st_peters_basilica_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 6,
+    "name": "圣伯多禄大殿",
+    "costs": [
+      {
+        "line": 64,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 24,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 67,
+        "resolution": "literal",
+        "name": "每月虔诚",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_piety_gain_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 68,
+        "resolution": "literal",
+        "name": "军事修会雇佣花费",
+        "scope": "county_holder_character_modifier",
+        "key": "holy_order_hire_cost_mult",
+        "raw": "-0.15",
+        "value": -0.15
+      },
+      {
+        "line": 72,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 73,
+        "resolution": "literal",
+        "name": "旅行危险",
+        "scope": "county_modifier",
+        "key": "travel_danger",
+        "raw": "-20",
+        "value": -20
+      },
+      {
+        "line": 81,
+        "resolution": "literal",
+        "name": "守军规模",
+        "scope": "province_modifier",
+        "key": "garrison_size",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 82,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 85,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 86,
+        "resolution": "scalar-alias",
+        "name": "珠宝出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_jewelry_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 87,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 78,
+            "resolution": "literal",
+            "name": "民政税",
+            "scope": "province_culture_modifier",
+            "key": "monthly_civic_tax",
+            "raw": "0.5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "civic_religion_cathedral_civic_tax",
+            "l": 77,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 76,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 112,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 105,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 106,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 107,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 108,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 108,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 107,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 125,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "county_holder_character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 117,
+        "tests": [
+          {
+            "v": "trade_good_jewelry",
+            "l": 118,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 119,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 120,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          },
+          {
+            "v": "luxury_forbidden",
+            "l": 121,
+            "k": "not_rite_parameter",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "珠宝"
+        ],
+        "times": {
+          "line": 120,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_jewelry"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 119,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "can_go_on_pilgrimage",
+            "l": 134,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "holy_site_pilgrim_sell_price_mult",
+            "l": 135,
+            "k": "trade_good_incense_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_pilgrim_sell_price_mult",
+            "l": 136,
+            "k": "trade_good_oil_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_pilgrim_sell_price_mult",
+            "l": 137,
+            "k": "trade_good_honey_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_pilgrim_sell_price_mult",
+            "l": 138,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 133,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mandatory_pilgrimage",
+            "l": 141,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 142,
+            "k": "trade_good_incense_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 143,
+            "k": "trade_good_oil_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 144,
+            "k": "trade_good_honey_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 145,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 140,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mandatory_hajj",
+            "l": 148,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 149,
+            "k": "trade_good_incense_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 150,
+            "k": "trade_good_oil_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 151,
+            "k": "trade_good_honey_sell_price_mult",
+            "o": "="
+          },
+          {
+            "v": "holy_site_mandatory_pilgrimage_sell_price_mult",
+            "l": 152,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 147,
+        "key": "market_rite_modifier"
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 2"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 15,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"cp6_building_special_st_peters_basilica_mesh\"",
+            "l": 16,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 17,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 14,
+        "k": "asset",
+        "o": "="
+      },
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 20,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "\"building_special_cathedral_generic_mesh\"",
+            "l": 21,
+            "k": "name",
+            "o": "="
+          }
+        ],
+        "l": 19,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 7,
+        "key": "effect_desc"
+      },
+      {
+        "line": 26,
+        "key": "type_icon"
+      },
+      {
+        "line": 28,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 32,
+        "key": "can_construct"
+      },
+      {
+        "line": 47,
+        "key": "is_enabled"
+      },
+      {
+        "line": 62,
+        "key": "show_disabled"
+      },
+      {
+        "line": 90,
+        "key": "on_complete"
+      },
+      {
+        "line": 130,
+        "key": "flag"
+      },
+      {
+        "line": 131,
+        "key": "flag"
+      },
+      {
+        "line": 132,
+        "key": "flag"
+      }
+    ]
+  },
+  "mont_st_michel_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 159,
+    "name": "圣欧伯献与圣弥额尔之祈祷所",
+    "costs": [
+      {
+        "line": 178,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "750",
+        "currency": "gold",
+        "value": 750
+      }
+    ],
+    "days": {
+      "line": 174,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 185,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 186,
+        "resolution": "literal",
+        "name": "宗教封臣好感",
+        "scope": "character_modifier",
+        "key": "religious_vassal_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 187,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 188,
+        "resolution": "literal",
+        "name": "神职人员好感度",
+        "scope": "character_modifier",
+        "key": "clergy_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 192,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 193,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2560,
+            "key": "building_miniscule_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2550,
+            "key": "building_miniscule_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_miniscule_popular_opinion_gain",
+        "value": 4
+      },
+      {
+        "line": 197,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2328,
+            "key": "normal_building_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 635,
+            "key": "normal_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 322,
+            "key": "normal_advantage_base"
+          }
+        ],
+        "key": "defender_holding_advantage",
+        "raw": "normal_building_advantage_tier_1",
+        "value": 2
+      },
+      {
+        "line": 198,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 201,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 202,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 203,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 233,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 14,
+                "key": "special_building_need_prosperity"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity",
+            "value": 0.02
+          }
+        ],
+        "line": 226,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 227,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 228,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 229,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 229,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 228,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 245,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 238,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 239,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 240,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 241,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 241,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 240,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 162,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_mont_st_michel_01_mesh",
+            "l": 163,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 164,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 161,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 160,
+        "key": "can_construct"
+      },
+      {
+        "line": 167,
+        "key": "effect_desc"
+      },
+      {
+        "line": 176,
+        "key": "type_icon"
+      },
+      {
+        "line": 180,
+        "key": "is_enabled"
+      },
+      {
+        "line": 207,
+        "key": "on_complete"
+      },
+      {
+        "line": 212,
+        "key": "next_building"
+      },
+      {
+        "line": 250,
+        "key": "flag"
+      },
+      {
+        "line": 251,
+        "key": "flag"
+      },
+      {
+        "line": 252,
+        "key": "flag"
+      }
+    ]
+  },
+  "mont_st_michel_02": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 258,
+    "name": "圣米歇尔山罗马式修道院",
+    "costs": [
+      {
+        "line": 275,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "750",
+        "currency": "gold",
+        "value": 750
+      }
+    ],
+    "days": {
+      "line": 272,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 305,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 306,
+        "resolution": "literal",
+        "name": "宗教封臣好感",
+        "scope": "character_modifier",
+        "key": "religious_vassal_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 307,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 308,
+        "resolution": "literal",
+        "name": "神职人员好感度",
+        "scope": "character_modifier",
+        "key": "clergy_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 312,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2560,
+            "key": "building_miniscule_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2550,
+            "key": "building_miniscule_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_miniscule_popular_opinion_gain",
+        "value": 4
+      },
+      {
+        "line": 313,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 317,
+        "resolution": "literal",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 318,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2328,
+            "key": "normal_building_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 635,
+            "key": "normal_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 322,
+            "key": "normal_advantage_base"
+          }
+        ],
+        "key": "defender_holding_advantage",
+        "raw": "normal_building_advantage_tier_1",
+        "value": 2
+      },
+      {
+        "line": 319,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 322,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 323,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 324,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 353,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 346,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 347,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 348,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 349,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 349,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 348,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 365,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 358,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 359,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 360,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 361,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 361,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 360,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 260,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_mont_st_michel_02_mesh",
+            "l": 261,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 262,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 259,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 265,
+        "key": "effect_desc"
+      },
+      {
+        "line": 277,
+        "key": "can_construct"
+      },
+      {
+        "line": 296,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 300,
+        "key": "is_enabled"
+      },
+      {
+        "line": 327,
+        "key": "on_complete"
+      },
+      {
+        "line": 332,
+        "key": "next_building"
+      },
+      {
+        "line": 370,
+        "key": "flag"
+      },
+      {
+        "line": 371,
+        "key": "flag"
+      }
+    ]
+  },
+  "mont_st_michel_03": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 377,
+    "name": "奇迹修道院",
+    "costs": [
+      {
+        "line": 394,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 391,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 425,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 426,
+        "resolution": "literal",
+        "name": "宗教封臣好感",
+        "scope": "character_modifier",
+        "key": "religious_vassal_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 427,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 428,
+        "resolution": "literal",
+        "name": "神职人员好感度",
+        "scope": "character_modifier",
+        "key": "clergy_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 432,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2560,
+            "key": "building_miniscule_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2550,
+            "key": "building_miniscule_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_miniscule_popular_opinion_gain",
+        "value": 4
+      },
+      {
+        "line": 433,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 437,
+        "resolution": "scalar-alias",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2294,
+            "key": "good_building_fort_level_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 608,
+            "key": "good_fort_level_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 308,
+            "key": "good_fort_level_base"
+          }
+        ],
+        "key": "fort_level",
+        "raw": "good_building_fort_level_tier_1",
+        "value": 2
+      },
+      {
+        "line": 438,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2329,
+            "key": "normal_building_advantage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 636,
+            "key": "normal_advantage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 635,
+            "key": "normal_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 322,
+            "key": "normal_advantage_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 326,
+            "key": "normal_advantage_scale_addition_per_tier"
+          }
+        ],
+        "key": "defender_holding_advantage",
+        "raw": "normal_building_advantage_tier_2",
+        "value": 4
+      },
+      {
+        "line": 439,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 442,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 443,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 444,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 473,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 466,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 467,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 468,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 469,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 469,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 468,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 485,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 478,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 479,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 480,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 481,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 481,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 480,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 379,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_mont_st_michel_03_mesh",
+            "l": 380,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 381,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 378,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 384,
+        "key": "effect_desc"
+      },
+      {
+        "line": 396,
+        "key": "can_construct"
+      },
+      {
+        "line": 416,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 420,
+        "key": "is_enabled"
+      },
+      {
+        "line": 447,
+        "key": "on_complete"
+      },
+      {
+        "line": 452,
+        "key": "next_building"
+      },
+      {
+        "line": 490,
+        "key": "flag"
+      },
+      {
+        "line": 491,
+        "key": "flag"
+      }
+    ]
+  },
+  "mont_st_michel_04": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 497,
+    "name": "设防的圣米歇尔山修道院",
+    "costs": [
+      {
+        "line": 514,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "2000",
+        "currency": "gold",
+        "value": 2000
+      }
+    ],
+    "days": {
+      "line": 511,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 546,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.4",
+        "value": 0.4
+      },
+      {
+        "line": 547,
+        "resolution": "literal",
+        "name": "相同信仰角色对其的好感度",
+        "scope": "character_modifier",
+        "key": "same_faith_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 548,
+        "resolution": "literal",
+        "name": "宗教封臣好感",
+        "scope": "character_modifier",
+        "key": "religious_vassal_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 549,
+        "resolution": "literal",
+        "name": null,
+        "scope": "character_modifier",
+        "key": "zealot_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 550,
+        "resolution": "literal",
+        "name": "神职人员好感度",
+        "scope": "character_modifier",
+        "key": "clergy_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 554,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "county_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2561,
+            "key": "building_minor_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2551,
+            "key": "building_minor_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_minor_popular_opinion_gain",
+        "value": 6
+      },
+      {
+        "line": 555,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.3",
+        "value": 0.3
+      },
+      {
+        "line": 559,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2329,
+            "key": "normal_building_advantage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 636,
+            "key": "normal_advantage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 635,
+            "key": "normal_advantage_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 322,
+            "key": "normal_advantage_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 326,
+            "key": "normal_advantage_scale_addition_per_tier"
+          }
+        ],
+        "key": "defender_holding_advantage",
+        "raw": "normal_building_advantage_tier_2",
+        "value": 4
+      },
+      {
+        "line": 560,
+        "resolution": "scalar-alias",
+        "name": "城防等级",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2295,
+            "key": "good_building_fort_level_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 609,
+            "key": "good_fort_level_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 608,
+            "key": "good_fort_level_tier_1"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 308,
+            "key": "good_fort_level_base"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 313,
+            "key": "good_fort_level_scale_addition_per_tier"
+          }
+        ],
+        "key": "fort_level",
+        "raw": "good_building_fort_level_tier_2",
+        "value": 4
+      },
+      {
+        "line": 561,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 31,
+            "key": "special_building_books_output"
+          }
+        ],
+        "key": "trade_good_books_paper_production_add",
+        "raw": "special_building_books_output",
+        "value": 10
+      },
+      {
+        "line": 564,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      },
+      {
+        "line": 565,
+        "resolution": "scalar-alias",
+        "name": "书籍与纸张购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 39,
+            "key": "special_building_production_buy_price"
+          }
+        ],
+        "key": "trade_good_books_paper_buy_price_mult",
+        "raw": "special_building_production_buy_price",
+        "value": -0.01
+      },
+      {
+        "line": 566,
+        "resolution": "scalar-alias",
+        "name": "贵金属类出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_category_precious_metals_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 593,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 586,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 587,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 588,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 589,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 589,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 588,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      },
+      {
+        "effects": [
+          {
+            "line": 605,
+            "resolution": "scalar-alias",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 6,
+                "key": "special_building_need_piety"
+              }
+            ],
+            "key": "monthly_piety",
+            "raw": "special_building_need_piety",
+            "value": 0.05
+          }
+        ],
+        "line": 598,
+        "tests": [
+          {
+            "v": "trade_category_precious_metals",
+            "l": 599,
+            "k": "trade_good_category",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 600,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 601,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "贵金属类"
+        ],
+        "times": {
+          "line": 601,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_category_precious_metals"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 600,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 499,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_mont_st_michel_04_mesh",
+            "l": 500,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 501,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 498,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 504,
+        "key": "effect_desc"
+      },
+      {
+        "line": 516,
+        "key": "can_construct"
+      },
+      {
+        "line": 537,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 541,
+        "key": "is_enabled"
+      },
+      {
+        "line": 569,
+        "key": "on_complete"
+      },
+      {
+        "line": 610,
+        "key": "flag"
+      },
+      {
+        "line": 611,
+        "key": "flag"
+      }
+    ]
+  },
+  "sanchi_stupa_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 618,
+    "name": "散脂大佛塔",
+    "costs": [
+      {
+        "line": 637,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "2000",
+        "currency": "gold",
+        "value": 2000
+      }
+    ],
+    "days": {
+      "line": 633,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 647,
+        "resolution": "literal",
+        "name": "每月虔诚",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_piety_gain_mult",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 648,
+        "resolution": "literal",
+        "name": null,
+        "scope": "county_holder_character_modifier",
+        "key": "buddhism_religion_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 649,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "county_holder_character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 653,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 672,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 680,
+            "resolution": "literal",
+            "name": "虔诚",
+            "scope": "character_modifier",
+            "key": "monthly_piety",
+            "raw": "0.05",
+            "value": 0.05
+          }
+        ],
+        "line": 674,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 675,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 676,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 676,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 621,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_sanchi_stupa_mesh",
+            "l": 622,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 623,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 620,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 619,
+        "key": "can_construct"
+      },
+      {
+        "line": 626,
+        "key": "effect_desc"
+      },
+      {
+        "line": 635,
+        "key": "type_icon"
+      },
+      {
+        "line": 639,
+        "key": "is_enabled"
+      },
+      {
+        "line": 656,
+        "key": "on_complete"
+      },
+      {
+        "line": 685,
+        "key": "flag"
+      },
+      {
+        "line": 686,
+        "key": "flag"
+      },
+      {
+        "line": 687,
+        "key": "flag"
+      }
+    ]
+  },
+  "boudhanath_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 695,
+    "name": "觉主塔",
+    "costs": [
+      {
+        "line": 714,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "3000",
+        "currency": "gold",
+        "value": 3000
+      }
+    ],
+    "days": {
+      "line": 710,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 730,
+        "resolution": "literal",
+        "name": "每月虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety_gain_mult",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 731,
+        "resolution": "literal",
+        "name": "相同信仰角色对其的好感度",
+        "scope": "character_modifier",
+        "key": "same_faith_opinion",
+        "raw": "5",
+        "value": 5
+      },
+      {
+        "line": 732,
+        "resolution": "scalar-alias",
+        "name": "民众好感度基准值",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2560,
+            "key": "building_miniscule_popular_opinion_gain"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 2550,
+            "key": "building_miniscule_popular_opinion_value"
+          }
+        ],
+        "key": "popular_opinion_add",
+        "raw": "building_miniscule_popular_opinion_gain",
+        "value": 4
+      },
+      {
+        "line": 733,
+        "resolution": "literal",
+        "name": "礼仪创建与改革花费",
+        "scope": "character_modifier",
+        "key": "rite_creation_piety_cost_mult",
+        "raw": "-0.1",
+        "value": -0.1
+      },
+      {
+        "line": 737,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 760,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 769,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 17,
+                "key": "special_building_need_prosperity_medium"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_medium",
+            "value": 0.03
+          }
+        ],
+        "line": 762,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 763,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 764,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 765,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 765,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 764,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 698,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_boudhanath_mesh",
+            "l": 699,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 700,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 697,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 696,
+        "key": "can_construct"
+      },
+      {
+        "line": 703,
+        "key": "effect_desc"
+      },
+      {
+        "line": 712,
+        "key": "type_icon"
+      },
+      {
+        "line": 717,
+        "key": "is_enabled"
+      },
+      {
+        "line": 740,
+        "key": "on_complete"
+      },
+      {
+        "line": 774,
+        "key": "flag"
+      },
+      {
+        "line": 775,
+        "key": "flag"
+      },
+      {
+        "line": 776,
+        "key": "flag"
+      }
+    ]
+  },
+  "yazd_mosque_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 784,
+    "name": "亚兹德大清真寺",
+    "costs": [
+      {
+        "line": 802,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1500",
+        "currency": "gold",
+        "value": 1500
+      }
+    ],
+    "days": {
+      "line": 798,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 839,
+        "resolution": "literal",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "key": "monthly_piety",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 840,
+        "resolution": "literal",
+        "name": "兵士维护费",
+        "scope": "character_modifier",
+        "key": "men_at_arms_maintenance",
+        "raw": "-0.025",
+        "value": -0.025
+      },
+      {
+        "line": 841,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 842,
+        "resolution": "literal",
+        "name": "直辖领地赋税（不同信仰）",
+        "scope": "character_modifier",
+        "key": "domain_tax_different_faith_mult",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 843,
+        "resolution": "literal",
+        "name": "征召兵补员速率（相同信仰）",
+        "scope": "character_modifier",
+        "key": "levy_reinforcement_rate_same_faith",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 847,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.25",
+        "value": 0.25
+      },
+      {
+        "line": 866,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 875,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 868,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 869,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 870,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 871,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 871,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 870,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 786,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_yazd_mosque_mesh",
+            "l": 787,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 788,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 785,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 791,
+        "key": "effect_desc"
+      },
+      {
+        "line": 800,
+        "key": "type_icon"
+      },
+      {
+        "line": 804,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 808,
+        "key": "can_construct"
+      },
+      {
+        "line": 825,
+        "key": "is_enabled"
+      },
+      {
+        "line": 850,
+        "key": "on_complete"
+      },
+      {
+        "line": 880,
+        "key": "flag"
+      },
+      {
+        "line": 881,
+        "key": "flag"
+      },
+      {
+        "line": 882,
+        "key": "flag"
+      }
+    ]
+  },
+  "qutb_minar_01": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 889,
+    "name": "德里铁柱",
+    "costs": [
+      {
+        "line": 905,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "3000",
+        "currency": "gold",
+        "value": 3000
+      }
+    ],
+    "days": {
+      "line": 896,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 908,
+        "resolution": "literal",
+        "name": "每月威望",
+        "scope": "character_modifier",
+        "key": "monthly_prestige_gain_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 909,
+        "resolution": "literal",
+        "name": "军队金钱维护费",
+        "scope": "character_modifier",
+        "key": "army_maintenance_mult",
+        "raw": "-0.05",
+        "value": -0.05
+      },
+      {
+        "line": 910,
+        "resolution": "literal",
+        "name": "重步兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_infantry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 911,
+        "resolution": "literal",
+        "name": "重骑兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_cavalry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 912,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 916,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 934,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 17,
+                "key": "special_building_need_prosperity_medium"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_medium",
+            "value": 0.03
+          }
+        ],
+        "line": 927,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 928,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 929,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 930,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 930,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 929,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 891,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_qutb_minar_01_mesh",
+            "l": 892,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 893,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 890,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 898,
+        "key": "type_icon"
+      },
+      {
+        "line": 900,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 903,
+        "key": "can_construct"
+      },
+      {
+        "line": 939,
+        "key": "flag"
+      },
+      {
+        "line": 942,
+        "key": "next_building"
+      }
+    ]
+  },
+  "qutb_minar_02": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 949,
+    "name": "库特卜尖塔",
+    "costs": [
+      {
+        "line": 999,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "1000",
+        "currency": "gold",
+        "value": 1000
+      }
+    ],
+    "days": {
+      "line": 956,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 1002,
+        "resolution": "literal",
+        "name": "每月威望",
+        "scope": "character_modifier",
+        "key": "monthly_prestige_gain_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1003,
+        "resolution": "literal",
+        "name": "军队金钱维护费",
+        "scope": "character_modifier",
+        "key": "army_maintenance_mult",
+        "raw": "-0.05",
+        "value": -0.05
+      },
+      {
+        "line": 1004,
+        "resolution": "literal",
+        "name": "重步兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_infantry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1005,
+        "resolution": "literal",
+        "name": "重骑兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_cavalry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1006,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 1007,
+        "resolution": "literal",
+        "name": "直辖领地赋税（不同信仰）",
+        "scope": "character_modifier",
+        "key": "domain_tax_different_faith_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 1010,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.05",
+        "value": 0.05
+      },
+      {
+        "line": 1029,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1038,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 1031,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 1032,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 1033,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1034,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 1034,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1033,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 951,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_qutb_minar_02_mesh",
+            "l": 952,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 953,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 950,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 958,
+        "key": "type_icon"
+      },
+      {
+        "line": 960,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 963,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 967,
+        "key": "can_construct"
+      },
+      {
+        "line": 984,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1013,
+        "key": "on_complete"
+      },
+      {
+        "line": 1027,
+        "key": "next_building"
+      },
+      {
+        "line": 1043,
+        "key": "flag"
+      },
+      {
+        "line": 1045,
+        "key": "flag"
+      }
+    ]
+  },
+  "qutb_minar_03": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 1053,
+    "name": "扩建的伊斯兰之力清真寺",
+    "costs": [
+      {
+        "line": 1107,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "3000",
+        "currency": "gold",
+        "value": 3000
+      }
+    ],
+    "days": {
+      "line": 1060,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 1110,
+        "resolution": "literal",
+        "name": "每月威望",
+        "scope": "character_modifier",
+        "key": "monthly_prestige_gain_mult",
+        "raw": "0.15",
+        "value": 0.15
+      },
+      {
+        "line": 1111,
+        "resolution": "literal",
+        "name": "军队金钱维护费",
+        "scope": "character_modifier",
+        "key": "army_maintenance_mult",
+        "raw": "-0.05",
+        "value": -0.05
+      },
+      {
+        "line": 1112,
+        "resolution": "literal",
+        "name": "重步兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_infantry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1113,
+        "resolution": "literal",
+        "name": "重骑兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_cavalry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1114,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.07",
+        "value": 0.07
+      },
+      {
+        "line": 1115,
+        "resolution": "literal",
+        "name": "直辖领地赋税（不同信仰）",
+        "scope": "character_modifier",
+        "key": "domain_tax_different_faith_mult",
+        "raw": "0.08",
+        "value": 0.08
+      },
+      {
+        "line": 1118,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.07",
+        "value": 0.07
+      },
+      {
+        "line": 1139,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1148,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 1141,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 1142,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 1143,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1144,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 1144,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1143,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 1055,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_qutb_minar_03_mesh",
+            "l": 1056,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 1057,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 1054,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 1062,
+        "key": "type_icon"
+      },
+      {
+        "line": 1064,
+        "key": "effect_desc"
+      },
+      {
+        "line": 1071,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1074,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1078,
+        "key": "can_construct"
+      },
+      {
+        "line": 1095,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1122,
+        "key": "on_complete"
+      },
+      {
+        "line": 1136,
+        "key": "next_building"
+      },
+      {
+        "line": 1153,
+        "key": "flag"
+      },
+      {
+        "line": 1154,
+        "key": "flag"
+      },
+      {
+        "line": 1155,
+        "key": "flag"
+      }
+    ]
+  },
+  "qutb_minar_04": {
+    "path": "common/buildings/special_buildings/cp6_special_buildings.txt",
+    "line": 1162,
+    "name": "阿拉伊尖塔",
+    "costs": [
+      {
+        "line": 1209,
+        "resolution": "literal",
+        "name": null,
+        "scope": "construction",
+        "key": "cost_gold",
+        "raw": "3000",
+        "currency": "gold",
+        "value": 3000
+      }
+    ],
+    "days": {
+      "line": 1169,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 2355,
+          "key": "very_slow_construction_time"
+        },
+        {
+          "path": "common/script_values/00_building_values.txt",
+          "line": 361,
+          "key": "very_slow_construction_time_base"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "very_slow_construction_time",
+      "value": 2190
+    },
+    "base": [
+      {
+        "line": 1212,
+        "resolution": "literal",
+        "name": "每月威望",
+        "scope": "character_modifier",
+        "key": "monthly_prestige_gain_mult",
+        "raw": "0.2",
+        "value": 0.2
+      },
+      {
+        "line": 1213,
+        "resolution": "literal",
+        "name": "军队金钱维护费",
+        "scope": "character_modifier",
+        "key": "army_maintenance_mult",
+        "raw": "-0.05",
+        "value": -0.05
+      },
+      {
+        "line": 1214,
+        "resolution": "literal",
+        "name": "重步兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_infantry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1215,
+        "resolution": "literal",
+        "name": "重骑兵坚韧",
+        "scope": "character_modifier",
+        "key": "heavy_cavalry_toughness_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1216,
+        "resolution": "literal",
+        "name": "每月宗族威望",
+        "scope": "character_modifier",
+        "key": "monthly_dynasty_prestige_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1217,
+        "resolution": "literal",
+        "name": "直辖领地赋税（不同信仰）",
+        "scope": "character_modifier",
+        "key": "domain_tax_different_faith_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1220,
+        "resolution": "literal",
+        "name": "宗教税",
+        "scope": "county_modifier",
+        "key": "religious_tax_mult",
+        "raw": "0.1",
+        "value": 0.1
+      },
+      {
+        "line": 1239,
+        "resolution": "scalar-alias",
+        "name": "熏香出售价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_special_building_need_values.txt",
+            "line": 38,
+            "key": "special_building_need_sell_price"
+          }
+        ],
+        "key": "trade_good_incense_sell_price_mult",
+        "raw": "special_building_need_sell_price",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1248,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "county_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_special_building_need_values.txt",
+                "line": 22,
+                "key": "special_building_need_prosperity_high"
+              }
+            ],
+            "key": "prosperity_growth_factor",
+            "raw": "special_building_need_prosperity_high",
+            "value": 0.04
+          }
+        ],
+        "line": 1241,
+        "tests": [
+          {
+            "v": "trade_good_incense",
+            "l": 1242,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "special_building_need_amount",
+            "l": 1243,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1244,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "熏香"
+        ],
+        "times": {
+          "line": 1244,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_incense"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1243,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_special_building_need_values.txt",
+              "line": 5,
+              "key": "special_building_need_amount"
+            }
+          ],
+          "key": "amount",
+          "raw": "special_building_need_amount",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [
+      "Unclassified top-level fields preserved: 1"
+    ],
+    "unclassified": [
+      {
+        "v": [
+          {
+            "v": "pdxmesh",
+            "l": 1164,
+            "k": "type",
+            "o": "="
+          },
+          {
+            "v": "cp6_building_special_qutb_minar_04_mesh",
+            "l": 1165,
+            "k": "name",
+            "o": "="
+          },
+          {
+            "v": "holy_buildings",
+            "l": 1166,
+            "k": "requires_dlc_flag",
+            "o": "="
+          }
+        ],
+        "l": 1163,
+        "k": "asset",
+        "o": "="
+      }
+    ],
+    "display": [
+      {
+        "line": 1171,
+        "key": "type_icon"
+      },
+      {
+        "line": 1173,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1176,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1180,
+        "key": "can_construct"
+      },
+      {
+        "line": 1197,
+        "key": "is_enabled"
+      },
+      {
+        "line": 1223,
+        "key": "on_complete"
+      },
+      {
+        "line": 1253,
+        "key": "flag"
+      },
+      {
+        "line": 1254,
+        "key": "flag"
+      },
+      {
+        "line": 1255,
+        "key": "flag"
+      }
+    ]
+  }
+}

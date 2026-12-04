@@ -1,0 +1,6180 @@
+{
+  "amber_collectors_1": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1,
+    "name": "琥珀收集者",
+    "costs": [
+      {
+        "line": 33,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 2,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 36,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 617,
+            "key": "minor_amber_output_1"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "minor_amber_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 40,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 39,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 38,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 44,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 43,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 42,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 4,
+        "key": "triggered_name"
+      },
+      {
+        "line": 14,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 21,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 24,
+        "key": "is_enabled"
+      },
+      {
+        "line": 28,
+        "key": "show_disabled"
+      },
+      {
+        "line": 30,
+        "key": "can_construct"
+      },
+      {
+        "line": 47,
+        "key": "on_complete"
+      },
+      {
+        "line": 51,
+        "key": "next_building"
+      },
+      {
+        "line": 52,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "amber_collectors_2": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 63,
+    "name": null,
+    "costs": [
+      {
+        "line": 96,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 64,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 99,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 618,
+            "key": "minor_amber_output_2"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "minor_amber_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 103,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 102,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 101,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 107,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 106,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 105,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 66,
+        "key": "triggered_name"
+      },
+      {
+        "line": 76,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 83,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 87,
+        "key": "is_enabled"
+      },
+      {
+        "line": 91,
+        "key": "show_disabled"
+      },
+      {
+        "line": 93,
+        "key": "can_construct"
+      },
+      {
+        "line": 110,
+        "key": "on_complete"
+      },
+      {
+        "line": 114,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_collectors_3": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 125,
+    "name": null,
+    "costs": [
+      {
+        "line": 148,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 126,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 151,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 619,
+            "key": "minor_amber_output_3"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "minor_amber_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 155,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 154,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 153,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 159,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 158,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 157,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 128,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 135,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 139,
+        "key": "is_enabled"
+      },
+      {
+        "line": 143,
+        "key": "show_disabled"
+      },
+      {
+        "line": 145,
+        "key": "can_construct"
+      },
+      {
+        "line": 162,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "amber_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 176,
+    "name": "琥珀工坊",
+    "costs": [
+      {
+        "line": 205,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 177,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 208,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 209,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 621,
+            "key": "amber_tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_1_main_resource",
+        "value": 40
+      },
+      {
+        "line": 232,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 213,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 212,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 211,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 217,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 216,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 215,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 220,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 221,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 222,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 219,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 229,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 227,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 228,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 226,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 179,
+        "key": "triggered_name"
+      },
+      {
+        "line": 189,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 193,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 196,
+        "key": "is_enabled"
+      },
+      {
+        "line": 200,
+        "key": "show_disabled"
+      },
+      {
+        "line": 202,
+        "key": "can_construct"
+      },
+      {
+        "line": 235,
+        "key": "on_complete"
+      },
+      {
+        "line": 239,
+        "key": "next_building"
+      },
+      {
+        "line": 240,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "amber_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 251,
+    "name": null,
+    "costs": [
+      {
+        "line": 276,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 252,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 279,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 280,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 622,
+            "key": "amber_tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_2_main_resource",
+        "value": 75
+      },
+      {
+        "line": 319,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 284,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 283,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 282,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 288,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 287,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 286,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 291,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 292,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 293,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 290,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 296,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 316,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 314,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 315,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 313,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 254,
+        "key": "triggered_name"
+      },
+      {
+        "line": 264,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 267,
+        "key": "is_enabled"
+      },
+      {
+        "line": 271,
+        "key": "show_disabled"
+      },
+      {
+        "line": 273,
+        "key": "can_construct"
+      },
+      {
+        "line": 322,
+        "key": "on_complete"
+      },
+      {
+        "line": 326,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 337,
+    "name": null,
+    "costs": [
+      {
+        "line": 364,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 338,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 367,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 368,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 623,
+            "key": "amber_tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_3_main_resource",
+        "value": 115
+      },
+      {
+        "line": 407,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 372,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 371,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 370,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 376,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 375,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 374,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 379,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 380,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 381,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 378,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 384,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 404,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 402,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 403,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 401,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 340,
+        "key": "triggered_name"
+      },
+      {
+        "line": 350,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 355,
+        "key": "is_enabled"
+      },
+      {
+        "line": 359,
+        "key": "show_disabled"
+      },
+      {
+        "line": 361,
+        "key": "can_construct"
+      },
+      {
+        "line": 410,
+        "key": "on_complete"
+      },
+      {
+        "line": 414,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 425,
+    "name": null,
+    "costs": [
+      {
+        "line": 446,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 426,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 449,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 450,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 624,
+            "key": "amber_tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_4_main_resource",
+        "value": 150
+      },
+      {
+        "line": 489,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 454,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 453,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 452,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 458,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 457,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 456,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 461,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 462,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 463,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 460,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 466,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 486,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 484,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 485,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 483,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 428,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 432,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 437,
+        "key": "is_enabled"
+      },
+      {
+        "line": 441,
+        "key": "show_disabled"
+      },
+      {
+        "line": 443,
+        "key": "can_construct"
+      },
+      {
+        "line": 492,
+        "key": "on_complete"
+      },
+      {
+        "line": 496,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 507,
+    "name": "琥珀工坊 V",
+    "costs": [
+      {
+        "line": 528,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 508,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 531,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 532,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 625,
+            "key": "amber_tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_5_main_resource",
+        "value": 190
+      },
+      {
+        "line": 571,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 536,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 535,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 534,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 540,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 539,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 538,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 543,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 544,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 545,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 542,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 548,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 568,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 566,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 567,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 565,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 510,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 514,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 519,
+        "key": "is_enabled"
+      },
+      {
+        "line": 523,
+        "key": "show_disabled"
+      },
+      {
+        "line": 525,
+        "key": "can_construct"
+      },
+      {
+        "line": 574,
+        "key": "on_complete"
+      },
+      {
+        "line": 578,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 589,
+    "name": null,
+    "costs": [
+      {
+        "line": 610,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 590,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 613,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 614,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 626,
+            "key": "amber_tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_6_main_resource",
+        "value": 225
+      },
+      {
+        "line": 653,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 618,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 617,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 616,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 622,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 621,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 620,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 625,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 626,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 627,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 624,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 630,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 650,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 648,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 649,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 647,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 592,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 596,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 601,
+        "key": "is_enabled"
+      },
+      {
+        "line": 605,
+        "key": "show_disabled"
+      },
+      {
+        "line": 607,
+        "key": "can_construct"
+      },
+      {
+        "line": 656,
+        "key": "on_complete"
+      },
+      {
+        "line": 660,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 671,
+    "name": null,
+    "costs": [
+      {
+        "line": 692,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 672,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 695,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 696,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 627,
+            "key": "amber_tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_7_main_resource",
+        "value": 300
+      },
+      {
+        "line": 735,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 700,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 699,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 698,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 704,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 703,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 702,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 707,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 708,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 709,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 706,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 712,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 732,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 730,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 731,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 729,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 674,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 678,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 683,
+        "key": "is_enabled"
+      },
+      {
+        "line": 687,
+        "key": "show_disabled"
+      },
+      {
+        "line": 689,
+        "key": "can_construct"
+      },
+      {
+        "line": 738,
+        "key": "on_complete"
+      },
+      {
+        "line": 742,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 753,
+    "name": null,
+    "costs": [
+      {
+        "line": 774,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 754,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 777,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 778,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 628,
+            "key": "amber_tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_8_main_resource",
+        "value": 360
+      },
+      {
+        "line": 817,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 782,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 377,
+                "key": "resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_8_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 781,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 780,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 786,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 16,
+                "key": "resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_8_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 785,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 784,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 789,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 790,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 791,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 788,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 794,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 814,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 812,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 813,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 811,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 756,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 760,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 765,
+        "key": "is_enabled"
+      },
+      {
+        "line": 769,
+        "key": "show_disabled"
+      },
+      {
+        "line": 771,
+        "key": "can_construct"
+      },
+      {
+        "line": 820,
+        "key": "on_complete"
+      },
+      {
+        "line": 824,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 835,
+    "name": null,
+    "costs": [
+      {
+        "line": 856,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 836,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 859,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 860,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 629,
+            "key": "amber_tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_9_main_resource",
+        "value": 390
+      },
+      {
+        "line": 899,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 864,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 378,
+                "key": "resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_9_main_income",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 863,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 862,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 868,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 17,
+                "key": "resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_9_main_income_tribal",
+            "value": 0.45
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 867,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 866,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 871,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 872,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 873,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 870,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 876,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 896,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 894,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 895,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 893,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 838,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 842,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 847,
+        "key": "is_enabled"
+      },
+      {
+        "line": 851,
+        "key": "show_disabled"
+      },
+      {
+        "line": 853,
+        "key": "can_construct"
+      },
+      {
+        "line": 902,
+        "key": "on_complete"
+      },
+      {
+        "line": 906,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 917,
+    "name": "琥珀工坊 X",
+    "costs": [
+      {
+        "line": 938,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 918,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 941,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 942,
+        "resolution": "scalar-alias",
+        "name": "琥珀生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 630,
+            "key": "amber_tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_amber_production_add",
+        "raw": "amber_tier_10_main_resource",
+        "value": 420
+      },
+      {
+        "line": 981,
+        "resolution": "scalar-alias",
+        "name": "琥珀购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 631,
+            "key": "amber_source_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_amber_buy_price_mult",
+        "raw": "amber_source_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 946,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 379,
+                "key": "resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_10_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 945,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 944,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 950,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 18,
+                "key": "resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "resource_tier_10_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 949,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 948,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 953,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 954,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 955,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 952,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [],
+        "line": 958,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 978,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 976,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 977,
+            "k": "trade_good_amber_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 975,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 920,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 924,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 929,
+        "key": "is_enabled"
+      },
+      {
+        "line": 933,
+        "key": "show_disabled"
+      },
+      {
+        "line": 935,
+        "key": "can_construct"
+      },
+      {
+        "line": 984,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "bead_turner_1": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 998,
+    "name": "珠子工坊",
+    "costs": [
+      {
+        "line": 1017,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 999,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1022,
+        "resolution": "scalar-alias",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 633,
+            "key": "bead_turner_piety_tier_1"
+          }
+        ],
+        "key": "monthly_piety",
+        "raw": "bead_turner_piety_tier_1",
+        "value": 0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1031,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1030,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 638,
+                "key": "bead_turner_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need",
+            "value": 0.03
+          },
+          {
+            "line": 1035,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1034,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 65,
+                "key": "bead_turner_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1025,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1026,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1027,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1027,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1001,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1006,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1009,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1012,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1014,
+        "key": "can_construct"
+      },
+      {
+        "line": 1039,
+        "key": "on_complete"
+      },
+      {
+        "line": 1043,
+        "key": "next_building"
+      },
+      {
+        "line": 1044,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "bead_turner_2": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1054,
+    "name": null,
+    "costs": [
+      {
+        "line": 1074,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1055,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1079,
+        "resolution": "scalar-alias",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 634,
+            "key": "bead_turner_piety_tier_2"
+          }
+        ],
+        "key": "monthly_piety",
+        "raw": "bead_turner_piety_tier_2",
+        "value": 0.04
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1090,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1089,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 638,
+                "key": "bead_turner_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need",
+            "value": 0.03
+          },
+          {
+            "line": 1094,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1093,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 65,
+                "key": "bead_turner_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1082,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1083,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1084,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1086,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1086,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1084,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1057,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1061,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1062,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1066,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1069,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1071,
+        "key": "can_construct"
+      },
+      {
+        "line": 1098,
+        "key": "on_complete"
+      },
+      {
+        "line": 1102,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bead_turner_3": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1112,
+    "name": null,
+    "costs": [
+      {
+        "line": 1132,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1113,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1137,
+        "resolution": "scalar-alias",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 635,
+            "key": "bead_turner_piety_tier_3"
+          }
+        ],
+        "key": "monthly_piety",
+        "raw": "bead_turner_piety_tier_3",
+        "value": 0.06
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1148,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1147,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 638,
+                "key": "bead_turner_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need",
+            "value": 0.03
+          },
+          {
+            "line": 1152,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1151,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 65,
+                "key": "bead_turner_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1140,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1141,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1142,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1144,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1144,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1142,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1115,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1119,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1120,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1124,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1127,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1129,
+        "key": "can_construct"
+      },
+      {
+        "line": 1156,
+        "key": "on_complete"
+      },
+      {
+        "line": 1160,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bead_turner_4": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1170,
+    "name": null,
+    "costs": [
+      {
+        "line": 1190,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1171,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1195,
+        "resolution": "scalar-alias",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 636,
+            "key": "bead_turner_piety_tier_4"
+          }
+        ],
+        "key": "monthly_piety",
+        "raw": "bead_turner_piety_tier_4",
+        "value": 0.08
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1206,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1205,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 638,
+                "key": "bead_turner_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need",
+            "value": 0.03
+          },
+          {
+            "line": 1210,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1209,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 65,
+                "key": "bead_turner_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1198,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1199,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1200,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1202,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1202,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1200,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1173,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1177,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1178,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1182,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1185,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1187,
+        "key": "can_construct"
+      },
+      {
+        "line": 1214,
+        "key": "on_complete"
+      },
+      {
+        "line": 1218,
+        "key": "next_building"
+      }
+    ]
+  },
+  "bead_turner_5": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1228,
+    "name": "珠子工坊 V",
+    "costs": [
+      {
+        "line": 1248,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1229,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1253,
+        "resolution": "scalar-alias",
+        "name": "虔诚",
+        "scope": "character_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 637,
+            "key": "bead_turner_piety_tier_5"
+          }
+        ],
+        "key": "monthly_piety",
+        "raw": "bead_turner_piety_tier_5",
+        "value": 0.1
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1264,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1263,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 638,
+                "key": "bead_turner_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need",
+            "value": 0.03
+          },
+          {
+            "line": 1268,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1267,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 65,
+                "key": "bead_turner_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "bead_turner_woodland_tax_per_amber_need_tribal",
+            "value": 0.015
+          }
+        ],
+        "line": 1256,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1257,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1258,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1260,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1260,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1258,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1231,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1235,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1236,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1240,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1243,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1245,
+        "key": "can_construct"
+      },
+      {
+        "line": 1272,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "amber_oil_maker_1": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1285,
+    "name": "琥珀油工坊",
+    "costs": [
+      {
+        "line": 1299,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1286,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1303,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 639,
+                "key": "amber_oil_maker_woodland_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1302,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1301,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1307,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 66,
+                "key": "amber_oil_maker_woodland_tax_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1306,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1305,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1317,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 644,
+                "key": "amber_oil_maker_medicaments_output_per_amber_need"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "amber_oil_maker_medicaments_output_per_amber_need",
+            "value": 5
+          },
+          {
+            "line": 1318,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 645,
+                "key": "amber_oil_maker_prosperity_per_amber_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "amber_oil_maker_prosperity_per_amber_need",
+            "value": 0.01
+          }
+        ],
+        "line": 1312,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1313,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1314,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1314,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1288,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1291,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1294,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1296,
+        "key": "can_construct"
+      },
+      {
+        "line": 1322,
+        "key": "on_complete"
+      },
+      {
+        "line": 1326,
+        "key": "next_building"
+      },
+      {
+        "line": 1327,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "amber_oil_maker_2": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1340,
+    "name": null,
+    "costs": [
+      {
+        "line": 1356,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1341,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1360,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 640,
+                "key": "amber_oil_maker_woodland_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1359,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1358,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1364,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 67,
+                "key": "amber_oil_maker_woodland_tax_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1363,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1362,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1376,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 644,
+                "key": "amber_oil_maker_medicaments_output_per_amber_need"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "amber_oil_maker_medicaments_output_per_amber_need",
+            "value": 5
+          },
+          {
+            "line": 1377,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 645,
+                "key": "amber_oil_maker_prosperity_per_amber_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "amber_oil_maker_prosperity_per_amber_need",
+            "value": 0.01
+          }
+        ],
+        "line": 1369,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1370,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1371,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1373,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1373,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1371,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1343,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1344,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1348,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1351,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1353,
+        "key": "can_construct"
+      },
+      {
+        "line": 1381,
+        "key": "on_complete"
+      },
+      {
+        "line": 1385,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_oil_maker_3": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1398,
+    "name": null,
+    "costs": [
+      {
+        "line": 1414,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1399,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1418,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 641,
+                "key": "amber_oil_maker_woodland_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1417,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1416,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1422,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 68,
+                "key": "amber_oil_maker_woodland_tax_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1421,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1420,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1434,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 644,
+                "key": "amber_oil_maker_medicaments_output_per_amber_need"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "amber_oil_maker_medicaments_output_per_amber_need",
+            "value": 5
+          },
+          {
+            "line": 1435,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 645,
+                "key": "amber_oil_maker_prosperity_per_amber_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "amber_oil_maker_prosperity_per_amber_need",
+            "value": 0.01
+          }
+        ],
+        "line": 1427,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1428,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1429,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1431,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1431,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1429,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1401,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1402,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1406,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1409,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1411,
+        "key": "can_construct"
+      },
+      {
+        "line": 1439,
+        "key": "on_complete"
+      },
+      {
+        "line": 1443,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_oil_maker_4": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1456,
+    "name": null,
+    "costs": [
+      {
+        "line": 1472,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1457,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1476,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 642,
+                "key": "amber_oil_maker_woodland_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1475,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1474,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1480,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 69,
+                "key": "amber_oil_maker_woodland_tax_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1479,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1478,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1492,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 644,
+                "key": "amber_oil_maker_medicaments_output_per_amber_need"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "amber_oil_maker_medicaments_output_per_amber_need",
+            "value": 5
+          },
+          {
+            "line": 1493,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 645,
+                "key": "amber_oil_maker_prosperity_per_amber_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "amber_oil_maker_prosperity_per_amber_need",
+            "value": 0.01
+          }
+        ],
+        "line": 1485,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1486,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1487,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1489,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1489,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1487,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1459,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1460,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1464,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1467,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1469,
+        "key": "can_construct"
+      },
+      {
+        "line": 1497,
+        "key": "on_complete"
+      },
+      {
+        "line": 1501,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_oil_maker_5": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1514,
+    "name": "琥珀油工坊 V",
+    "costs": [
+      {
+        "line": 1530,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1515,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1534,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 643,
+                "key": "amber_oil_maker_woodland_tax_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1533,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1532,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1538,
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 70,
+                "key": "amber_oil_maker_woodland_tax_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_oil_maker_woodland_tax_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1537,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1536,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1550,
+            "resolution": "scalar-alias",
+            "name": "药物生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 644,
+                "key": "amber_oil_maker_medicaments_output_per_amber_need"
+              }
+            ],
+            "key": "trade_good_medicaments_production_add",
+            "raw": "amber_oil_maker_medicaments_output_per_amber_need",
+            "value": 5
+          },
+          {
+            "line": 1551,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 645,
+                "key": "amber_oil_maker_prosperity_per_amber_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "amber_oil_maker_prosperity_per_amber_need",
+            "value": 0.01
+          }
+        ],
+        "line": 1543,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1544,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1545,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1547,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1547,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1545,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1517,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1518,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1522,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1525,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1527,
+        "key": "can_construct"
+      },
+      {
+        "line": 1555,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "amber_carver_1": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1571,
+    "name": "琥珀雕刻师",
+    "costs": [
+      {
+        "line": 1585,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1572,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1588,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 646,
+            "key": "amber_carver_prosperity_tier_1"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "amber_carver_prosperity_tier_1",
+        "value": 0.01
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1599,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1598,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 651,
+                "key": "amber_carver_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need",
+            "value": 0.04
+          },
+          {
+            "line": 1603,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1602,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 71,
+                "key": "amber_carver_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need_tribal",
+            "value": 0.02
+          }
+        ],
+        "line": 1593,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1594,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1595,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1595,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1574,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1577,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1580,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1582,
+        "key": "can_construct"
+      },
+      {
+        "line": 1607,
+        "key": "on_complete"
+      },
+      {
+        "line": 1611,
+        "key": "next_building"
+      },
+      {
+        "line": 1612,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "amber_carver_2": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1622,
+    "name": null,
+    "costs": [
+      {
+        "line": 1638,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1623,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1641,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 647,
+            "key": "amber_carver_prosperity_tier_2"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "amber_carver_prosperity_tier_2",
+        "value": 0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1654,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1653,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 651,
+                "key": "amber_carver_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need",
+            "value": 0.04
+          },
+          {
+            "line": 1658,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1657,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 71,
+                "key": "amber_carver_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need_tribal",
+            "value": 0.02
+          }
+        ],
+        "line": 1646,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1647,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1648,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1650,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1650,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1648,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1625,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1626,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1630,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1633,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1635,
+        "key": "can_construct"
+      },
+      {
+        "line": 1662,
+        "key": "on_complete"
+      },
+      {
+        "line": 1666,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_carver_3": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1676,
+    "name": null,
+    "costs": [
+      {
+        "line": 1692,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1677,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1695,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 648,
+            "key": "amber_carver_prosperity_tier_3"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "amber_carver_prosperity_tier_3",
+        "value": 0.03
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1708,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1707,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 651,
+                "key": "amber_carver_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need",
+            "value": 0.04
+          },
+          {
+            "line": 1712,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1711,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 71,
+                "key": "amber_carver_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need_tribal",
+            "value": 0.02
+          }
+        ],
+        "line": 1700,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1701,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1702,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1704,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1704,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1702,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1679,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1680,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1684,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1687,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1689,
+        "key": "can_construct"
+      },
+      {
+        "line": 1716,
+        "key": "on_complete"
+      },
+      {
+        "line": 1720,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_carver_4": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1730,
+    "name": null,
+    "costs": [
+      {
+        "line": 1746,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1731,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1749,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 649,
+            "key": "amber_carver_prosperity_tier_4"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "amber_carver_prosperity_tier_4",
+        "value": 0.04
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1762,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1761,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 651,
+                "key": "amber_carver_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need",
+            "value": 0.04
+          },
+          {
+            "line": 1766,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1765,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 71,
+                "key": "amber_carver_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need_tribal",
+            "value": 0.02
+          }
+        ],
+        "line": 1754,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1755,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1756,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1758,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1758,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1756,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1733,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1734,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1738,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1741,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1743,
+        "key": "can_construct"
+      },
+      {
+        "line": 1770,
+        "key": "on_complete"
+      },
+      {
+        "line": 1774,
+        "key": "next_building"
+      }
+    ]
+  },
+  "amber_carver_5": {
+    "path": "common/buildings/resource_district_buildings/amber_district_buildings.txt",
+    "line": 1784,
+    "name": "琥珀雕刻师 V",
+    "costs": [
+      {
+        "line": 1800,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1785,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1803,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 650,
+            "key": "amber_carver_prosperity_tier_5"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "amber_carver_prosperity_tier_5",
+        "value": 0.05
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1816,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1815,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 651,
+                "key": "amber_carver_woodland_tax_per_amber_need"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need",
+            "value": 0.04
+          },
+          {
+            "line": 1820,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1819,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "野地税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 71,
+                "key": "amber_carver_woodland_tax_per_amber_need_tribal"
+              }
+            ],
+            "key": "monthly_woodland_tax",
+            "raw": "amber_carver_woodland_tax_per_amber_need_tribal",
+            "value": 0.02
+          }
+        ],
+        "line": 1808,
+        "tests": [
+          {
+            "v": "trade_good_amber",
+            "l": 1809,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1810,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1812,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "琥珀"
+        ],
+        "times": {
+          "line": 1812,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_amber"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1810,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1787,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1788,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1792,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1795,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1797,
+        "key": "can_construct"
+      },
+      {
+        "line": 1824,
+        "key": "on_complete"
+      }
+    ]
+  }
+}

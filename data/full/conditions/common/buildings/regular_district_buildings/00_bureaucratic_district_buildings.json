@@ -1,0 +1,3223 @@
+{
+  "city_archive_1": {
+    "name": "城市档案馆",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 37,
+    "conditions": []
+  },
+  "city_archive_2": {
+    "name": "城市档案馆 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 76,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 80,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_archive_3": {
+    "name": "城市档案馆 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 116,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 120,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_archive_4": {
+    "name": "城市档案馆 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 156,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 160,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_archive_5": {
+    "name": "城市档案馆 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 196,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 199,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bureaucratic_mint_1": {
+    "name": "国家铸币厂",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 236,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：金属硬币）；不满足（已建有该建筑等级或更高等级：铸币厂）",
+        "line": 241,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "mint_building_unlock_early_medieval_trigger",
+            "v": "yes",
+            "line": 242,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_mint_tt",
+                "line": 244,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "mint_1",
+                    "line": 245,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 245,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 243,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 365,
+            "trigger": "mint_building_unlock_early_medieval_trigger"
+          }
+        ]
+      }
+    ]
+  },
+  "bureaucratic_mint_2": {
+    "name": "国家铸币厂 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 299,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 303,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：铸币厂）",
+        "line": 304,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_mint_tt",
+                "line": 306,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "mint_1",
+                    "line": 307,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 307,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 305,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bureaucratic_mint_3": {
+    "name": "国家铸币厂 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 364,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 368,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：铸币厂）",
+        "line": 369,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_mint_tt",
+                "line": 371,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "mint_1",
+                    "line": 372,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 372,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 370,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bureaucratic_mint_4": {
+    "name": "国家铸币厂 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 429,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 433,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：铸币厂）",
+        "line": 434,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_mint_tt",
+                "line": 436,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "mint_1",
+                    "line": 437,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 437,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 435,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "bureaucratic_mint_5": {
+    "name": "国家铸币厂 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 494,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 497,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：铸币厂）",
+        "line": 498,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_mint_tt",
+                "line": 500,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "mint_1",
+                    "line": 501,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 501,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 499,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "postmasters_office_1": {
+    "name": "邮政署办公室",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 559,
+    "conditions": []
+  },
+  "postmasters_office_2": {
+    "name": "邮政署办公室 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 607,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 611,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "postmasters_office_3": {
+    "name": "邮政署办公室 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 657,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 661,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "postmasters_office_4": {
+    "name": "邮政署办公室 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 707,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 711,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "postmasters_office_5": {
+    "name": "邮政署办公室 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 757,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 760,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "census_register_1": {
+    "name": "户籍档案库",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 807,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：行政制））时，改为至少 2 级",
+        "line": 812,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 813,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_administrative",
+                        "line": 816,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 816,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 815,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 818,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 814,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      }
+    ]
+  },
+  "census_register_2": {
+    "name": "户籍档案库 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 862,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：行政制））时，改为至少 2 级",
+        "line": 866,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 867,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_administrative",
+                        "line": 870,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 870,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 869,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 872,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 868,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      }
+    ]
+  },
+  "census_register_3": {
+    "name": "户籍档案库 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 918,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 922,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "census_register_4": {
+    "name": "户籍档案库 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 966,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 970,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "census_register_5": {
+    "name": "户籍档案库 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1014,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1017,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "college_of_arms_1": {
+    "name": "纹章院",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1062,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：封建制））时，改为至少 2 级",
+        "line": 1067,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 1068,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_feudal",
+                        "line": 1071,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 1071,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1070,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 1073,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1069,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 31,
+            "trigger": "feudal_government:government_is_feudal"
+          }
+        ]
+      }
+    ]
+  },
+  "college_of_arms_2": {
+    "name": "纹章院 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1105,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：封建制））时，改为至少 2 级",
+        "line": 1109,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 1110,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_feudal",
+                        "line": 1113,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 1113,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1112,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 1115,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 31,
+            "trigger": "feudal_government:government_is_feudal"
+          }
+        ]
+      }
+    ]
+  },
+  "college_of_arms_3": {
+    "name": "纹章院 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1148,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1152,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "college_of_arms_4": {
+    "name": "纹章院 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1183,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1187,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "college_of_arms_5": {
+    "name": "纹章院 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1218,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1221,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "printing_press_1": {
+    "name": "印刷厂",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1253,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1258,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：宫廷官员",
+        "line": 1259,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_court_officials",
+                "line": 1260,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 1260,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "printing_press_2": {
+    "name": "印刷厂 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1296,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1300,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：宫廷官员",
+        "line": 1301,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_court_officials",
+                "line": 1302,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 1302,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "printing_press_3": {
+    "name": "印刷厂 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1339,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1343,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：宫廷官员",
+        "line": 1344,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_court_officials",
+                "line": 1345,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 1345,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "printing_press_4": {
+    "name": "印刷厂 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1382,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1386,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：已解锁革新：宫廷官员",
+        "line": 1387,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_innovation",
+                "v": "innovation_court_officials",
+                "line": 1388,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 1388,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "printing_press_5": {
+    "name": "印刷厂 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1425,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1428,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "court_of_law_1": {
+    "name": "法院",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1467,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：共和制））时，改为至少 2 级",
+        "line": 1472,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 1473,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_republic",
+                        "line": 1476,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 1476,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1475,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 1478,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1474,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：法院）",
+        "line": 1481,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_court_of_law_tt",
+                "line": 1483,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_court_of_law_1",
+                    "line": 1484,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1484,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1482,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "court_of_law_2": {
+    "name": "法院 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1527,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "通常要求区划至少 3 级；满足（地产持有者：政体须具备该规则（原版赋予来源：共和制））时，改为至少 2 级",
+        "line": 1531,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": [
+          {
+            "k": "value",
+            "v": "3",
+            "line": 1532,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "k": "government_has_flag",
+                        "v": "government_is_republic",
+                        "line": 1535,
+                        "op": "="
+                      }
+                    ],
+                    "k": "scope:holder",
+                    "v": "{",
+                    "line": 1535,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1534,
+                "op": "="
+              },
+              {
+                "k": "value",
+                "v": "2",
+                "line": 1537,
+                "op": "="
+              }
+            ],
+            "k": "if",
+            "v": "{",
+            "line": 1533,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 123,
+            "trigger": "republic_government:government_is_republic"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：法院）",
+        "line": 1540,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_court_of_law_tt",
+                "line": 1542,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_court_of_law_1",
+                    "line": 1543,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1543,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1541,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "court_of_law_3": {
+    "name": "法院 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1587,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1591,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：法院）",
+        "line": 1592,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_court_of_law_tt",
+                "line": 1594,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_court_of_law_1",
+                    "line": 1595,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1595,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1593,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "court_of_law_4": {
+    "name": "法院 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1639,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1643,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：法院）",
+        "line": 1644,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_court_of_law_tt",
+                "line": 1646,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_court_of_law_1",
+                    "line": 1647,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1647,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1645,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "court_of_law_5": {
+    "name": "法院 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1691,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1694,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：法院）",
+        "line": 1695,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_court_of_law_tt",
+                "line": 1697,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_court_of_law_1",
+                    "line": 1698,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1698,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1696,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "notary_1": {
+    "name": "公证处",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1743,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1748,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：公证处）",
+        "line": 1749,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_notary_tt",
+                "line": 1751,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_notary_1",
+                    "line": 1752,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1752,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1750,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "notary_2": {
+    "name": "公证处 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1789,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1793,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：公证处）",
+        "line": 1794,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_notary_tt",
+                "line": 1796,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_notary_1",
+                    "line": 1797,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1797,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1795,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "notary_3": {
+    "name": "公证处 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1835,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1839,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：公证处）",
+        "line": 1840,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_notary_tt",
+                "line": 1842,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_notary_1",
+                    "line": 1843,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1843,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1841,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "notary_4": {
+    "name": "公证处 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1881,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1885,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：公证处）",
+        "line": 1886,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_notary_tt",
+                "line": 1888,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_notary_1",
+                    "line": 1889,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1889,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1887,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "notary_5": {
+    "name": "公证处 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1927,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 1930,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（已建有该建筑等级或更高等级：公证处）",
+        "line": 1931,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "text",
+                "v": "only_one_notary_tt",
+                "line": 1933,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_building_or_higher",
+                    "v": "guild_notary_1",
+                    "line": 1934,
+                    "op": "="
+                  }
+                ],
+                "k": "NOT",
+                "v": "{",
+                "line": 1934,
+                "op": "="
+              }
+            ],
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 1932,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "diwan_al_zimam_1": {
+    "name": "控制署",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 1973,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1978,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：氏族制）",
+        "line": 1979,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_clan",
+                "line": 1980,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 1980,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 218,
+            "trigger": "clan_government:government_is_clan"
+          }
+        ]
+      }
+    ]
+  },
+  "diwan_al_zimam_2": {
+    "name": "控制署 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2021,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2025,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：氏族制）",
+        "line": 2026,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_clan",
+                "line": 2027,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2027,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 218,
+            "trigger": "clan_government:government_is_clan"
+          }
+        ]
+      }
+    ]
+  },
+  "diwan_al_zimam_3": {
+    "name": "控制署 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2070,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2074,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：氏族制）",
+        "line": 2075,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_clan",
+                "line": 2076,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2076,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 218,
+            "trigger": "clan_government:government_is_clan"
+          }
+        ]
+      }
+    ]
+  },
+  "diwan_al_zimam_4": {
+    "name": "控制署 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2119,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2123,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：氏族制）",
+        "line": 2124,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_clan",
+                "line": 2125,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2125,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 218,
+            "trigger": "clan_government:government_is_clan"
+          }
+        ]
+      }
+    ]
+  },
+  "diwan_al_zimam_5": {
+    "name": "控制署 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2168,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2171,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：氏族制）",
+        "line": 2172,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_clan",
+                "line": 2173,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2173,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 218,
+            "trigger": "clan_government:government_is_clan"
+          }
+        ]
+      }
+    ]
+  },
+  "administrative_palace_1": {
+    "name": "行政宫",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2217,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2222,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "administrative_palace_2": {
+    "name": "行政宫 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2281,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2285,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "administrative_palace_3": {
+    "name": "行政宫 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2347,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2351,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "administrative_palace_4": {
+    "name": "行政宫 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2413,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2417,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "administrative_palace_5": {
+    "name": "行政宫 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2479,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2482,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "family_lineage_archive_1": {
+    "name": "家族谱系档案馆",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2547,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：所检查的文化须具备该规则（原版赋予来源：神话祖先）",
+        "line": 2552,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_cultural_parameter",
+                "v": "mystical_ancestors_lineage_archive",
+                "line": 2553,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 2553,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 897,
+            "trigger": "tradition_mystical_ancestors:mystical_ancestors_lineage_archive"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2559,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "family_lineage_archive_2": {
+    "name": "家族谱系档案馆 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2587,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 2591,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：所检查的文化须具备该规则（原版赋予来源：神话祖先）",
+        "line": 2592,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_cultural_parameter",
+                "v": "mystical_ancestors_lineage_archive",
+                "line": 2593,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 2593,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 897,
+            "trigger": "tradition_mystical_ancestors:mystical_ancestors_lineage_archive"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2599,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "family_lineage_archive_3": {
+    "name": "家族谱系档案馆 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2629,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2633,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：所检查的文化须具备该规则（原版赋予来源：神话祖先）",
+        "line": 2634,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_cultural_parameter",
+                "v": "mystical_ancestors_lineage_archive",
+                "line": 2635,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 2635,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 897,
+            "trigger": "tradition_mystical_ancestors:mystical_ancestors_lineage_archive"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2641,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "family_lineage_archive_4": {
+    "name": "家族谱系档案馆 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2671,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2675,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：所检查的文化须具备该规则（原版赋予来源：神话祖先）",
+        "line": 2676,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_cultural_parameter",
+                "v": "mystical_ancestors_lineage_archive",
+                "line": 2677,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 2677,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 897,
+            "trigger": "tradition_mystical_ancestors:mystical_ancestors_lineage_archive"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2683,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "family_lineage_archive_5": {
+    "name": "家族谱系档案馆 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2713,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2716,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "该对象的文化：所检查的文化须具备该规则（原版赋予来源：神话祖先）",
+        "line": 2717,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "has_cultural_parameter",
+                "v": "mystical_ancestors_lineage_archive",
+                "line": 2718,
+                "op": "="
+              }
+            ],
+            "k": "culture",
+            "v": "{",
+            "line": 2718,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/culture/traditions/00_ritual_traditions.txt",
+            "line": 897,
+            "trigger": "tradition_mystical_ancestors:mystical_ancestors_lineage_archive"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2724,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "capital_magistracy_1": {
+    "name": "首府政务区",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2754,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：行政制）",
+        "line": 2759,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2760,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2760,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：是独立统治者；本地块必须是地产持有者的领国首都地块；仅是该伯爵领的首府不够。",
+        "line": 2762,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2763,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2763,
+            "op": "="
+          },
+          {
+            "k": "scope:holder.capital_province",
+            "v": "this",
+            "line": 2764,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后要让本建筑继续生效，当前男爵领的地产持有者必须实行行政制、是独立统治者，并且其领国首都必须正好在这个地块。这三项须同时满足；仅是该伯爵领的首府不够，也不能用伯爵领头衔持有者或原建设者替代。原版也在判定能否建造时检查这组要求，不能把它只当首次建造条件。",
+        "line": 2766,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2768,
+                "op": "="
+              },
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2769,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 2770,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2767,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2773,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "capital_magistracy_2": {
+    "name": "首府政务区 II",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2820,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 2824,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：行政制）",
+        "line": 2825,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2826,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2826,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：是独立统治者；本地块必须是地产持有者的领国首都地块；仅是该伯爵领的首府不够。",
+        "line": 2828,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2829,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2829,
+            "op": "="
+          },
+          {
+            "k": "scope:holder.capital_province",
+            "v": "this",
+            "line": 2830,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后要让本建筑继续生效，当前男爵领的地产持有者必须实行行政制、是独立统治者，并且其领国首都必须正好在这个地块。这三项须同时满足；仅是该伯爵领的首府不够，也不能用伯爵领头衔持有者或原建设者替代。原版也在判定能否建造时检查这组要求，不能把它只当首次建造条件。",
+        "line": 2832,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2834,
+                "op": "="
+              },
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2835,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 2836,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2833,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2839,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "capital_magistracy_3": {
+    "name": "首府政务区 III",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2888,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 2892,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：行政制）",
+        "line": 2893,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2894,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2894,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：是独立统治者；本地块必须是地产持有者的领国首都地块；仅是该伯爵领的首府不够。",
+        "line": 2896,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2897,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2897,
+            "op": "="
+          },
+          {
+            "k": "scope:holder.capital_province",
+            "v": "this",
+            "line": 2898,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后要让本建筑继续生效，当前男爵领的地产持有者必须实行行政制、是独立统治者，并且其领国首都必须正好在这个地块。这三项须同时满足；仅是该伯爵领的首府不够，也不能用伯爵领头衔持有者或原建设者替代。原版也在判定能否建造时检查这组要求，不能把它只当首次建造条件。",
+        "line": 2900,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2902,
+                "op": "="
+              },
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2903,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 2904,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2901,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2907,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "capital_magistracy_4": {
+    "name": "首府政务区 IV",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 2956,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 2960,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：行政制）",
+        "line": 2961,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2962,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2962,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：是独立统治者；本地块必须是地产持有者的领国首都地块；仅是该伯爵领的首府不够。",
+        "line": 2964,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2965,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2965,
+            "op": "="
+          },
+          {
+            "k": "scope:holder.capital_province",
+            "v": "this",
+            "line": 2966,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后要让本建筑继续生效，当前男爵领的地产持有者必须实行行政制、是独立统治者，并且其领国首都必须正好在这个地块。这三项须同时满足；仅是该伯爵领的首府不够，也不能用伯爵领头衔持有者或原建设者替代。原版也在判定能否建造时检查这组要求，不能把它只当首次建造条件。",
+        "line": 2968,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 2970,
+                "op": "="
+              },
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 2971,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 2972,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 2969,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 2975,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "capital_magistracy_5": {
+    "name": "首府政务区 V",
+    "path": "common/buildings/regular_district_buildings/00_bureaucratic_district_buildings.txt",
+    "line": 3025,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "4",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 4 级",
+        "line": 3028,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：政体须具备该规则（原版赋予来源：行政制）",
+        "line": 3029,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 3030,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 3030,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地产持有者：是独立统治者；本地块必须是地产持有者的领国首都地块；仅是该伯爵领的首府不够。",
+        "line": 3032,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 3033,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 3033,
+            "op": "="
+          },
+          {
+            "k": "scope:holder.capital_province",
+            "v": "this",
+            "line": 3034,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "已建后要让本建筑继续生效，当前男爵领的地产持有者必须实行行政制、是独立统治者，并且其领国首都必须正好在这个地块。这三项须同时满足；仅是该伯爵领的首府不够，也不能用伯爵领头衔持有者或原建设者替代。原版也在判定能否建造时检查这组要求，不能把它只当首次建造条件。",
+        "line": 3036,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "c": [
+              {
+                "k": "government_has_flag",
+                "v": "government_is_administrative",
+                "line": 3038,
+                "op": "="
+              },
+              {
+                "k": "is_independent_ruler",
+                "v": "yes",
+                "line": 3039,
+                "op": "="
+              },
+              {
+                "k": "capital_province",
+                "v": "root",
+                "line": 3040,
+                "op": "="
+              }
+            ],
+            "k": "scope:holder",
+            "v": "{",
+            "line": 3037,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 647,
+            "trigger": "administrative_government:government_is_administrative"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 3043,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

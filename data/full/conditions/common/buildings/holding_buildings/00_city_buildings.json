@@ -1,0 +1,1139 @@
+{
+  "city_01": {
+    "name": "城市",
+    "path": "common/buildings/holding_buildings/00_city_buildings.txt",
+    "line": 15,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前男爵领对应地块同时在撒哈拉范围、是沙漠或沙漠山地、并列于原版19个受限走廊地块，才会被这一候选门槛排除；不能仅以沙漠地形或位于撒哈拉判定禁建。",
+        "line": 451,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "barony_cannot_construct_holding",
+            "v": "no",
+            "line": 452,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 240,
+            "trigger": "barony_cannot_construct_holding"
+          },
+          {
+            "path": "map_data/geographical_regions/geographical_region.txt",
+            "line": 330,
+            "trigger": "world_africa_sahara"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：部落制、村社制））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为部落））；不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：游牧制））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为游牧聚落））；不满足（地产持有者（存在时检查）：政体须具备该规则（原版赋予来源：牧民））；满足（不满足（该地块所属伯爵领：该伯爵领至少一个地块同时满足：地产类型为牧民营地））",
+        "line": 455,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 456,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_tribal_holding_in_county",
+            "v": "yes",
+            "line": 457,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_nomad",
+            "v": "no",
+            "line": 458,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_nomad_holding_in_county",
+            "v": "yes",
+            "line": 459,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_herder",
+            "v": "no",
+            "line": 460,
+            "op": "="
+          },
+          {
+            "k": "building_requirement_herder_holding_in_county",
+            "v": "yes",
+            "line": 461,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 51,
+            "trigger": "building_requirement_herder"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 57,
+            "trigger": "building_requirement_herder_holding_in_county"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 35,
+            "trigger": "building_requirement_nomad"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 41,
+            "trigger": "building_requirement_nomad_holding_in_county"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 25,
+            "trigger": "building_requirement_tribal_holding_in_county"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 917,
+            "trigger": "herder_government:government_is_herder"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 830,
+            "trigger": "nomad_government:government_is_nomadic"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "首建完工时一次性检查，不计入建筑的持续收益。封臣好感：伯爵领持有者须至少有一位地方主义封臣。脚本尝试让该持有者的封臣增加对该持有者的好感，修饰标称 +20，持续 10 年、逐步衰减、可以叠加。脚本在封臣循环里写有地方主义倾向，但未另设筛选范围，不能据此断言每个收到好感修饰的封臣都符合该倾向。曼荼罗虔诚：有施工付款角色时检查该角色，没有才改查伯爵领持有者。该角色须实行曼荼罗制、是家主，且家族具有「创造之相」。一次性虔诚脚本值按家族分档：社区 150、萌芽 300、修身养性 450、丰收 600、富足 750。建筑誓言：若伯爵领持有者已立建筑誓言且此地产区划存在，脚本向该区划发起三次随机建造；不等于新增三栋建筑，也不保证具体建成哪座。以上为脚本触发与标称结果，不是游戏实测到账。",
+        "line": 1293,
+        "complete": false,
+        "unknownKeys": [
+          "add_opinion",
+          "any_vassal",
+          "build_random_district_building",
+          "creator_mandala_built_regular_holding_piety_effect",
+          "custom_tooltip",
+          "district",
+          "every_vassal",
+          "has_character_modifier",
+          "modifier",
+          "target",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 1298,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 1297,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 1300,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1296,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_construction",
+                    "line": 1302,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 1305,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 1307,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_construction_opinion",
+                                "line": 1308,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 1306,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 1304,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 1303,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1295,
+                "op": "="
+              }
+            ],
+            "k": "county.holder",
+            "v": "{",
+            "line": 1294,
+            "op": "="
+          },
+          {
+            "k": "creator_mandala_built_regular_holding_piety_effect",
+            "v": "yes",
+            "line": 1315,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_character_modifier",
+                            "v": "oath_of_buildings",
+                            "line": 1322,
+                            "op": "="
+                          }
+                        ],
+                        "k": "county.holder",
+                        "v": "{",
+                        "line": 1321,
+                        "op": "="
+                      },
+                      {
+                        "k": "exists",
+                        "v": "holding_district",
+                        "line": 1324,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 1320,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "save_scope_as",
+                        "v": "oath_holding_district",
+                        "line": 1326,
+                        "op": "="
+                      }
+                    ],
+                    "k": "holding_district",
+                    "v": "{",
+                    "line": 1326,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1327,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1327,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1328,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1328,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "district",
+                        "v": "scope:oath_holding_district",
+                        "line": 1329,
+                        "op": "="
+                      }
+                    ],
+                    "k": "build_random_district_building",
+                    "v": "{",
+                    "line": 1329,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 1319,
+                "op": "="
+              }
+            ],
+            "k": "hidden_effect",
+            "v": "{",
+            "line": 1318,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_02": {
+    "name": "城市 II",
+    "path": "common/buildings/holding_buildings/00_city_buildings.txt",
+    "line": 1540,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 1977,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 1978,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（不满足（该对象的文化：所检查的文化须具备该规则（原版赋予来源：共和制传承、乡土观念））），则（满足（该对象的文化：文化达到中世纪早期或更晚时期））；前述分支均不适用时（该对象的文化：所检查的文化须具备该规则（原版赋予来源：共和制传承、乡土观念））",
+        "line": 1980,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "next_level_cities",
+                            "line": 1985,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 1984,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 1983,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 1982,
+                "op": "="
+              },
+              {
+                "k": "building_holding_early_medieval_trigger",
+                "v": "yes",
+                "line": 1989,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 1981,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_cultural_parameter",
+                    "v": "next_level_cities",
+                    "line": 1993,
+                    "op": "="
+                  }
+                ],
+                "k": "culture",
+                "v": "{",
+                "line": 1992,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 1991,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 734,
+            "trigger": "building_holding_early_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 2327,
+            "trigger": "tradition_parochialism:next_level_cities"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 245,
+            "trigger": "tradition_republican_legacy:next_level_cities"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "升级完工时一次性检查，不计入建筑的持续收益。封臣好感：当前男爵领持有者须至少有一位地方主义封臣。脚本尝试让该持有者的封臣增加对该持有者的好感，修饰标称 +10，持续 10 年、逐步衰减、可以叠加。脚本在封臣循环里写有地方主义倾向，但未另设筛选范围，不能据此断言每个收到好感修饰的封臣都符合该倾向。曼荼罗虔诚：有施工付款角色时检查该角色，没有才改查伯爵领持有者。该角色须实行曼荼罗制、是家主，且家族具有「创造之相」。一次性虔诚脚本值按家族分档：社区 30、萌芽 60、修身养性 90、丰收 120、富足 150。以上为脚本触发与标称结果，不是游戏实测到账。",
+        "line": 2826,
+        "complete": false,
+        "unknownKeys": [
+          "add_opinion",
+          "any_vassal",
+          "creator_mandala_upgraded_regular_holding_piety_effect",
+          "custom_tooltip",
+          "every_vassal",
+          "modifier",
+          "target",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 2831,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 2830,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 2833,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 2829,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 2835,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 2838,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 2840,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 2841,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 2839,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 2837,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 2836,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 2828,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 2827,
+            "op": "="
+          },
+          {
+            "k": "creator_mandala_upgraded_regular_holding_piety_effect",
+            "v": "yes",
+            "line": 2848,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_03": {
+    "name": "城市 III",
+    "path": "common/buildings/holding_buildings/00_city_buildings.txt",
+    "line": 3052,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 3479,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 3480,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（不满足（该对象的文化：所检查的文化须具备该规则（原版赋予来源：共和制传承、乡土观念））），则（满足（该对象的文化：文化达到中世纪盛期或更晚时期））；前述分支均不适用时（满足（该对象的文化：文化达到中世纪早期或更晚时期））",
+        "line": 3482,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "next_level_cities",
+                            "line": 3487,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 3486,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 3485,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 3484,
+                "op": "="
+              },
+              {
+                "k": "building_holding_high_medieval_trigger",
+                "v": "yes",
+                "line": 3491,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 3483,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "building_holding_early_medieval_trigger",
+                "v": "yes",
+                "line": 3494,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 3493,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 734,
+            "trigger": "building_holding_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 737,
+            "trigger": "building_holding_high_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 2327,
+            "trigger": "tradition_parochialism:next_level_cities"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 245,
+            "trigger": "tradition_republican_legacy:next_level_cities"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "升级完工时一次性检查，不计入建筑的持续收益。封臣好感：当前男爵领持有者须至少有一位地方主义封臣。脚本尝试让该持有者的封臣增加对该持有者的好感，修饰标称 +10，持续 10 年、逐步衰减、可以叠加。脚本在封臣循环里写有地方主义倾向，但未另设筛选范围，不能据此断言每个收到好感修饰的封臣都符合该倾向。曼荼罗虔诚：有施工付款角色时检查该角色，没有才改查伯爵领持有者。该角色须实行曼荼罗制、是家主，且家族具有「创造之相」。一次性虔诚脚本值按家族分档：社区 30、萌芽 60、修身养性 90、丰收 120、富足 150。以上为脚本触发与标称结果，不是游戏实测到账。",
+        "line": 4326,
+        "complete": false,
+        "unknownKeys": [
+          "add_opinion",
+          "any_vassal",
+          "creator_mandala_upgraded_regular_holding_piety_effect",
+          "custom_tooltip",
+          "every_vassal",
+          "modifier",
+          "target",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 4331,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 4330,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 4333,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 4329,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 4335,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 4338,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 4340,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 4341,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 4339,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 4337,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 4336,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 4328,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 4327,
+            "op": "="
+          },
+          {
+            "k": "creator_mandala_upgraded_regular_holding_piety_effect",
+            "v": "yes",
+            "line": 4348,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "city_04": {
+    "name": "城市 IV",
+    "path": "common/buildings/holding_buildings/00_city_buildings.txt",
+    "line": 4548,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查该持有者的政体：不能符合部落政体判定（原版的部落制、村社制均被排除）。不改查所属伯爵领的头衔持有者。",
+        "line": 4975,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_tribal",
+            "v": "no",
+            "line": 4976,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 5,
+            "trigger": "building_requirement_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "若满足（不满足（该对象的文化：所检查的文化须具备该规则（原版赋予来源：共和制传承、乡土观念））），则（满足（该对象的文化：文化达到中世纪晚期或更晚时期））；前述分支均不适用时（满足（该对象的文化：文化达到中世纪盛期或更晚时期））",
+        "line": 4978,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "has_cultural_parameter",
+                            "v": "next_level_cities",
+                            "line": 4983,
+                            "op": "="
+                          }
+                        ],
+                        "k": "culture",
+                        "v": "{",
+                        "line": 4982,
+                        "op": "="
+                      }
+                    ],
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 4981,
+                    "op": "="
+                  }
+                ],
+                "k": "limit",
+                "v": "{",
+                "line": 4980,
+                "op": "="
+              },
+              {
+                "k": "building_holding_late_medieval_trigger",
+                "v": "yes",
+                "line": 4987,
+                "op": "="
+              }
+            ],
+            "k": "trigger_if",
+            "v": "{",
+            "line": 4979,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "k": "building_holding_high_medieval_trigger",
+                "v": "yes",
+                "line": 4990,
+                "op": "="
+              }
+            ],
+            "k": "trigger_else",
+            "v": "{",
+            "line": 4989,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 737,
+            "trigger": "building_holding_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 740,
+            "trigger": "building_holding_late_medieval_trigger"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 2327,
+            "trigger": "tradition_parochialism:next_level_cities"
+          },
+          {
+            "path": "common/culture/traditions/00_realm_traditions.txt",
+            "line": 245,
+            "trigger": "tradition_republican_legacy:next_level_cities"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "完工触发",
+        "scope": "完工事件；具体作用对象见下文",
+        "text": "升级完工时一次性检查，不计入建筑的持续收益。封臣好感：当前男爵领持有者须至少有一位地方主义封臣。脚本尝试让该持有者的封臣增加对该持有者的好感，修饰标称 +10，持续 10 年、逐步衰减、可以叠加。脚本在封臣循环里写有地方主义倾向，但未另设筛选范围，不能据此断言每个收到好感修饰的封臣都符合该倾向。曼荼罗虔诚：有施工付款角色时检查该角色，没有才改查伯爵领持有者。该角色须实行曼荼罗制、是家主，且家族具有「创造之相」。一次性虔诚脚本值按家族分档：社区 30、萌芽 60、修身养性 90、丰收 120、富足 150。以上为脚本触发与标称结果，不是游戏实测到账。",
+        "line": 5808,
+        "complete": false,
+        "unknownKeys": [
+          "add_opinion",
+          "any_vassal",
+          "creator_mandala_upgraded_regular_holding_piety_effect",
+          "custom_tooltip",
+          "every_vassal",
+          "modifier",
+          "target",
+          "vassal_stance"
+        ],
+        "sourceField": "on_complete",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 5813,
+                            "op": "="
+                          }
+                        ],
+                        "k": "any_vassal",
+                        "v": "{",
+                        "line": 5812,
+                        "op": "="
+                      },
+                      {
+                        "k": "save_temporary_scope_as",
+                        "v": "holder_scope",
+                        "line": 5815,
+                        "op": "="
+                      }
+                    ],
+                    "k": "limit",
+                    "v": "{",
+                    "line": 5811,
+                    "op": "="
+                  },
+                  {
+                    "k": "custom_tooltip",
+                    "v": "parochial_vassal_approves_holding_upgrade",
+                    "line": 5817,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "c": [
+                          {
+                            "k": "vassal_stance",
+                            "v": "parochial",
+                            "line": 5820,
+                            "op": "="
+                          },
+                          {
+                            "c": [
+                              {
+                                "k": "target",
+                                "v": "prev",
+                                "line": 5822,
+                                "op": "="
+                              },
+                              {
+                                "k": "modifier",
+                                "v": "parochial_approves_holding_upgrade_opinion",
+                                "line": 5823,
+                                "op": "="
+                              }
+                            ],
+                            "k": "add_opinion",
+                            "v": "{",
+                            "line": 5821,
+                            "op": "="
+                          }
+                        ],
+                        "k": "every_vassal",
+                        "v": "{",
+                        "line": 5819,
+                        "op": "="
+                      }
+                    ],
+                    "k": "hidden_effect",
+                    "v": "{",
+                    "line": 5818,
+                    "op": "="
+                  }
+                ],
+                "k": "if",
+                "v": "{",
+                "line": 5810,
+                "op": "="
+              }
+            ],
+            "k": "barony.holder",
+            "v": "{",
+            "line": 5809,
+            "op": "="
+          },
+          {
+            "k": "creator_mandala_upgraded_regular_holding_piety_effect",
+            "v": "yes",
+            "line": 5830,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

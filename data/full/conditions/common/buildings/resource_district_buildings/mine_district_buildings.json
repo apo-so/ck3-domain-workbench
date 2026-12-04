@@ -1,0 +1,1298 @@
+{
+  "mine_tier_1": {
+    "name": "矿井",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 15,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "本地块所属伯爵领须有铁、铜、金、银、宝石、明矾或玉的任一种潜力；仅有盐潜力时，须同一伯爵领至少有一块地已存在特建盐矿。",
+        "line": 18,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_iron",
+                    "line": 20,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 20,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_copper",
+                    "line": 21,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 21,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 22,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 22,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 23,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 23,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 24,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 24,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_alum",
+                    "line": 25,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 25,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 26,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 26,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_salt",
+                    "line": 28,
+                    "op": "="
+                  },
+                  {
+                    "c": [
+                      {
+                        "k": "has_building_with_flag",
+                        "v": "special_mine_salt",
+                        "line": 29,
+                        "op": "="
+                      }
+                    ],
+                    "k": "any_county_province",
+                    "v": "{",
+                    "line": 29,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 27,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 19,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 37,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_2": {
+    "name": "矿井 II",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 121,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 128,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_3": {
+    "name": "矿井 III",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 217,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：勘探）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 220,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_early_medieval_trigger",
+            "v": "yes",
+            "line": 221,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 222,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 625,
+            "trigger": "building_mineral_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 226,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_4": {
+    "name": "矿井 IV",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 316,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：勘探）；满足（至少满足一项（已建有该建筑等级或更高等级：城堡 II；已建有该建筑等级或更高等级：城市 II；已建有该建筑等级或更高等级：神殿 II；已建有该建筑等级或更高等级：城墙修院；已建有该建筑等级或更高等级：部落建筑））",
+        "line": 319,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_early_medieval_trigger",
+            "v": "yes",
+            "line": 320,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_2_trigger",
+            "v": "yes",
+            "line": 321,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 625,
+            "trigger": "building_mineral_early_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 100,
+            "trigger": "holding_district_level_2_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 325,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_5": {
+    "name": "矿井 V",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 415,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 418,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_high_medieval_trigger",
+            "v": "yes",
+            "line": 419,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 420,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 628,
+            "trigger": "building_mineral_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 424,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_6": {
+    "name": "矿井 VI",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 514,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：先进磨坊）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 III；已建有该建筑等级或更高等级：城市 III；已建有该建筑等级或更高等级：神殿 III；已建有该建筑等级或更高等级：寺庙建筑群）））",
+        "line": 523,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_high_medieval_trigger",
+            "v": "yes",
+            "line": 524,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_3_trigger",
+            "v": "yes",
+            "line": 525,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 628,
+            "trigger": "building_mineral_high_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 113,
+            "trigger": "holding_district_level_3_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 529,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_7": {
+    "name": "矿井 VII",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 619,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：深井采矿）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 622,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_late_medieval_trigger",
+            "v": "yes",
+            "line": 623,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 624,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 631,
+            "trigger": "building_mineral_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 628,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_8": {
+    "name": "矿井 VIII",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 718,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：深井采矿）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 727,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_late_medieval_trigger",
+            "v": "yes",
+            "line": 728,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 729,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 631,
+            "trigger": "building_mineral_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 733,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_9": {
+    "name": "矿井 IX",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 823,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：深井采矿）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 826,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_late_medieval_trigger",
+            "v": "yes",
+            "line": 827,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 828,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 631,
+            "trigger": "building_mineral_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 832,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "mine_tier_10": {
+    "name": "矿井 X",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 922,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造／升级（游戏显示未达条件）",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "满足（该对象的文化：已解锁革新：深井采矿）；满足（若满足（已建有该建筑等级或更高等级：部落建筑），则（已建有该建筑等级或更高等级：部落建筑 II）；前述分支均不适用时（至少满足一项（已建有该建筑等级或更高等级：城堡 IV；已建有该建筑等级或更高等级：城市 IV；已建有该建筑等级或更高等级：神殿 IV；已建有该建筑等级或更高等级：圣所要塞）））",
+        "line": 925,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_late_medieval_trigger",
+            "v": "yes",
+            "line": 926,
+            "op": "="
+          },
+          {
+            "k": "holding_district_level_4_trigger",
+            "v": "yes",
+            "line": 927,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 631,
+            "trigger": "building_mineral_late_medieval_trigger"
+          },
+          {
+            "path": "common/scripted_triggers/district_triggers.txt",
+            "line": 134,
+            "trigger": "holding_district_level_4_trigger"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 931,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "jewellers_workshop_1": {
+    "name": "珠宝匠作坊",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 1020,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（该地块所属伯爵领：本地具备商品生产潜力为黄金；该地块所属伯爵领：本地具备商品生产潜力为白银；该地块所属伯爵领：本地具备商品生产潜力为宝石；该地块所属伯爵领：本地具备商品生产潜力为玉石）",
+        "line": 1023,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1024,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 1026,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1026,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 1027,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1027,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 1028,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1028,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 1029,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1029,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1025,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1036,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "jewellers_workshop_2": {
+    "name": "珠宝匠作坊 II",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 1105,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "2",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 2 级",
+        "line": 1108,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（该地块所属伯爵领：本地具备商品生产潜力为黄金；该地块所属伯爵领：本地具备商品生产潜力为白银；该地块所属伯爵领：本地具备商品生产潜力为宝石；该地块所属伯爵领：本地具备商品生产潜力为玉石）",
+        "line": 1109,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1110,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 1112,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1112,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 1113,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1113,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 1114,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1114,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 1115,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1115,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1122,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "jewellers_workshop_3": {
+    "name": "珠宝匠作坊 III",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 1192,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1195,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（该地块所属伯爵领：本地具备商品生产潜力为黄金；该地块所属伯爵领：本地具备商品生产潜力为白银；该地块所属伯爵领：本地具备商品生产潜力为宝石；该地块所属伯爵领：本地具备商品生产潜力为玉石）",
+        "line": 1196,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1197,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 1199,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1199,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 1200,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1200,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 1201,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1201,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 1202,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1202,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1198,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1209,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "jewellers_workshop_4": {
+    "name": "珠宝匠作坊 IV",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 1279,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1282,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（该地块所属伯爵领：本地具备商品生产潜力为黄金；该地块所属伯爵领：本地具备商品生产潜力为白银；该地块所属伯爵领：本地具备商品生产潜力为宝石；该地块所属伯爵领：本地具备商品生产潜力为玉石）",
+        "line": 1283,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1284,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 1286,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1286,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 1287,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1287,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 1288,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1288,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 1289,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1289,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1285,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1296,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "jewellers_workshop_5": {
+    "name": "珠宝匠作坊 V",
+    "path": "common/buildings/resource_district_buildings/mine_district_buildings.txt",
+    "line": 1366,
+    "conditions": [
+      {
+        "op": "=",
+        "rawValue": "9",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 9 级",
+        "line": 1369,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "有当前地产持有者时，检查其政体不符合部落政体判定（原版部落制、村社制均被排除），不改查伯爵领头衔持有者；至少满足一项（该地块所属伯爵领：本地具备商品生产潜力为黄金；该地块所属伯爵领：本地具备商品生产潜力为白银；该地块所属伯爵领：本地具备商品生产潜力为宝石；该地块所属伯爵领：本地具备商品生产潜力为玉石）",
+        "line": 1370,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "building_requirement_non_tribal",
+            "v": "yes",
+            "line": 1371,
+            "op": "="
+          },
+          {
+            "c": [
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gold",
+                    "line": 1373,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1373,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_silver",
+                    "line": 1374,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1374,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_gems",
+                    "line": 1375,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1375,
+                "op": "="
+              },
+              {
+                "c": [
+                  {
+                    "k": "has_potential_for_trade_good",
+                    "v": "trade_good_type:trade_good_jade",
+                    "line": 1376,
+                    "op": "="
+                  }
+                ],
+                "k": "county",
+                "v": "{",
+                "line": 1376,
+                "op": "="
+              }
+            ],
+            "k": "OR",
+            "v": "{",
+            "line": 1372,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": [
+          {
+            "path": "common/scripted_triggers/00_building_requirement_triggers.txt",
+            "line": 17,
+            "trigger": "building_requirement_non_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 311,
+            "trigger": "tribal_government:government_is_tribal"
+          },
+          {
+            "path": "common/governments/00_government_types.txt",
+            "line": 408,
+            "trigger": "wanua_government:government_is_tribal"
+          }
+        ]
+      },
+      {
+        "op": "=",
+        "rawValue": "yes",
+        "phase": "失效后显示",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "是",
+        "line": 1383,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "show_disabled",
+        "ast": null,
+        "scriptedEvidence": []
+      }
+    ]
+  }
+}

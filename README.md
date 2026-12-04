@@ -23,3 +23,7 @@
 ## 反馈
 
 如果某个数字与游戏里看到的不同，请在 [Issues](https://github.com/apo-so/ck3-domain-workbench/issues) 留下区划、建筑、等级和游戏 Build；涉及条件收益时，再附上所选政体、供货份数或截图。
+
+## 从源码构建
+
+在仓库根目录运行 `python build.py` 或双击 `build.cmd`，即可同时生成完整版和轻量版。[构建、数据入口与回归说明](BUILDING.md)

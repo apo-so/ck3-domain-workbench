@@ -1,0 +1,7046 @@
+{
+  "salt_collectors_1": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 2,
+    "name": "采盐工",
+    "costs": [
+      {
+        "line": 25,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 3,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 28,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1629,
+            "key": "minor_salt_output_1"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "minor_salt_output_1",
+        "value": 10
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 32,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 413,
+                "key": "secondary_resource_building_income_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 31,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 30,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 36,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 39,
+                "key": "secondary_resource_building_income_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 35,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 34,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 5,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 13,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 16,
+        "key": "is_enabled"
+      },
+      {
+        "line": 20,
+        "key": "show_disabled"
+      },
+      {
+        "line": 22,
+        "key": "can_construct"
+      },
+      {
+        "line": 39,
+        "key": "on_complete"
+      },
+      {
+        "line": 43,
+        "key": "next_building"
+      },
+      {
+        "line": 44,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "salt_collectors_2": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 55,
+    "name": null,
+    "costs": [
+      {
+        "line": 71,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 56,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 74,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1630,
+            "key": "minor_salt_output_2"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "minor_salt_output_2",
+        "value": 20
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 78,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 414,
+                "key": "secondary_resource_building_income_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 77,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 76,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 82,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 40,
+                "key": "secondary_resource_building_income_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 81,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 80,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 58,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 62,
+        "key": "is_enabled"
+      },
+      {
+        "line": 66,
+        "key": "show_disabled"
+      },
+      {
+        "line": 68,
+        "key": "can_construct"
+      },
+      {
+        "line": 85,
+        "key": "on_complete"
+      },
+      {
+        "line": 89,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_collectors_3": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 100,
+    "name": null,
+    "costs": [
+      {
+        "line": 116,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 101,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 119,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1631,
+            "key": "minor_salt_output_3"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "minor_salt_output_3",
+        "value": 30
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 123,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 415,
+                "key": "secondary_resource_building_income_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 122,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 121,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 127,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 41,
+                "key": "secondary_resource_building_income_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "secondary_resource_building_income_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 126,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 125,
+        "key": "province_government_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 103,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 107,
+        "key": "is_enabled"
+      },
+      {
+        "line": 111,
+        "key": "show_disabled"
+      },
+      {
+        "line": 113,
+        "key": "can_construct"
+      },
+      {
+        "line": 130,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "salt_resource_building_1": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 144,
+    "name": "盐场",
+    "costs": [
+      {
+        "line": 164,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 145,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 167,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 168,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 212,
+            "key": "tier_1_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_1_main_resource",
+        "value": 60
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 172,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_1_main_income",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 171,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 170,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 176,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_1_main_income_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 175,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 174,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 179,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 180,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 181,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 178,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 188,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 186,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 187,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 185,
+        "key": "province_culture_modifier"
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 148,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 152,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 155,
+        "key": "is_enabled"
+      },
+      {
+        "line": 159,
+        "key": "show_disabled"
+      },
+      {
+        "line": 161,
+        "key": "can_construct"
+      },
+      {
+        "line": 191,
+        "key": "on_complete"
+      },
+      {
+        "line": 195,
+        "key": "next_building"
+      },
+      {
+        "line": 196,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "salt_resource_building_2": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 207,
+    "name": null,
+    "costs": [
+      {
+        "line": 222,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 208,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 225,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "1",
+        "value": 1
+      },
+      {
+        "line": 226,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 213,
+            "key": "tier_2_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_2_main_resource",
+        "value": 105
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 230,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_2_main_income",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 229,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 228,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 234,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_2_main_income_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 233,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 232,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 237,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 238,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 239,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 236,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 245,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 243,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 244,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 242,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 253,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 254,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 248,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 249,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 250,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 250,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 210,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 213,
+        "key": "is_enabled"
+      },
+      {
+        "line": 217,
+        "key": "show_disabled"
+      },
+      {
+        "line": 219,
+        "key": "can_construct"
+      },
+      {
+        "line": 259,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_3": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 271,
+    "name": null,
+    "costs": [
+      {
+        "line": 288,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 272,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 291,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 292,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 214,
+            "key": "tier_3_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_3_main_resource",
+        "value": 150
+      },
+      {
+        "line": 303,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 296,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_3_main_income",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 295,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 294,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 300,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_3_main_income_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 299,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 298,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 306,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 307,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 308,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 305,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 314,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 312,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 313,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 311,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 322,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 323,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 317,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 318,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 319,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 319,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 274,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 279,
+        "key": "is_enabled"
+      },
+      {
+        "line": 283,
+        "key": "show_disabled"
+      },
+      {
+        "line": 285,
+        "key": "can_construct"
+      },
+      {
+        "line": 328,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_4": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 340,
+    "name": null,
+    "costs": [
+      {
+        "line": 357,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 341,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 360,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "2",
+        "value": 2
+      },
+      {
+        "line": 361,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 215,
+            "key": "tier_4_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_4_main_resource",
+        "value": 195
+      },
+      {
+        "line": 372,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 365,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_4_main_income",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 364,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 363,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 369,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_4_main_income_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 368,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 367,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 375,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 376,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 377,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 374,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 383,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 408,
+                "key": "industrious_tradition_tax_bonus_low"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_low",
+            "value": 0.025
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 381,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 382,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 380,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 393,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 394,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 386,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 387,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 388,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 390,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 390,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 388,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 343,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 348,
+        "key": "is_enabled"
+      },
+      {
+        "line": 352,
+        "key": "show_disabled"
+      },
+      {
+        "line": 354,
+        "key": "can_construct"
+      },
+      {
+        "line": 399,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_5": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 411,
+    "name": "盐场 V",
+    "costs": [
+      {
+        "line": 428,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 412,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 431,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 432,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 216,
+            "key": "tier_5_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_5_main_resource",
+        "value": 240
+      },
+      {
+        "line": 443,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 436,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_5_main_income",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 435,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 434,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 440,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_5_main_income_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 439,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 438,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 446,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 447,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 448,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 445,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 454,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 452,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 453,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 451,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 464,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 465,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 457,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 458,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 459,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 461,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 461,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 459,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 414,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 419,
+        "key": "is_enabled"
+      },
+      {
+        "line": 423,
+        "key": "show_disabled"
+      },
+      {
+        "line": 425,
+        "key": "can_construct"
+      },
+      {
+        "line": 470,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_6": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 482,
+    "name": null,
+    "costs": [
+      {
+        "line": 499,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 429,
+            "key": "resource_district_normal_tier_6_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_6_cost",
+        "currency": "gold",
+        "value": 135
+      }
+    ],
+    "days": {
+      "line": 483,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 502,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "3",
+        "value": 3
+      },
+      {
+        "line": 503,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 217,
+            "key": "tier_6_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_6_main_resource",
+        "value": 285
+      },
+      {
+        "line": 514,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 507,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 375,
+                "key": "resource_tier_6_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_6_main_income",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 506,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 505,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 511,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 14,
+                "key": "resource_tier_6_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_6_main_income_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 510,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 509,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 517,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 518,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 519,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 516,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 525,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 523,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 524,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 522,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 535,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 536,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 528,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 529,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 530,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 532,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 532,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 530,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 485,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 490,
+        "key": "is_enabled"
+      },
+      {
+        "line": 494,
+        "key": "show_disabled"
+      },
+      {
+        "line": 496,
+        "key": "can_construct"
+      },
+      {
+        "line": 541,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_7": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 553,
+    "name": null,
+    "costs": [
+      {
+        "line": 570,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 430,
+            "key": "resource_district_normal_tier_7_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_7_cost",
+        "currency": "gold",
+        "value": 200
+      }
+    ],
+    "days": {
+      "line": 554,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 573,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 574,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 218,
+            "key": "tier_7_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_7_main_resource",
+        "value": 330
+      },
+      {
+        "line": 585,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 578,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 376,
+                "key": "resource_tier_7_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_7_main_income",
+            "value": 0.7
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 577,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 576,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 582,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 15,
+                "key": "resource_tier_7_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_7_main_income_tribal",
+            "value": 0.35
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 581,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 580,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 588,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 589,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 590,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 587,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 596,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 594,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 595,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 593,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 606,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 607,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 599,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 600,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 601,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 603,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 603,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 601,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 556,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 561,
+        "key": "is_enabled"
+      },
+      {
+        "line": 565,
+        "key": "show_disabled"
+      },
+      {
+        "line": 567,
+        "key": "can_construct"
+      },
+      {
+        "line": 612,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_8": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 624,
+    "name": null,
+    "costs": [
+      {
+        "line": 641,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 431,
+            "key": "resource_district_normal_tier_8_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_8_cost",
+        "currency": "gold",
+        "value": 300
+      }
+    ],
+    "days": {
+      "line": 625,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 644,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 645,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 219,
+            "key": "tier_8_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_8_main_resource",
+        "value": 375
+      },
+      {
+        "line": 656,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 649,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 377,
+                "key": "resource_tier_8_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_8_main_income",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 648,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 647,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 653,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 16,
+                "key": "resource_tier_8_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_8_main_income_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 652,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 651,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 659,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 660,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 661,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 658,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 667,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 409,
+                "key": "industrious_tradition_tax_bonus_mid"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_mid",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 665,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 666,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 664,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 677,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 678,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 670,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 671,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 672,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 674,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 674,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 672,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 627,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 632,
+        "key": "is_enabled"
+      },
+      {
+        "line": 636,
+        "key": "show_disabled"
+      },
+      {
+        "line": 638,
+        "key": "can_construct"
+      },
+      {
+        "line": 683,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_9": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 695,
+    "name": null,
+    "costs": [
+      {
+        "line": 712,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 432,
+            "key": "resource_district_normal_tier_9_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_9_cost",
+        "currency": "gold",
+        "value": 450
+      }
+    ],
+    "days": {
+      "line": 696,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 715,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 716,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 220,
+            "key": "tier_9_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_9_main_resource",
+        "value": 420
+      },
+      {
+        "line": 727,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 720,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 378,
+                "key": "resource_tier_9_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_9_main_income",
+            "value": 0.9
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 719,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 718,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 724,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 17,
+                "key": "resource_tier_9_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_9_main_income_tribal",
+            "value": 0.45
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 723,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 722,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 730,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 731,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 732,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 729,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 738,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 736,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 737,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 735,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 748,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 749,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 741,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 742,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 743,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 745,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 745,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 743,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 698,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 703,
+        "key": "is_enabled"
+      },
+      {
+        "line": 707,
+        "key": "show_disabled"
+      },
+      {
+        "line": 709,
+        "key": "can_construct"
+      },
+      {
+        "line": 754,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_resource_building_10": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 766,
+    "name": "盐场 X",
+    "costs": [
+      {
+        "line": 783,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 433,
+            "key": "resource_district_normal_tier_10_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_10_cost",
+        "currency": "gold",
+        "value": 675
+      }
+    ],
+    "days": {
+      "line": 767,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 786,
+        "resolution": "literal",
+        "name": "区划建筑槽位",
+        "scope": "province_modifier",
+        "key": "building_slots_for_host_district",
+        "raw": "4",
+        "value": 4
+      },
+      {
+        "line": 787,
+        "resolution": "scalar-alias",
+        "name": "盐生产量",
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 221,
+            "key": "tier_10_main_resource"
+          }
+        ],
+        "key": "trade_good_salt_production_add",
+        "raw": "tier_10_main_resource",
+        "value": 465
+      },
+      {
+        "line": 798,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1636,
+            "key": "salt_district_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "salt_district_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 791,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 379,
+                "key": "resource_tier_10_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_10_main_income",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 790,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 789,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 795,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 18,
+                "key": "resource_tier_10_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "resource_tier_10_main_income_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 794,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 793,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_mountain_production",
+            "l": 801,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 802,
+            "k": "terrain",
+            "o": "="
+          },
+          {
+            "v": "0.25",
+            "l": 803,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 800,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 809,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_culture_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 410,
+                "key": "industrious_tradition_tax_bonus_high"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "industrious_tradition_tax_bonus_high",
+            "value": 0.075
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "industrious_productivity_bonus",
+            "l": 807,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.1",
+            "l": 808,
+            "k": "trade_good_salt_production_mult",
+            "o": "="
+          }
+        ],
+        "line": 806,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 819,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1634,
+                "key": "salt_wood_salt_mult_per_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "salt_wood_salt_mult_per_need",
+            "value": 0.05
+          },
+          {
+            "line": 820,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 812,
+        "tests": [
+          {
+            "v": "trade_good_wood",
+            "l": 813,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 814,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 816,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "木料"
+        ],
+        "times": {
+          "line": 816,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_wood"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 814,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 769,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 774,
+        "key": "is_enabled"
+      },
+      {
+        "line": 778,
+        "key": "show_disabled"
+      },
+      {
+        "line": 780,
+        "key": "can_construct"
+      }
+    ]
+  },
+  "pan_smith_1": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 838,
+    "name": "炊具匠",
+    "costs": [
+      {
+        "line": 849,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 839,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 852,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1639,
+                "key": "pan_smith_income_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 370,
+                "key": "resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 851,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 850,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 856,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 417,
+                "key": "pan_smith_income_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 9,
+                "key": "resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_1_tribal",
+            "value": 0.05
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 855,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 854,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 863,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1644,
+                "key": "pan_smith_salt_mult_per_iron_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "pan_smith_salt_mult_per_iron_need",
+            "value": 0.05
+          },
+          {
+            "line": 864,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 858,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 859,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 860,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 860,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 841,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 844,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 846,
+        "key": "show_disabled"
+      },
+      {
+        "line": 847,
+        "key": "can_construct"
+      },
+      {
+        "line": 868,
+        "key": "on_complete"
+      },
+      {
+        "line": 870,
+        "key": "next_building"
+      },
+      {
+        "line": 871,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "pan_smith_2": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 882,
+    "name": null,
+    "costs": [
+      {
+        "line": 894,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 883,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 897,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1640,
+                "key": "pan_smith_income_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 371,
+                "key": "resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_2",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 896,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 895,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 901,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 418,
+                "key": "pan_smith_income_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 10,
+                "key": "resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_2_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 900,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 899,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 910,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1644,
+                "key": "pan_smith_salt_mult_per_iron_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "pan_smith_salt_mult_per_iron_need",
+            "value": 0.05
+          },
+          {
+            "line": 911,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 903,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 904,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 905,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 906,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": {
+          "line": 906,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 905,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 10
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 885,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 886,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 889,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 891,
+        "key": "show_disabled"
+      },
+      {
+        "line": 892,
+        "key": "can_construct"
+      },
+      {
+        "line": 915,
+        "key": "on_complete"
+      },
+      {
+        "line": 917,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pan_smith_3": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 928,
+    "name": null,
+    "costs": [
+      {
+        "line": 940,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 929,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 943,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1641,
+                "key": "pan_smith_income_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 372,
+                "key": "resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_3",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 942,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 941,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 947,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 419,
+                "key": "pan_smith_income_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 11,
+                "key": "resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_3_tribal",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 946,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 945,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 956,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1644,
+                "key": "pan_smith_salt_mult_per_iron_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "pan_smith_salt_mult_per_iron_need",
+            "value": 0.05
+          },
+          {
+            "line": 957,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 949,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 950,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 951,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 952,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": {
+          "line": 952,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 951,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 15
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 931,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 932,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 935,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 937,
+        "key": "show_disabled"
+      },
+      {
+        "line": 938,
+        "key": "can_construct"
+      },
+      {
+        "line": 961,
+        "key": "on_complete"
+      },
+      {
+        "line": 963,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pan_smith_4": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 974,
+    "name": null,
+    "costs": [
+      {
+        "line": 986,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 975,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 989,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1642,
+                "key": "pan_smith_income_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 373,
+                "key": "resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_4",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 988,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 987,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 993,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 420,
+                "key": "pan_smith_income_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 12,
+                "key": "resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_4_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 992,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 991,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1002,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1644,
+                "key": "pan_smith_salt_mult_per_iron_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "pan_smith_salt_mult_per_iron_need",
+            "value": 0.05
+          },
+          {
+            "line": 1003,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 995,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 996,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 997,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 998,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": {
+          "line": 998,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 997,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 977,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 978,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 981,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 983,
+        "key": "show_disabled"
+      },
+      {
+        "line": 984,
+        "key": "can_construct"
+      },
+      {
+        "line": 1007,
+        "key": "on_complete"
+      },
+      {
+        "line": 1009,
+        "key": "next_building"
+      }
+    ]
+  },
+  "pan_smith_5": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1020,
+    "name": "炊具匠 V",
+    "costs": [
+      {
+        "line": 1032,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1021,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1035,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1643,
+                "key": "pan_smith_income_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 374,
+                "key": "resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_5",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1034,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1033,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1039,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 421,
+                "key": "pan_smith_income_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 13,
+                "key": "resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_mining_tax",
+            "raw": "pan_smith_income_tier_5_tribal",
+            "value": 0.25
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1038,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1037,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1048,
+            "resolution": "scalar-alias",
+            "name": "盐生产量",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1644,
+                "key": "pan_smith_salt_mult_per_iron_need"
+              }
+            ],
+            "key": "trade_good_salt_production_mult",
+            "raw": "pan_smith_salt_mult_per_iron_need",
+            "value": 0.05
+          },
+          {
+            "line": 1049,
+            "resolution": "scalar-alias",
+            "name": "采矿税",
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 406,
+                "key": "tax_mult_per_production_need"
+              }
+            ],
+            "key": "mining_tax_mult",
+            "raw": "tax_mult_per_production_need",
+            "value": 0.02
+          }
+        ],
+        "line": 1041,
+        "tests": [
+          {
+            "v": "trade_good_iron",
+            "l": 1042,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "metal_resource_need",
+            "l": 1043,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1044,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "铁"
+        ],
+        "times": {
+          "line": 1044,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_iron"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1043,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 22,
+              "key": "metal_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "metal_resource_need",
+          "value": 5
+        },
+        "scale": null,
+        "total_amount": 25
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1023,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1024,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1027,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1029,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1030,
+        "key": "can_construct"
+      },
+      {
+        "line": 1053,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "sack_basket_weavers_1": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1066,
+    "name": "麻袋与篮筐编织匠",
+    "costs": [
+      {
+        "line": 1077,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1067,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [
+      {
+        "line": 1079,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1647,
+            "key": "sack_basket_weavers_prosperity_tier_1"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "sack_basket_weavers_prosperity_tier_1",
+        "value": 0.01
+      },
+      {
+        "line": 1082,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1653,
+            "key": "sack_basket_weavers_salt_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "sack_basket_weavers_salt_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1089,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1652,
+                "key": "sack_basket_weavers_prosperity_per_hemp_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "sack_basket_weavers_prosperity_per_hemp_need",
+            "value": 0.002
+          }
+        ],
+        "line": 1084,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1085,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1086,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1086,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1069,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1072,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1074,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1075,
+        "key": "can_construct"
+      },
+      {
+        "line": 1093,
+        "key": "on_complete"
+      },
+      {
+        "line": 1095,
+        "key": "next_building"
+      },
+      {
+        "line": 1096,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "sack_basket_weavers_2": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1104,
+    "name": null,
+    "costs": [
+      {
+        "line": 1116,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1105,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [
+      {
+        "line": 1118,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1648,
+            "key": "sack_basket_weavers_prosperity_tier_2"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "sack_basket_weavers_prosperity_tier_2",
+        "value": 0.02
+      },
+      {
+        "line": 1121,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1653,
+            "key": "sack_basket_weavers_salt_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "sack_basket_weavers_salt_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1130,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1652,
+                "key": "sack_basket_weavers_prosperity_per_hemp_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "sack_basket_weavers_prosperity_per_hemp_need",
+            "value": 0.002
+          }
+        ],
+        "line": 1123,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1124,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1125,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1126,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1126,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1125,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1107,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1108,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1111,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1113,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1114,
+        "key": "can_construct"
+      },
+      {
+        "line": 1134,
+        "key": "on_complete"
+      },
+      {
+        "line": 1136,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sack_basket_weavers_3": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1144,
+    "name": null,
+    "costs": [
+      {
+        "line": 1156,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1145,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [
+      {
+        "line": 1158,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1649,
+            "key": "sack_basket_weavers_prosperity_tier_3"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "sack_basket_weavers_prosperity_tier_3",
+        "value": 0.03
+      },
+      {
+        "line": 1161,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1653,
+            "key": "sack_basket_weavers_salt_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "sack_basket_weavers_salt_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1170,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1652,
+                "key": "sack_basket_weavers_prosperity_per_hemp_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "sack_basket_weavers_prosperity_per_hemp_need",
+            "value": 0.002
+          }
+        ],
+        "line": 1163,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1164,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1165,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1166,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1166,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1165,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1147,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1148,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1151,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1153,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1154,
+        "key": "can_construct"
+      },
+      {
+        "line": 1174,
+        "key": "on_complete"
+      },
+      {
+        "line": 1176,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sack_basket_weavers_4": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1184,
+    "name": null,
+    "costs": [
+      {
+        "line": 1196,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1185,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [
+      {
+        "line": 1198,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1650,
+            "key": "sack_basket_weavers_prosperity_tier_4"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "sack_basket_weavers_prosperity_tier_4",
+        "value": 0.04
+      },
+      {
+        "line": 1201,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1653,
+            "key": "sack_basket_weavers_salt_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "sack_basket_weavers_salt_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1210,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1652,
+                "key": "sack_basket_weavers_prosperity_per_hemp_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "sack_basket_weavers_prosperity_per_hemp_need",
+            "value": 0.002
+          }
+        ],
+        "line": 1203,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1204,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1205,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1206,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1206,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1205,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1187,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1188,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1191,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1193,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1194,
+        "key": "can_construct"
+      },
+      {
+        "line": 1214,
+        "key": "on_complete"
+      },
+      {
+        "line": 1216,
+        "key": "next_building"
+      }
+    ]
+  },
+  "sack_basket_weavers_5": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1224,
+    "name": "麻袋与篮筐编织匠 V",
+    "costs": [
+      {
+        "line": 1236,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1225,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [
+      {
+        "line": 1238,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "province_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1651,
+            "key": "sack_basket_weavers_prosperity_tier_5"
+          }
+        ],
+        "key": "prosperity_growth",
+        "raw": "sack_basket_weavers_prosperity_tier_5",
+        "value": 0.05
+      },
+      {
+        "line": 1241,
+        "resolution": "scalar-alias",
+        "name": "盐购买价格",
+        "scope": "market_modifier",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 1653,
+            "key": "sack_basket_weavers_salt_buy_price_mult"
+          }
+        ],
+        "key": "trade_good_salt_buy_price_mult",
+        "raw": "sack_basket_weavers_salt_buy_price_mult",
+        "value": -0.02
+      }
+    ],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1250,
+            "resolution": "scalar-alias",
+            "name": null,
+            "scope": "province_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1652,
+                "key": "sack_basket_weavers_prosperity_per_hemp_need"
+              }
+            ],
+            "key": "prosperity_growth",
+            "raw": "sack_basket_weavers_prosperity_per_hemp_need",
+            "value": 0.002
+          }
+        ],
+        "line": 1243,
+        "tests": [
+          {
+            "v": "trade_good_hemp",
+            "l": 1244,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1245,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1246,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "麻"
+        ],
+        "times": {
+          "line": 1246,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_hemp"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1245,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1227,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1228,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1231,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1233,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1234,
+        "key": "can_construct"
+      },
+      {
+        "line": 1254,
+        "key": "on_complete"
+      }
+    ]
+  },
+  "salt_taxation_office_1": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1264,
+    "name": "盐税署",
+    "costs": [
+      {
+        "line": 1287,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 424,
+            "key": "resource_district_normal_tier_1_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_1_cost",
+        "currency": "gold",
+        "value": 15
+      }
+    ],
+    "days": {
+      "line": 1265,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 42,
+          "key": "construction_time_6_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_6_months",
+      "value": 180
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1290,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1656,
+                "key": "salt_taxation_office_civic_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 382,
+                "key": "luxuries_resource_tier_1_main_income"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_1",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1289,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1288,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1294,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 422,
+                "key": "salt_taxation_office_civic_tax_tier_1_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 19,
+                "key": "luxuries_resource_tier_1_main_income_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_1_tribal",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1293,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1292,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1302,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1301,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1661,
+                "key": "salt_taxation_office_civic_tax_per_salt_need"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need",
+            "value": 0.05
+          },
+          {
+            "line": 1306,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1305,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 427,
+                "key": "salt_taxation_office_civic_tax_per_salt_need_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1296,
+        "tests": [
+          {
+            "v": "trade_good_salt",
+            "l": 1297,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1298,
+            "k": "amount",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "盐"
+        ],
+        "times": null,
+        "good": [
+          "trade_good_salt"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "no_explicit_multiplier",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1298,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": null
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1266,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1270,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1274,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1279,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1282,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1284,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1285,
+        "key": "can_construct"
+      },
+      {
+        "line": 1310,
+        "key": "on_complete"
+      },
+      {
+        "line": 1312,
+        "key": "next_building"
+      },
+      {
+        "line": 1313,
+        "key": "type_icon"
+      }
+    ]
+  },
+  "salt_taxation_office_2": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1322,
+    "name": null,
+    "costs": [
+      {
+        "line": 1346,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 425,
+            "key": "resource_district_normal_tier_2_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_2_cost",
+        "currency": "gold",
+        "value": 25
+      }
+    ],
+    "days": {
+      "line": 1323,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 43,
+          "key": "construction_time_9_months"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_9_months",
+      "value": 270
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1349,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1657,
+                "key": "salt_taxation_office_civic_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 383,
+                "key": "luxuries_resource_tier_2_main_income"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_2",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1348,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1347,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1353,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 423,
+                "key": "salt_taxation_office_civic_tax_tier_2_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 20,
+                "key": "luxuries_resource_tier_2_main_income_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_2_tribal",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1352,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1351,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1363,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1362,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1661,
+                "key": "salt_taxation_office_civic_tax_per_salt_need"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need",
+            "value": 0.05
+          },
+          {
+            "line": 1367,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1366,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 427,
+                "key": "salt_taxation_office_civic_tax_per_salt_need_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1355,
+        "tests": [
+          {
+            "v": "trade_good_salt",
+            "l": 1356,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1357,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "2",
+            "l": 1358,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "盐"
+        ],
+        "times": {
+          "line": 1358,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "2",
+          "value": 2
+        },
+        "good": [
+          "trade_good_salt"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1357,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 20
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1324,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1328,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1332,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1337,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1338,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1341,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1343,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1344,
+        "key": "can_construct"
+      },
+      {
+        "line": 1371,
+        "key": "on_complete"
+      },
+      {
+        "line": 1373,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_taxation_office_3": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1382,
+    "name": null,
+    "costs": [
+      {
+        "line": 1406,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 426,
+            "key": "resource_district_normal_tier_3_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_3_cost",
+        "currency": "gold",
+        "value": 40
+      }
+    ],
+    "days": {
+      "line": 1383,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 46,
+          "key": "construction_time_1_year"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_1_year",
+      "value": 365
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1409,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1658,
+                "key": "salt_taxation_office_civic_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 384,
+                "key": "luxuries_resource_tier_3_main_income"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_3",
+            "value": 0.6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1408,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1407,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1413,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 424,
+                "key": "salt_taxation_office_civic_tax_tier_3_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 21,
+                "key": "luxuries_resource_tier_3_main_income_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_3_tribal",
+            "value": 0.3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1412,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1411,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1423,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1422,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1661,
+                "key": "salt_taxation_office_civic_tax_per_salt_need"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need",
+            "value": 0.05
+          },
+          {
+            "line": 1427,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1426,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 427,
+                "key": "salt_taxation_office_civic_tax_per_salt_need_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1415,
+        "tests": [
+          {
+            "v": "trade_good_salt",
+            "l": 1416,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1417,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "3",
+            "l": 1418,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "盐"
+        ],
+        "times": {
+          "line": 1418,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "3",
+          "value": 3
+        },
+        "good": [
+          "trade_good_salt"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1417,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 30
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1384,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1388,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1392,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1397,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1398,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1401,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1403,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1404,
+        "key": "can_construct"
+      },
+      {
+        "line": 1431,
+        "key": "on_complete"
+      },
+      {
+        "line": 1433,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_taxation_office_4": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1442,
+    "name": null,
+    "costs": [
+      {
+        "line": 1466,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 427,
+            "key": "resource_district_normal_tier_4_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_4_cost",
+        "currency": "gold",
+        "value": 60
+      }
+    ],
+    "days": {
+      "line": 1443,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 47,
+          "key": "construction_time_2_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_2_years",
+      "value": 730
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1469,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1659,
+                "key": "salt_taxation_office_civic_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 385,
+                "key": "luxuries_resource_tier_4_main_income"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_4",
+            "value": 0.8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1468,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1467,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1473,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 425,
+                "key": "salt_taxation_office_civic_tax_tier_4_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 22,
+                "key": "luxuries_resource_tier_4_main_income_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_4_tribal",
+            "value": 0.4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1472,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1471,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1483,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1482,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1661,
+                "key": "salt_taxation_office_civic_tax_per_salt_need"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need",
+            "value": 0.05
+          },
+          {
+            "line": 1487,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1486,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 427,
+                "key": "salt_taxation_office_civic_tax_per_salt_need_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1475,
+        "tests": [
+          {
+            "v": "trade_good_salt",
+            "l": 1476,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1477,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "4",
+            "l": 1478,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "盐"
+        ],
+        "times": {
+          "line": 1478,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "4",
+          "value": 4
+        },
+        "good": [
+          "trade_good_salt"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1477,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 40
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1444,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1448,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1452,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1457,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1458,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1461,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1463,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1464,
+        "key": "can_construct"
+      },
+      {
+        "line": 1491,
+        "key": "on_complete"
+      },
+      {
+        "line": 1493,
+        "key": "next_building"
+      }
+    ]
+  },
+  "salt_taxation_office_5": {
+    "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
+    "line": 1502,
+    "name": "盐税署 V",
+    "costs": [
+      {
+        "line": 1526,
+        "resolution": "scalar-alias",
+        "name": null,
+        "scope": "construction",
+        "source": [
+          {
+            "path": "common/script_values/00_resource_building_values.txt",
+            "line": 428,
+            "key": "resource_district_normal_tier_5_cost"
+          }
+        ],
+        "key": "cost_gold",
+        "raw": "resource_district_normal_tier_5_cost",
+        "currency": "gold",
+        "value": 90
+      }
+    ],
+    "days": {
+      "line": 1503,
+      "resolution": "scalar-alias",
+      "name": null,
+      "scope": "construction",
+      "source": [
+        {
+          "path": "common/script_values/regular_building_values.txt",
+          "line": 48,
+          "key": "construction_time_3_years"
+        }
+      ],
+      "key": "construction_time",
+      "raw": "construction_time_3_years",
+      "value": 1095
+    },
+    "base": [],
+    "extra": [
+      {
+        "effects": [
+          {
+            "line": 1529,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1660,
+                "key": "salt_taxation_office_civic_tax_tier_5"
+              },
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 386,
+                "key": "luxuries_resource_tier_5_main_income"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_5",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1528,
+            "k": "not_parameter",
+            "o": "="
+          }
+        ],
+        "line": 1527,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1533,
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 426,
+                "key": "salt_taxation_office_civic_tax_tier_5_tribal"
+              },
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 23,
+                "key": "luxuries_resource_tier_5_main_income_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_tier_5_tribal",
+            "value": 0.5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_tribal",
+            "l": 1532,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 1531,
+        "key": "province_government_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 1543,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1542,
+                "k": "not_parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_resource_building_values.txt",
+                "line": 1661,
+                "key": "salt_taxation_office_civic_tax_per_salt_need"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need",
+            "value": 0.05
+          },
+          {
+            "line": 1547,
+            "tests": [
+              {
+                "v": "government_is_tribal",
+                "l": 1546,
+                "k": "parameter",
+                "o": "="
+              }
+            ],
+            "resolution": "scalar-alias",
+            "name": "民政税",
+            "scope": "province_government_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_tribal_resource_building_values.txt",
+                "line": 427,
+                "key": "salt_taxation_office_civic_tax_per_salt_need_tribal"
+              }
+            ],
+            "key": "monthly_civic_tax",
+            "raw": "salt_taxation_office_civic_tax_per_salt_need_tribal",
+            "value": 0.025
+          }
+        ],
+        "line": 1535,
+        "tests": [
+          {
+            "v": "trade_good_salt",
+            "l": 1536,
+            "k": "trade_good",
+            "o": "="
+          },
+          {
+            "v": "basic_resource_need",
+            "l": 1537,
+            "k": "amount",
+            "o": "="
+          },
+          {
+            "v": "5",
+            "l": 1538,
+            "k": "can_be_filled_multiple_times",
+            "o": "="
+          }
+        ],
+        "good_names": [
+          "盐"
+        ],
+        "times": {
+          "line": 1538,
+          "resolution": "literal",
+          "name": null,
+          "scope": "supply",
+          "key": "can_be_filled_multiple_times",
+          "raw": "5",
+          "value": 5
+        },
+        "good": [
+          "trade_good_salt"
+        ],
+        "key": "trade_good_need",
+        "cap_status": "explicit_per_rule",
+        "kind": "供货",
+        "scale_kind": null,
+        "need": {
+          "line": 1537,
+          "resolution": "scalar-alias",
+          "name": null,
+          "scope": "supply",
+          "source": [
+            {
+              "path": "common/script_values/00_resource_building_values.txt",
+              "line": 21,
+              "key": "basic_resource_need"
+            }
+          ],
+          "key": "amount",
+          "raw": "basic_resource_need",
+          "value": 10
+        },
+        "scale": null,
+        "total_amount": 50
+      }
+    ],
+    "warnings": [],
+    "unclassified": [],
+    "display": [
+      {
+        "line": 1504,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1508,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1512,
+        "key": "triggered_name"
+      },
+      {
+        "line": 1517,
+        "key": "district_level_requirement"
+      },
+      {
+        "line": 1518,
+        "key": "can_construct_potential"
+      },
+      {
+        "line": 1521,
+        "key": "can_construct_showing_failures_only"
+      },
+      {
+        "line": 1523,
+        "key": "show_disabled"
+      },
+      {
+        "line": 1524,
+        "key": "can_construct"
+      },
+      {
+        "line": 1551,
+        "key": "on_complete"
+      }
+    ]
+  }
+}
