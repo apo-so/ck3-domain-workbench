@@ -37,7 +37,7 @@ function reason(r){
  }).join(' · ');
 }
 function sumAdd(map,key,v){map.set(key,(map.get(key)||0)+v)}
-const ruleKey=r=>view==='general'?'g-'+encodeURIComponent(JSON.stringify([generalRequest.district,generalRequest.chain,r.fillIdentity||['level-only',generalRequest.n,r.line,r.identity]])):view+'-'+r.good+'-'+r.tests.map(t=>(t.exclude?'no':'yes')+t.ids.join('.')).join(':');
+const ruleKey=r=>view==='castle_training_grounds_1'&&r.good==='马'?view+'-马':view==='general'?'g-'+encodeURIComponent(JSON.stringify([generalRequest.district,generalRequest.chain,r.fillIdentity||['level-only',generalRequest.n,r.line,r.identity]])):view+'-'+r.good+'-'+r.tests.map(t=>(t.exclude?'no':'yes')+t.ids.join('.')).join(':');
 function quantityOf(r){return fills.get(ruleKey(r))??r.times}
 function normalizeFills(){
  for(const r of currentLevel().extra){

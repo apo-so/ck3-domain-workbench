@@ -249,7 +249,7 @@ window.renderGeneralBuilding=function(r){
 const r45OrigBuildingSheet=buildingSheet;
 window.buildingSheet=function(){
   const html=r45OrigBuildingSheet();
-  return isCastlePage()?batchBanner()+html:html;
+  return isCastlePage()&&view!==tgKey?batchBanner()+html:html;
 };
 const r45OrigSource=source;
 window.source=function(){
@@ -276,6 +276,7 @@ window.scenarioResults=function(summaryOnly,productionSnapshot){
 };
 const r45OrigRefreshScenario=refreshScenario;
 window.refreshScenario=function(){
+  if(view===tgKey)return tgRefresh();
   normalizeFills();
   if(view==='court'){const el=$('supplyResult');if(el)el.innerHTML=courtDemand();return;}
   const box=$('scenarioResults');

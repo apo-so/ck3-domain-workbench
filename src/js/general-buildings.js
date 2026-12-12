@@ -91,7 +91,7 @@ function aR31CountyCard(d){
 }
 function aR31CountyInput(event){
  const card=event.target?.closest?.("[data-ar31-county]");if(!card)return;const d=currentLevel();if(d?.id!==card.dataset.ar31County)return;
- const box=card.querySelector("[data-ar31-result]");if(!box)return;
+ const box=(card.closest(".spGrid")||card).querySelector("[data-ar31-result]");if(!box)return;
  box.innerHTML=aR31CountyResult(d,card.querySelector("[data-ar31-name]")?.value,card.querySelector("[data-ar31-member]")?.value,[...card.querySelectorAll("[data-ar31-culture]:checked")].map(x=>x.value));
 }
 document.addEventListener("input",aR31CountyInput);document.addEventListener("change",aR31CountyInput);

@@ -1,1 +1,1 @@
-if(!location.hash)history.replaceState(null,'','#v1/general-detail/k04b5it910r9psp/k0jmp6vp10xpui9/1');
+if(!location.hash)history.replaceState(null,'','#v1/k1vpi7x71ob2e53/1/rules');

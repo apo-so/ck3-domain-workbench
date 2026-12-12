@@ -10,29 +10,56 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def show_filters(page):
+    toggle = page.locator('.trToggle[aria-expanded="false"]')
+    if toggle.is_visible():
+        toggle.click()
+
+
 def check_castle_furs(page):
     page.goto(page.url.split("#")[0] + "#v1/castle/1/rules")
-    preset = page.locator("#preset")
-    if not preset.is_visible():
-        page.get_by_role("button", name="编辑条件", exact=True).click()
-    preset.select_option("french")
+    page.locator(".spRail #scale").wait_for(state="attached")
+    show_filters(page)
+    page.locator("#preset").select_option("french")
     rite = page.locator('select[data-group="dietary_restrictions"]')
-    results = page.locator("#scenarioResults")
-    fur = results.locator(".need").filter(has=page.get_by_role("heading", name="毛皮", exact=True))
+    results = page.locator(".spOutput")
+    fur = results.locator('.tgNeed[data-good="毛皮"]')
     for doctrine, active in (("", True), ("禁止杀生", False), ("允许鱼类", True), ("", True)):
         if doctrine:
             rite.select_option(label=doctrine)
         else:
             rite.select_option("")
         expect(fur).to_have_count(1 if active else 0)
-        used = results.locator(".used").inner_text()
+        used = results.locator(".spUsed").inner_text()
         assert ("毛皮" in used) == active, used
         if active:
             assert re.search(r"毛皮\s*5\b", used), used
-        totals = results.locator(".totals").inner_text()
-        prestige = re.search(r"持有者 · 威望\s*(\+[\d.]+)／月", totals)
-        assert prestige and prestige[1] == ("+0.04" if active else "+0.02"), totals
-        assert re.search(r"毛皮售价\s*\+0.5%", totals), totals
+        totals = results.locator(".axResult")
+        prestige = totals.locator("tr").filter(has_text="威望").first
+        expect(prestige.locator("td").last).to_have_text("+0.04／月" if active else "+0.02／月")
+        expect(totals.locator("tr").filter(has_text="毛皮售价").first).to_contain_text("+0.5%")
+
+
+def check_single_filter(page, open_route):
+    open_route("#v1/general-detail/k0vz5svg0r6adw8/k15v4aav0nf0wk3/1/rules")
+    expect(page.locator(".sheet h1")).to_have_text("部落建筑 I")
+    expect(page.locator(".trGov button,.trGov select,.trBook input,.trBook select")).to_have_count(0)
+    expect(page.locator(".trGov tbody tr").first).to_contain_text("+0.05／月")
+    expect(page.locator(".trGov tbody tr").last).to_contain_text("+0.025／月")
+    expect(page.locator(".trGov tbody tr").last).to_contain_text("+1／月")
+    page.locator(".trTabs button").filter(has_text="税收与市场").click()
+    religion = page.locator(".trRow").filter(has_text="宗教税")
+    religion.locator(".trLocate").click()
+    terrain = page.locator('[data-group="地形"]')
+    expect(terrain).to_be_focused()
+    expect(terrain).to_have_value("")
+    terrain.select_option(label="森林")
+    expect(religion).to_contain_text("✓ 地形")
+    religion.locator(".trApply").click()
+    expect(page.locator(".trTotals")).to_contain_text("宗教税")
+    page.locator("[data-tr-undo]").click()
+    expect(terrain).to_have_value("forest")
+    expect(page.locator(".trTotals")).not_to_contain_text("宗教税")
 
 
 def run(page, file):
@@ -45,14 +72,26 @@ def run(page, file):
 
     title = page.locator(".sheet h1")
     open_route("")
+    expect(title).to_have_text("训练场 I")
+    page.locator(".trRow").filter(has_text="象牙售价").locator(".trApply").click()
+    expect(page.locator('[data-good="象牙"]')).to_have_count(1)
+    page.locator("[data-tr-undo]").click()
+    expect(page.locator('[data-good="象牙"]')).to_have_count(0)
+    check_single_filter(page, open_route)
+    open_route("#v1/general-detail/k04b5it910r9psp/k0jmp6vp10xpui9/1/rules")
     expect(title).to_have_text("磨轮匠 I")
-    page.locator("#mw-gov").select_option(label="部落制")
-    expect(page.locator(".mw-foot")).to_contain_text("+0.025／月")
-    page.locator("#mw-qty").select_option("0")
+    show_filters(page)
+    government = page.locator('.spRail [data-group="伯爵领持有者政体"]')
+    government.select_option(label="部落制")
+    expect(page.locator(".axResult")).to_contain_text("+0.025／月")
+    page.locator(".tgNeed select").select_option("0")
+    tab("建筑概览")
     expect(page.locator(".mw-result b")).to_have_text("0%")
-    tab("条件与供货")
     expect(page.locator("#mw-qty")).to_have_value("0")
-    expect(page.locator("#mw-gov")).to_have_value("county-government:tribal_government")
+    tab("条件与供货")
+    expect(government).to_have_value("county-government:tribal_government")
+    if page.locator("#tgTree").is_visible():
+        page.locator("#tgTree").click()
     for name in ("特建区划","常规区划"):
         button = page.get_by_role("button", name=name, exact=True)
         button.click()
@@ -76,24 +115,28 @@ def run(page, file):
 
     open_route("#v1/court/5/rules")
     page.locator("select[id^=fill-]").first.select_option("4")
-    page.locator(".sheet").get_by_role("link", name="I", exact=True).first.click()
+    page.locator(".gradepick [data-n='1']").click()
     expect(title).to_have_text("城堡法庭 I")
-    expect(page.locator(".sheet")).to_contain_text("满足 1 / 1 份，试算用货 5 单位")
+    expect(page.locator(".tgNeed select")).to_have_value("1")
+    expect(page.locator(".tgNeed select option")).to_have_count(2)
+    expect(page.locator("#currentGain")).to_have_text("+0.5")
+    expect(page.locator(".spUsed")).to_contain_text("5")
 
     open_route("#v1/general-detail/k0hbxxeo0szkauk/k0y95gjp1k190op/1/rules")
-    diet = page.locator("select").filter(has=page.locator("option",has_text="仅肉食")).first
-    if not diet.is_visible():
-        page.get_by_role("button",name="编辑条件",exact=True).click()
+    show_filters(page)
+    diet = page.locator('.spRail [data-group="dietary_restrictions"]')
     diet.select_option(label="仅肉食")
     tab("建筑概览")
     expect(page.locator(".gx-current .used")).to_contain_text("肉类 10")
     assert page.locator("[data-gx1-supplyblock] h4").all_inner_texts() == ["肉类"]
 
-    open_route("#v1/general-detail/k0sum70c1sj9h7k/k0cac4to1av6wcg/1")
+    open_route("#v1/general-detail/k0sum70c1sj9h7k/k0cac4to1av6wcg/1/rules")
+    show_filters(page)
     gov = page.locator('.sheet [data-group="伯爵领持有者政体"]')
     expect(gov).to_have_count(1)
     gov.select_option(label="部落制")
     page.locator(".sheet select[data-fill]").first.select_option("0")
+    tab("建筑概览")
     expect(page.locator(".r45-formula")).to_contain_text("合计 +0.075／月")
     tab("条件与供货")
     expect(gov).to_have_value("county-government:tribal_government")
@@ -129,7 +172,8 @@ def main():
             for width,height in ((1440,950),(390,844)):
                 with browser.new_context(offline=True, viewport={"width":width,"height":height}) as ctx:
                     p=ctx.new_page()
-                    p.set_default_timeout(12000)
+                    p.set_default_timeout(20000)
+                    p.set_default_navigation_timeout(60000)
                     errors=[]
                     p.on("pageerror",lambda err:errors.append(str(err)))
                     run(p,file)

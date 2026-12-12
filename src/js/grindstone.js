@@ -41,6 +41,8 @@
   window.renderGeneralBuilding=function(r){
     if(!target(r))return orig(r);
     const v=levels[r.n-1], rules=r.section==='rules';
+    const stone=getGeneralLevel(r).extra.find(z=>z.good==='石料');
+    portions=fills.get(ruleKey(stone))??null;
     if(portions!==null)portions=Math.min(portions,v.cap??1);
     const head='<div class="workhead"><div><small>'+link('district/'+r.district,'采石区划')+'　›　附属建筑</small><h1>磨轮匠 <i>'+rom[r.n]+'</i></h1></div><div class="gradepick" role="group" aria-label="建筑等级">'+levels.map(x=>linkGrade(r,x)).join('')+'</div></div>';
     const stat='<div class="statstrip"><span>'+(r.n===1?'首建':'升级')+'基础造价 <b>'+v.gold+' 金</b></span><span>工期 <b>'+v.days+' 天</b></span></div>';
@@ -54,7 +56,9 @@
     return '<a class="pill" href="#'+esc(publicAlias.encode(generalRoute(r.district,r.chain,v.level,r.section)))+'" aria-current="'+(r.n===v.level?'page':'false')+'" aria-label="磨轮匠 '+rom[v.level]+' 级">'+rom[v.level]+'</a>';
   }
   function update(which,focus){
-    const r=generalRequest,v=levels[r.n-1]; const section=document.querySelector('[data-mw-'+which+']');
+    const r=generalRequest,v=levels[r.n-1];
+    if(which==='supply')fills.set(ruleKey(currentLevel().extra.find(z=>z.good==='石料')),portions);
+    const section=document.querySelector('[data-mw-'+which+']');
     section.innerHTML=which==='tax'?taxCard(v):supplyCard(v)+quick(v);
     const el=section.querySelector(focus);
     (el?.disabled?section.querySelector('#mw-qty'):el)?.focus({preventScroll:true});

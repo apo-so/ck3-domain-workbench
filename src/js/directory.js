@@ -195,6 +195,7 @@ function buildingSheet(){
  const header='<div class="workhead"><div><small>'+link('district/'+castleDistrict,'城堡地产区')+'　›　'+(castle?'主建筑':link(routeFor('castle'),'城堡')+'　›　附属建筑')+'</small><h1>'+esc(titles[view])+' <i>'+rom[n]+'</i></h1></div>'+levelBar(view,n)+'</div><div class="statstrip"><span>基础造价 <b>'+costs+'</b></span><span>工期 <b>'+d.days+' 天</b></span><span>'+(castle?'附属槽 <b>'+d.base.building_slots_for_host_district+' 格</b>':d.host?'最低宿主 <b>城堡 '+rom[d.host]+' 级</b>':'宿主 <b>城堡地产区</b>')+'</span></div>'+tabs();
  normalizeFills();
  const canAdjust=d.extra.length>0;
+ if(view===tgKey)return tgSheet(header,d,n);
  if(sectionTab==='rules'){
   return header+buildingGates(d,n)+(court?supply()+levelTable(n):canAdjust?rulesForCastle():card('条件与供货','本建筑本级没有商品需求或额外文化修正。'))+
   (castle?evidence(view,n,d):potentialRules(d)+annexSource(d));
@@ -208,7 +209,7 @@ function paint(){
  useScenarioForRoute(generalRequest);
  rememberTree();current={kind:view,n:generalRequest?.n||levelMemory[view]||1};
  document.documentElement.style.setProperty('--scene',activeDistrict!==castleDistrict?'linear-gradient(110deg,#254138,#50604b)':'url('+D.images[view==='court'?'sceneCourt':'sceneCastle']+')');
- $('app').innerHTML='<div class="workbench">'+directory()+'<article class="sheet">'+(view==='district'?districtSheet():generalRequest?renderGeneralBuilding(generalRequest):buildingSheet())+'</article></div>';
+ $('app').innerHTML='<div class="workbench">'+tgDirectory()+'<article class="sheet">'+(view==='district'?districtSheet():generalRequest?renderGeneralBuilding(generalRequest):buildingSheet())+'</article></div>';
  $('treeItems').scrollTop=scrollYByPage[directoryPage];
  document.title=(view==='district'?D.districts[activeDistrict].name:generalRequest?e29DocumentName(generalRequest,current.n):titles[view]+' '+rom[current.n])+' · 领地工作台';
 }
