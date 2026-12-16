@@ -150,7 +150,7 @@
       {
         "line": 453,
         "resolution": "literal",
-        "name": "区划建筑槽位",
+        "name": "区内附属建筑槽",
         "scope": "province_modifier",
         "key": "building_slots_for_host_district",
         "raw": "1",
@@ -161,6 +161,9 @@
         "resolution": "scalar-alias",
         "name": "城防等级",
         "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "great_building_fort_level_tier_1",
+        "value": 1,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -177,16 +180,16 @@
             "line": 309,
             "key": "great_fort_level_base"
           }
-        ],
-        "key": "fort_level",
-        "raw": "great_building_fort_level_tier_1",
-        "value": 1
+        ]
       },
       {
         "line": 455,
         "resolution": "scalar-alias",
         "name": "民政税",
         "scope": "province_modifier",
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_halved_tier_2",
+        "value": 0.1,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -213,10 +216,7 @@
             "line": 29,
             "key": "poor_tax_scale_addition_per_tier"
           }
-        ],
-        "key": "monthly_civic_tax",
-        "raw": "poor_building_tax_halved_tier_2",
-        "value": 0.1
+        ]
       },
       {
         "line": 456,
@@ -230,18 +230,18 @@
       {
         "line": 457,
         "resolution": "scalar-alias",
-        "name": "聚居地规模基准值",
+        "name": "聚落规模基准",
         "scope": "province_modifier",
+        "key": "province_size_baseline_add",
+        "raw": "castle_primary_province_size_baseline_tier_1",
+        "value": 5,
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 84,
-            "key": "holding_primary_province_size_baseline_tier_1"
+            "line": 89,
+            "key": "castle_primary_province_size_baseline_tier_1"
           }
-        ],
-        "key": "province_size_baseline_add",
-        "raw": "holding_primary_province_size_baseline_tier_1",
-        "value": 10
+        ]
       },
       {
         "line": 458,
@@ -257,6 +257,9 @@
         "resolution": "scalar-alias",
         "name": "驻扎兵士坚韧",
         "scope": "province_modifier",
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_2",
+        "value": 0.05,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -266,7 +269,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 844,
-            "key": "@low_maa_toughness_tier_2"
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1117,
+            "key": "low_maa_toughness_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -283,16 +291,16 @@
             "line": 150,
             "key": "low_toughness_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_toughness_mult",
-        "raw": "low_maa_toughness_tier_2",
-        "value": 0.05
+        ]
       },
       {
         "line": 460,
         "resolution": "scalar-alias",
         "name": "驻扎兵士伤害",
         "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_2",
+        "value": 0.05,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -302,7 +310,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 804,
-            "key": "@low_maa_damage_tier_2"
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1077,
+            "key": "low_maa_damage_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -319,16 +332,16 @@
             "line": 137,
             "key": "low_damage_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_damage_mult",
-        "raw": "low_maa_damage_tier_2",
-        "value": 0.05
+        ]
       },
       {
         "line": 461,
         "resolution": "scalar-alias",
         "name": "驻扎的攻城武器",
         "scope": "province_modifier",
+        "key": "stationed_siege_weapon_siege_value_mult",
+        "raw": "normal_maa_siege_value_tier_1",
+        "value": 0.1,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -338,17 +351,14 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 973,
-            "key": "@normal_maa_siege_value_tier_1"
+            "key": "normal_maa_siege_value_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 218,
             "key": "normal_siege_value_mult_base"
           }
-        ],
-        "key": "stationed_siege_weapon_siege_value_mult",
-        "raw": "normal_maa_siege_value_tier_1",
-        "value": 0.1
+        ]
       },
       {
         "line": 462,
@@ -358,6 +368,15 @@
         "key": "stationed_maa_control_value_add",
         "raw": "2",
         "value": 2
+      },
+      {
+        "line": 463,
+        "resolution": "literal",
+        "name": "控制力基准",
+        "scope": "province_modifier",
+        "key": "control_baseline_add",
+        "raw": "1",
+        "value": 1
       }
     ],
     "extra": [
@@ -861,6 +880,306 @@
         ],
         "line": 531,
         "key": "province_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "fur_trimmed_finery",
+            "l": 1355,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "fur_finery_price_mult",
+            "l": 1356,
+            "k": "trade_good_furs_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1354,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "spiced_cuisine",
+            "l": 1369,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1370,
+            "k": "trade_good_spices_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1368,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 1383,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1384,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1382,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_wine_imports",
+            "l": 1400,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1401,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1399,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_beer_imports",
+            "l": 1415,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1416,
+            "k": "trade_good_beer_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1414,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_gold_minting",
+            "l": 1430,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1431,
+            "k": "trade_good_gold_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1429,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "silver_ingot_currency",
+            "l": 1444,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1445,
+            "k": "trade_good_silver_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1443,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_porcelain_display",
+            "l": 1458,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1459,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1457,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_cloth_imports",
+            "l": 1472,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1473,
+            "k": "trade_good_textiles_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1471,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cattle_wealth",
+            "l": 1486,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1487,
+            "k": "trade_good_cattle_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1485,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tiefutu_iron_armor",
+            "l": 1500,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1501,
+            "k": "trade_good_iron_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1499,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_administrative",
+            "l": 1515,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1516,
+            "k": "trade_good_medicaments_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1514,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_feudal",
+            "l": 1529,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1530,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1528,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_wine_demand",
+            "l": 1543,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1544,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1542,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "training_grounds_cavalry_horse_need",
+            "l": 1558,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 1559,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 1557,
+        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -6839,62 +7158,48 @@
         "total_amount": 66
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "fur_trimmed_finery",
-            "l": 1355,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "fur_finery_price_mult",
-            "l": 1356,
-            "k": "trade_good_furs_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1354,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
-            "line": 1364,
+            "line": 1366,
             "resolution": "scalar-alias",
             "name": "威望",
             "scope": "character_modifier",
+            "key": "monthly_prestige",
+            "raw": "fur_finery_prestige",
+            "value": 0.02,
             "source": [
               {
                 "path": "common/script_values/00_resource_building_values.txt",
                 "line": 43,
                 "key": "fur_finery_prestige"
               }
-            ],
-            "key": "monthly_prestige",
-            "raw": "fur_finery_prestige",
-            "value": 0.02
+            ]
           }
         ],
-        "line": 1358,
+        "line": 1359,
         "tests": [
           {
             "v": "trade_good_furs",
-            "l": 1359,
+            "l": 1360,
             "k": "trade_good",
             "o": "="
           },
           {
             "v": "fur_finery_need",
-            "l": 1360,
+            "l": 1361,
             "k": "amount",
             "o": "="
           },
           {
             "v": "fur_trimmed_finery",
-            "l": 1361,
+            "l": 1362,
             "k": "culture_parameter",
+            "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 1363,
+            "k": "not_rite_parameter",
             "o": "="
           }
         ],
@@ -6910,10 +7215,13 @@
         "kind": "供货",
         "scale_kind": null,
         "need": {
-          "line": 1360,
+          "line": 1361,
           "resolution": "scalar-alias",
           "name": null,
           "scope": "supply",
+          "key": "amount",
+          "raw": "fur_finery_need",
+          "value": 5,
           "source": [
             {
               "path": "common/script_values/00_resource_building_values.txt",
@@ -6925,33 +7233,10 @@
               "line": 32,
               "key": "holding_district_resource_need"
             }
-          ],
-          "key": "amount",
-          "raw": "fur_finery_need",
-          "value": 5
+          ]
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "spiced_cuisine",
-            "l": 1369,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1370,
-            "k": "trade_good_spices_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1368,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7027,26 +7312,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_war_horses",
-            "l": 1383,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1384,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1382,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7172,26 +7437,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_wine_imports",
-            "l": 1400,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1401,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1399,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1410,
@@ -7271,26 +7516,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_beer_imports",
-            "l": 1415,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1416,
-            "k": "trade_good_beer_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1414,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7374,26 +7599,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_gold_minting",
-            "l": 1430,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1431,
-            "k": "trade_good_gold_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1429,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1439,
@@ -7467,26 +7672,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "silver_ingot_currency",
-            "l": 1444,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1445,
-            "k": "trade_good_silver_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1443,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7564,26 +7749,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_porcelain_display",
-            "l": 1458,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1459,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1457,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1467,
@@ -7657,26 +7822,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_cloth_imports",
-            "l": 1472,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1473,
-            "k": "trade_good_textiles_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1471,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7754,26 +7899,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "cattle_wealth",
-            "l": 1486,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1487,
-            "k": "trade_good_cattle_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1485,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1495,
@@ -7847,26 +7972,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tiefutu_iron_armor",
-            "l": 1500,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1501,
-            "k": "trade_good_iron_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1499,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -7960,26 +8065,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_administrative",
-            "l": 1515,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1516,
-            "k": "trade_good_medicaments_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1514,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1524,
@@ -8055,26 +8140,6 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_feudal",
-            "l": 1529,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1530,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1528,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 1538,
@@ -8148,26 +8213,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_wine_demand",
-            "l": 1543,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1544,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1542,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -8249,26 +8294,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "training_grounds_cavalry_horse_need",
-            "l": 1558,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 1559,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 1557,
-        "key": "market_culture_modifier"
       }
     ],
     "warnings": [],
@@ -8302,7 +8327,7 @@
   },
   "castle_02": {
     "path": "common/buildings/holding_buildings/00_castle_buildings.txt",
-    "line": 1590,
+    "line": 1592,
     "name": null,
     "costs": [
       {
@@ -8524,19 +8549,22 @@
         "value": 0.06
       },
       {
-        "line": 2000,
+        "line": 2002,
         "resolution": "literal",
-        "name": "区划建筑槽位",
+        "name": "区内附属建筑槽",
         "scope": "province_modifier",
         "key": "building_slots_for_host_district",
         "raw": "2",
         "value": 2
       },
       {
-        "line": 2001,
+        "line": 2003,
         "resolution": "scalar-alias",
         "name": "城防等级",
         "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "great_building_fort_level_tier_2",
+        "value": 4,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8563,16 +8591,16 @@
             "line": 314,
             "key": "great_fort_level_scale_addition_per_tier"
           }
-        ],
-        "key": "fort_level",
-        "raw": "great_building_fort_level_tier_2",
-        "value": 4
+        ]
       },
       {
-        "line": 2002,
+        "line": 2004,
         "resolution": "scalar-alias",
         "name": "民政税",
         "scope": "province_modifier",
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_halved_tier_4",
+        "value": 0.2,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8619,13 +8647,10 @@
             "line": 29,
             "key": "poor_tax_scale_addition_per_tier"
           }
-        ],
-        "key": "monthly_civic_tax",
-        "raw": "poor_building_tax_halved_tier_4",
-        "value": 0.2
+        ]
       },
       {
-        "line": 2003,
+        "line": 2005,
         "resolution": "literal",
         "name": "补给上限",
         "scope": "province_modifier",
@@ -8634,23 +8659,23 @@
         "value": 0.1
       },
       {
-        "line": 2004,
+        "line": 2006,
         "resolution": "scalar-alias",
-        "name": "聚居地规模基准值",
+        "name": "聚落规模基准",
         "scope": "province_modifier",
+        "key": "province_size_baseline_add",
+        "raw": "castle_primary_province_size_baseline_tier_2",
+        "value": 10,
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 85,
-            "key": "holding_primary_province_size_baseline_tier_2"
+            "line": 90,
+            "key": "castle_primary_province_size_baseline_tier_2"
           }
-        ],
-        "key": "province_size_baseline_add",
-        "raw": "holding_primary_province_size_baseline_tier_2",
-        "value": 20
+        ]
       },
       {
-        "line": 2005,
+        "line": 2007,
         "resolution": "literal",
         "name": "旅行危险",
         "scope": "province_modifier",
@@ -8659,10 +8684,13 @@
         "value": -10
       },
       {
-        "line": 2006,
+        "line": 2008,
         "resolution": "scalar-alias",
         "name": "驻扎兵士坚韧",
         "scope": "province_modifier",
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_3",
+        "value": 0.075,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8672,12 +8700,22 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 845,
-            "key": "@low_maa_toughness_tier_3"
+            "key": "low_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1118,
+            "key": "low_maa_toughness_tier_2"
           },
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 844,
             "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1117,
+            "key": "low_maa_toughness_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8699,16 +8737,16 @@
             "line": 150,
             "key": "low_toughness_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_toughness_mult",
-        "raw": "low_maa_toughness_tier_3",
-        "value": 0.075
+        ]
       },
       {
-        "line": 2007,
+        "line": 2009,
         "resolution": "scalar-alias",
         "name": "驻扎兵士伤害",
         "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_3",
+        "value": 0.075,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8718,12 +8756,22 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 805,
-            "key": "@low_maa_damage_tier_3"
+            "key": "low_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1078,
+            "key": "low_maa_damage_tier_2"
           },
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 804,
             "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1077,
+            "key": "low_maa_damage_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8745,16 +8793,16 @@
             "line": 137,
             "key": "low_damage_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_damage_mult",
-        "raw": "low_maa_damage_tier_3",
-        "value": 0.075
+        ]
       },
       {
-        "line": 2008,
+        "line": 2010,
         "resolution": "scalar-alias",
         "name": "驻扎的攻城武器",
         "scope": "province_modifier",
+        "key": "stationed_siege_weapon_siege_value_mult",
+        "raw": "normal_maa_siege_value_tier_2",
+        "value": 0.15,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8764,7 +8812,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 974,
-            "key": "@normal_maa_siege_value_tier_2"
+            "key": "normal_maa_siege_value_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1265,
+            "key": "normal_maa_siege_value_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -8781,19 +8834,25 @@
             "line": 224,
             "key": "normal_siege_value_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_siege_weapon_siege_value_mult",
-        "raw": "normal_maa_siege_value_tier_2",
-        "value": 0.15
+        ]
       },
       {
-        "line": 2009,
+        "line": 2011,
         "resolution": "literal",
         "name": "驻扎兵士控制力",
         "scope": "province_modifier",
         "key": "stationed_maa_control_value_add",
         "raw": "3",
         "value": 3
+      },
+      {
+        "line": 2012,
+        "resolution": "literal",
+        "name": "控制力基准",
+        "scope": "province_modifier",
+        "key": "control_baseline_add",
+        "raw": "2",
+        "value": 2
       }
     ],
     "extra": [
@@ -8856,6 +8915,777 @@
         ],
         "line": 1988,
         "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2770,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_culture_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "10",
+            "value": 10
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_fortifications_increase",
+            "l": 2769,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 2768,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2775,
+            "resolution": "literal",
+            "name": "威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_prestige",
+            "raw": "0.03",
+            "value": 0.03
+          },
+          {
+            "line": 2776,
+            "resolution": "literal",
+            "name": "宗族威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_dynasty_prestige",
+            "raw": "0.02",
+            "value": 0.02
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_grant_prestige",
+            "l": 2774,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 2773,
+        "key": "character_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2782,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "market_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          },
+          {
+            "line": 2783,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "guild_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "maritime_mercantilism_coastal_districts",
+            "l": 2780,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 2781,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 2779,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2789,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "additional_fort_level",
+            "raw": "2",
+            "value": 2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_holding_fort_level_in_jungle_bonus",
+            "l": 2787,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 2788,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2786,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2795,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "3",
+            "value": 3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "coastal_holdings_give_defensive_bonus",
+            "l": 2793,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 2794,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 2792,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2800,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1807,
+                "key": "poor_building_tax_halved_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_2",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 2798,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "forest",
+            "l": 2799,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2797,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2805,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1807,
+                "key": "poor_building_tax_halved_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_2",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 2803,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 2804,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2802,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2810,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1807,
+                "key": "poor_building_tax_halved_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_2",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 2808,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "taiga",
+            "l": 2809,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2807,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2815,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "4",
+            "value": 4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_castle_defender",
+            "l": 2813,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 2814,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2812,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2820,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_skirmishing_castle_skirmisher_control",
+            "l": 2818,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 2819,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2817,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2825,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 2823,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 2824,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2822,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2830,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 2828,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "desert_mountains",
+            "l": 2829,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 2827,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 2835,
+            "resolution": "literal",
+            "name": "每级奉献等级使民政税",
+            "scope": "province_rite_modifier",
+            "key": "civic_tax_per_piety_level",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tenet_tax_increase_per_piety_level",
+            "l": 2834,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 2833,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "fur_trimmed_finery",
+            "l": 2866,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "fur_finery_price_mult",
+            "l": 2867,
+            "k": "trade_good_furs_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2865,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "spiced_cuisine",
+            "l": 2881,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2882,
+            "k": "trade_good_spices_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2880,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 2895,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2896,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2894,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_wine_imports",
+            "l": 2913,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2914,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2912,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_beer_imports",
+            "l": 2929,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2930,
+            "k": "trade_good_beer_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2928,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_gold_minting",
+            "l": 2945,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2946,
+            "k": "trade_good_gold_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2944,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "silver_ingot_currency",
+            "l": 2960,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2961,
+            "k": "trade_good_silver_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2959,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_porcelain_display",
+            "l": 2975,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2976,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2974,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_cloth_imports",
+            "l": 2990,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 2991,
+            "k": "trade_good_textiles_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 2989,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cattle_wealth",
+            "l": 3005,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3006,
+            "k": "trade_good_cattle_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3004,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tiefutu_iron_armor",
+            "l": 3020,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3021,
+            "k": "trade_good_iron_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3019,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_administrative",
+            "l": 3036,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3037,
+            "k": "trade_good_medicaments_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3035,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_feudal",
+            "l": 3051,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3052,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3050,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_wine_demand",
+            "l": 3066,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3067,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3065,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "training_grounds_cavalry_horse_need",
+            "l": 3082,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 3083,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 3081,
+        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -14836,536 +15666,51 @@
       {
         "effects": [
           {
-            "line": 2770,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_culture_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "10",
-            "value": 10
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_fortifications_increase",
-            "l": 2769,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 2768,
-        "key": "province_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2775,
-            "resolution": "literal",
-            "name": "威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_prestige",
-            "raw": "0.03",
-            "value": 0.03
-          },
-          {
-            "line": 2776,
-            "resolution": "literal",
-            "name": "宗族威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_dynasty_prestige",
-            "raw": "0.02",
-            "value": 0.02
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_grant_prestige",
-            "l": 2774,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 2773,
-        "key": "character_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2782,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "market_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          },
-          {
-            "line": 2783,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "guild_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "maritime_mercantilism_coastal_districts",
-            "l": 2780,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 2781,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 2779,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2789,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "additional_fort_level",
-            "raw": "2",
-            "value": 2
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_holding_fort_level_in_jungle_bonus",
-            "l": 2787,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 2788,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2786,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2795,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "3",
-            "value": 3
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "coastal_holdings_give_defensive_bonus",
-            "l": 2793,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 2794,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 2792,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2800,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1807,
-                "key": "poor_building_tax_halved_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_2",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 2798,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "forest",
-            "l": 2799,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2797,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2805,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1807,
-                "key": "poor_building_tax_halved_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_2",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 2803,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 2804,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2802,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2810,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1807,
-                "key": "poor_building_tax_halved_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_2",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 2808,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "taiga",
-            "l": 2809,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2807,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2815,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "4",
-            "value": 4
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountaineer_ruralism_castle_defender",
-            "l": 2813,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 2814,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2812,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2820,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_skirmishing_castle_skirmisher_control",
-            "l": 2818,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 2819,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2817,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2825,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 2823,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 2824,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2822,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2830,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 2828,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "desert_mountains",
-            "l": 2829,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 2827,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2835,
-            "resolution": "literal",
-            "name": "每级奉献等级使民政税",
-            "scope": "province_rite_modifier",
-            "key": "civic_tax_per_piety_level",
-            "raw": "0.1",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tenet_tax_increase_per_piety_level",
-            "l": 2834,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 2833,
-        "key": "province_rite_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "fur_trimmed_finery",
-            "l": 2866,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "fur_finery_price_mult",
-            "l": 2867,
-            "k": "trade_good_furs_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2865,
-        "key": "market_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 2876,
+            "line": 2880,
             "resolution": "scalar-alias",
             "name": "威望",
             "scope": "character_modifier",
+            "key": "monthly_prestige",
+            "raw": "fur_finery_prestige",
+            "value": 0.02,
             "source": [
               {
                 "path": "common/script_values/00_resource_building_values.txt",
                 "line": 43,
                 "key": "fur_finery_prestige"
               }
-            ],
-            "key": "monthly_prestige",
-            "raw": "fur_finery_prestige",
-            "value": 0.02
+            ]
           }
         ],
-        "line": 2869,
+        "line": 2872,
         "tests": [
           {
             "v": "trade_good_furs",
-            "l": 2870,
+            "l": 2873,
             "k": "trade_good",
             "o": "="
           },
           {
             "v": "fur_finery_need",
-            "l": 2871,
+            "l": 2874,
             "k": "amount",
             "o": "="
           },
           {
             "v": "fur_trimmed_finery",
-            "l": 2872,
+            "l": 2875,
             "k": "culture_parameter",
             "o": "="
           },
           {
+            "v": "leather_forbidden",
+            "l": 2876,
+            "k": "not_rite_parameter",
+            "o": "="
+          },
+          {
             "v": "2",
-            "l": 2873,
+            "l": 2877,
             "k": "can_be_filled_multiple_times",
             "o": "="
           }
@@ -15374,7 +15719,7 @@
           "毛皮"
         ],
         "times": {
-          "line": 2873,
+          "line": 2877,
           "resolution": "literal",
           "name": null,
           "scope": "supply",
@@ -15390,10 +15735,13 @@
         "kind": "供货",
         "scale_kind": null,
         "need": {
-          "line": 2871,
+          "line": 2874,
           "resolution": "scalar-alias",
           "name": null,
           "scope": "supply",
+          "key": "amount",
+          "raw": "fur_finery_need",
+          "value": 5,
           "source": [
             {
               "path": "common/script_values/00_resource_building_values.txt",
@@ -15405,33 +15753,10 @@
               "line": 32,
               "key": "holding_district_resource_need"
             }
-          ],
-          "key": "amount",
-          "raw": "fur_finery_need",
-          "value": 5
+          ]
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "spiced_cuisine",
-            "l": 2881,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2882,
-            "k": "trade_good_spices_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2880,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -15507,26 +15832,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_war_horses",
-            "l": 2895,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2896,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2894,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -15666,26 +15971,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_wine_imports",
-            "l": 2913,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2914,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2912,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 2924,
@@ -15779,26 +16064,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_beer_imports",
-            "l": 2929,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2930,
-            "k": "trade_good_beer_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2928,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -15896,26 +16161,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_gold_minting",
-            "l": 2945,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2946,
-            "k": "trade_good_gold_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2944,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 2955,
@@ -16003,26 +16248,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "silver_ingot_currency",
-            "l": 2960,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2961,
-            "k": "trade_good_silver_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2959,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -16114,26 +16339,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_porcelain_display",
-            "l": 2975,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2976,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2974,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 2985,
@@ -16221,26 +16426,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_cloth_imports",
-            "l": 2990,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 2991,
-            "k": "trade_good_textiles_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 2989,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -16332,26 +16517,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "cattle_wealth",
-            "l": 3005,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3006,
-            "k": "trade_good_cattle_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3004,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 3015,
@@ -16439,26 +16604,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tiefutu_iron_armor",
-            "l": 3020,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3021,
-            "k": "trade_good_iron_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3019,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -16566,26 +16711,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_administrative",
-            "l": 3036,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3037,
-            "k": "trade_good_medicaments_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3035,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 3046,
@@ -16675,26 +16800,6 @@
         "total_amount": 10
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_feudal",
-            "l": 3051,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3052,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3050,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 3061,
@@ -16782,26 +16887,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_wine_demand",
-            "l": 3066,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3067,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3065,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -16897,26 +16982,6 @@
         },
         "scale": null,
         "total_amount": 10
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "training_grounds_cavalry_horse_need",
-            "l": 3082,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 3083,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 3081,
-        "key": "market_culture_modifier"
       }
     ],
     "warnings": [],
@@ -16946,7 +17011,7 @@
   },
   "castle_03": {
     "path": "common/buildings/holding_buildings/00_castle_buildings.txt",
-    "line": 3107,
+    "line": 3113,
     "name": null,
     "costs": [
       {
@@ -17238,19 +17303,22 @@
         "value": 0.08
       },
       {
-        "line": 3523,
+        "line": 3529,
         "resolution": "literal",
-        "name": "区划建筑槽位",
+        "name": "区内附属建筑槽",
         "scope": "province_modifier",
         "key": "building_slots_for_host_district",
         "raw": "3",
         "value": 3
       },
       {
-        "line": 3525,
+        "line": 3531,
         "resolution": "scalar-alias",
         "name": "城防等级",
         "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "great_building_fort_level_tier_3",
+        "value": 8,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17287,16 +17355,16 @@
             "line": 314,
             "key": "great_fort_level_scale_addition_per_tier"
           }
-        ],
-        "key": "fort_level",
-        "raw": "great_building_fort_level_tier_3",
-        "value": 8
+        ]
       },
       {
-        "line": 3526,
+        "line": 3532,
         "resolution": "scalar-alias",
         "name": "民政税",
         "scope": "province_modifier",
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_halved_tier_6",
+        "value": 0.3,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17363,13 +17431,10 @@
             "line": 29,
             "key": "poor_tax_scale_addition_per_tier"
           }
-        ],
-        "key": "monthly_civic_tax",
-        "raw": "poor_building_tax_halved_tier_6",
-        "value": 0.3
+        ]
       },
       {
-        "line": 3527,
+        "line": 3533,
         "resolution": "literal",
         "name": "补给上限",
         "scope": "province_modifier",
@@ -17378,23 +17443,23 @@
         "value": 0.15
       },
       {
-        "line": 3529,
+        "line": 3535,
         "resolution": "scalar-alias",
-        "name": "聚居地规模基准值",
+        "name": "聚落规模基准",
         "scope": "province_modifier",
+        "key": "province_size_baseline_add",
+        "raw": "castle_primary_province_size_baseline_tier_3",
+        "value": 15,
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 86,
-            "key": "holding_primary_province_size_baseline_tier_3"
+            "line": 91,
+            "key": "castle_primary_province_size_baseline_tier_3"
           }
-        ],
-        "key": "province_size_baseline_add",
-        "raw": "holding_primary_province_size_baseline_tier_3",
-        "value": 20
+        ]
       },
       {
-        "line": 3530,
+        "line": 3536,
         "resolution": "literal",
         "name": "旅行危险",
         "scope": "province_modifier",
@@ -17403,10 +17468,13 @@
         "value": -15
       },
       {
-        "line": 3531,
+        "line": 3537,
         "resolution": "scalar-alias",
         "name": "驻扎兵士坚韧",
         "scope": "province_modifier",
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_4",
+        "value": 0.1,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17416,7 +17484,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 846,
-            "key": "@low_maa_toughness_tier_4"
+            "key": "low_maa_toughness_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1119,
+            "key": "low_maa_toughness_tier_3"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17425,8 +17498,18 @@
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1118,
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 844,
             "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1117,
+            "key": "low_maa_toughness_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17453,16 +17536,16 @@
             "line": 150,
             "key": "low_toughness_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_toughness_mult",
-        "raw": "low_maa_toughness_tier_4",
-        "value": 0.1
+        ]
       },
       {
-        "line": 3532,
+        "line": 3538,
         "resolution": "scalar-alias",
         "name": "驻扎兵士伤害",
         "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_4",
+        "value": 0.1,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17472,7 +17555,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 806,
-            "key": "@low_maa_damage_tier_4"
+            "key": "low_maa_damage_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1079,
+            "key": "low_maa_damage_tier_3"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17481,8 +17569,18 @@
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1078,
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 804,
             "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1077,
+            "key": "low_maa_damage_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17509,16 +17607,16 @@
             "line": 137,
             "key": "low_damage_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_damage_mult",
-        "raw": "low_maa_damage_tier_4",
-        "value": 0.1
+        ]
       },
       {
-        "line": 3533,
+        "line": 3539,
         "resolution": "scalar-alias",
         "name": "驻扎的攻城武器",
         "scope": "province_modifier",
+        "key": "stationed_siege_weapon_siege_value_mult",
+        "raw": "normal_maa_siege_value_tier_3",
+        "value": 0.2,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17528,12 +17626,22 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 975,
-            "key": "@normal_maa_siege_value_tier_3"
+            "key": "normal_maa_siege_value_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1266,
+            "key": "normal_maa_siege_value_tier_2"
           },
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 974,
             "key": "normal_maa_siege_value_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1265,
+            "key": "normal_maa_siege_value_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -17555,19 +17663,25 @@
             "line": 224,
             "key": "normal_siege_value_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_siege_weapon_siege_value_mult",
-        "raw": "normal_maa_siege_value_tier_3",
-        "value": 0.2
+        ]
       },
       {
-        "line": 3534,
+        "line": 3540,
         "resolution": "literal",
         "name": "驻扎兵士控制力",
         "scope": "province_modifier",
         "key": "stationed_maa_control_value_add",
         "raw": "4",
         "value": 4
+      },
+      {
+        "line": 3541,
+        "resolution": "literal",
+        "name": "控制力基准",
+        "scope": "province_modifier",
+        "key": "control_baseline_add",
+        "raw": "3",
+        "value": 3
       }
     ],
     "extra": [
@@ -17630,6 +17744,807 @@
         ],
         "line": 3510,
         "key": "market_rite_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4295,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_culture_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "15",
+            "value": 15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_fortifications_increase",
+            "l": 4294,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 4293,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4300,
+            "resolution": "literal",
+            "name": "威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_prestige",
+            "raw": "0.04",
+            "value": 0.04
+          },
+          {
+            "line": 4301,
+            "resolution": "literal",
+            "name": "宗族威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_dynasty_prestige",
+            "raw": "0.03",
+            "value": 0.03
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_grant_prestige",
+            "l": 4299,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 4298,
+        "key": "character_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4307,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "market_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          },
+          {
+            "line": 4308,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "guild_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "maritime_mercantilism_coastal_districts",
+            "l": 4305,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 4306,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 4304,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4314,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "additional_fort_level",
+            "raw": "3",
+            "value": 3
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_holding_fort_level_in_jungle_bonus",
+            "l": 4312,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 4313,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4311,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4320,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "4",
+            "value": 4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "coastal_holdings_give_defensive_bonus",
+            "l": 4318,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 4319,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 4317,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4325,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1808,
+                "key": "poor_building_tax_halved_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_3",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 4323,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "forest",
+            "l": 4324,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4322,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4330,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1808,
+                "key": "poor_building_tax_halved_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_3",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 4328,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 4329,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4327,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4335,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1808,
+                "key": "poor_building_tax_halved_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_3",
+            "value": 0.15
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 4333,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "taiga",
+            "l": 4334,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4332,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4340,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "6",
+            "value": 6
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_castle_defender",
+            "l": 4338,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 4339,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4337,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4345,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_skirmishing_castle_skirmisher_control",
+            "l": 4343,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 4344,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4342,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4350,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 4348,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 4349,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4347,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4355,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 4353,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "desert_mountains",
+            "l": 4354,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 4352,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 4361,
+            "resolution": "literal",
+            "name": "每级奉献等级使民政税",
+            "scope": "province_rite_modifier",
+            "key": "civic_tax_per_piety_level",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tenet_tax_increase_per_piety_level",
+            "l": 4360,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 4359,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "fur_trimmed_finery",
+            "l": 4392,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "fur_finery_price_mult",
+            "l": 4393,
+            "k": "trade_good_furs_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4391,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "spiced_cuisine",
+            "l": 4407,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4408,
+            "k": "trade_good_spices_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4406,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 4421,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4422,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4420,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_wine_imports",
+            "l": 4439,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4440,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4438,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_beer_imports",
+            "l": 4455,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4456,
+            "k": "trade_good_beer_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4454,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_gold_minting",
+            "l": 4471,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4472,
+            "k": "trade_good_gold_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4470,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "silver_ingot_currency",
+            "l": 4486,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4487,
+            "k": "trade_good_silver_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4485,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_porcelain_display",
+            "l": 4501,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4502,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4500,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_cloth_imports",
+            "l": 4516,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4517,
+            "k": "trade_good_textiles_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4515,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cattle_wealth",
+            "l": 4531,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4532,
+            "k": "trade_good_cattle_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4530,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tiefutu_iron_armor",
+            "l": 4546,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4547,
+            "k": "trade_good_iron_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4545,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_administrative",
+            "l": 4562,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4563,
+            "k": "trade_good_medicaments_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4561,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_feudal",
+            "l": 4577,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4578,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4576,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_wine_demand",
+            "l": 4592,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4593,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4591,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "training_grounds_cavalry_horse_need",
+            "l": 4608,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 4609,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 4607,
+        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -23610,566 +24525,51 @@
       {
         "effects": [
           {
-            "line": 4295,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_culture_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "15",
-            "value": 15
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_fortifications_increase",
-            "l": 4294,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 4293,
-        "key": "province_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4300,
-            "resolution": "literal",
-            "name": "威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_prestige",
-            "raw": "0.04",
-            "value": 0.04
-          },
-          {
-            "line": 4301,
-            "resolution": "literal",
-            "name": "宗族威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_dynasty_prestige",
-            "raw": "0.03",
-            "value": 0.03
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_grant_prestige",
-            "l": 4299,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 4298,
-        "key": "character_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4307,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "market_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          },
-          {
-            "line": 4308,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "guild_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "maritime_mercantilism_coastal_districts",
-            "l": 4305,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 4306,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 4304,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4314,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "additional_fort_level",
-            "raw": "3",
-            "value": 3
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_holding_fort_level_in_jungle_bonus",
-            "l": 4312,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 4313,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4311,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4320,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "4",
-            "value": 4
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "coastal_holdings_give_defensive_bonus",
-            "l": 4318,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 4319,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 4317,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4325,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1808,
-                "key": "poor_building_tax_halved_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_3",
-            "value": 0.15
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 4323,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "forest",
-            "l": 4324,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4322,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4330,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1808,
-                "key": "poor_building_tax_halved_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_3",
-            "value": 0.15
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 4328,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 4329,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4327,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4335,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1808,
-                "key": "poor_building_tax_halved_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_3",
-            "value": 0.15
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 4333,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "taiga",
-            "l": 4334,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4332,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4340,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "6",
-            "value": 6
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountaineer_ruralism_castle_defender",
-            "l": 4338,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 4339,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4337,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4345,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_skirmishing_castle_skirmisher_control",
-            "l": 4343,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 4344,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4342,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4350,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 4348,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 4349,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4347,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4355,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 4353,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "desert_mountains",
-            "l": 4354,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 4352,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4361,
-            "resolution": "literal",
-            "name": "每级奉献等级使民政税",
-            "scope": "province_rite_modifier",
-            "key": "civic_tax_per_piety_level",
-            "raw": "0.1",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tenet_tax_increase_per_piety_level",
-            "l": 4360,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 4359,
-        "key": "province_rite_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "fur_trimmed_finery",
-            "l": 4392,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "fur_finery_price_mult",
-            "l": 4393,
-            "k": "trade_good_furs_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4391,
-        "key": "market_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 4402,
+            "line": 4410,
             "resolution": "scalar-alias",
             "name": "威望",
             "scope": "character_modifier",
+            "key": "monthly_prestige",
+            "raw": "fur_finery_prestige",
+            "value": 0.02,
             "source": [
               {
                 "path": "common/script_values/00_resource_building_values.txt",
                 "line": 43,
                 "key": "fur_finery_prestige"
               }
-            ],
-            "key": "monthly_prestige",
-            "raw": "fur_finery_prestige",
-            "value": 0.02
+            ]
           }
         ],
-        "line": 4395,
+        "line": 4402,
         "tests": [
           {
             "v": "trade_good_furs",
-            "l": 4396,
+            "l": 4403,
             "k": "trade_good",
             "o": "="
           },
           {
             "v": "fur_finery_need",
-            "l": 4397,
+            "l": 4404,
             "k": "amount",
             "o": "="
           },
           {
             "v": "fur_trimmed_finery",
-            "l": 4398,
+            "l": 4405,
             "k": "culture_parameter",
             "o": "="
           },
           {
+            "v": "leather_forbidden",
+            "l": 4406,
+            "k": "not_rite_parameter",
+            "o": "="
+          },
+          {
             "v": "3",
-            "l": 4399,
+            "l": 4407,
             "k": "can_be_filled_multiple_times",
             "o": "="
           }
@@ -24178,7 +24578,7 @@
           "毛皮"
         ],
         "times": {
-          "line": 4399,
+          "line": 4407,
           "resolution": "literal",
           "name": null,
           "scope": "supply",
@@ -24194,10 +24594,13 @@
         "kind": "供货",
         "scale_kind": null,
         "need": {
-          "line": 4397,
+          "line": 4404,
           "resolution": "scalar-alias",
           "name": null,
           "scope": "supply",
+          "key": "amount",
+          "raw": "fur_finery_need",
+          "value": 5,
           "source": [
             {
               "path": "common/script_values/00_resource_building_values.txt",
@@ -24209,33 +24612,10 @@
               "line": 32,
               "key": "holding_district_resource_need"
             }
-          ],
-          "key": "amount",
-          "raw": "fur_finery_need",
-          "value": 5
+          ]
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "spiced_cuisine",
-            "l": 4407,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4408,
-            "k": "trade_good_spices_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4406,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -24311,26 +24691,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_war_horses",
-            "l": 4421,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4422,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4420,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -24470,26 +24830,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_wine_imports",
-            "l": 4439,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4440,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4438,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4450,
@@ -24583,26 +24923,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_beer_imports",
-            "l": 4455,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4456,
-            "k": "trade_good_beer_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4454,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -24700,26 +25020,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_gold_minting",
-            "l": 4471,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4472,
-            "k": "trade_good_gold_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4470,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4481,
@@ -24807,26 +25107,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "silver_ingot_currency",
-            "l": 4486,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4487,
-            "k": "trade_good_silver_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4485,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -24918,26 +25198,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_porcelain_display",
-            "l": 4501,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4502,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4500,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4511,
@@ -25025,26 +25285,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_cloth_imports",
-            "l": 4516,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4517,
-            "k": "trade_good_textiles_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4515,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -25136,26 +25376,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "cattle_wealth",
-            "l": 4531,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4532,
-            "k": "trade_good_cattle_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4530,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4541,
@@ -25243,26 +25463,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tiefutu_iron_armor",
-            "l": 4546,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4547,
-            "k": "trade_good_iron_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4545,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -25370,26 +25570,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_administrative",
-            "l": 4562,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4563,
-            "k": "trade_good_medicaments_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4561,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4572,
@@ -25479,26 +25659,6 @@
         "total_amount": 15
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_feudal",
-            "l": 4577,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4578,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4576,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 4587,
@@ -25586,26 +25746,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_wine_demand",
-            "l": 4592,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4593,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4591,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -25701,26 +25841,6 @@
         },
         "scale": null,
         "total_amount": 15
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "training_grounds_cavalry_horse_need",
-            "l": 4608,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 4609,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 4607,
-        "key": "market_culture_modifier"
       }
     ],
     "warnings": [],
@@ -25750,7 +25870,7 @@
   },
   "castle_04": {
     "path": "common/buildings/holding_buildings/00_castle_buildings.txt",
-    "line": 4628,
+    "line": 4638,
     "name": null,
     "costs": [
       {
@@ -26112,19 +26232,22 @@
         "value": 0.1
       },
       {
-        "line": 5030,
+        "line": 5040,
         "resolution": "literal",
-        "name": "区划建筑槽位",
+        "name": "区内附属建筑槽",
         "scope": "province_modifier",
         "key": "building_slots_for_host_district",
         "raw": "4",
         "value": 4
       },
       {
-        "line": 5032,
+        "line": 5042,
         "resolution": "scalar-alias",
         "name": "城防等级",
         "scope": "province_modifier",
+        "key": "fort_level",
+        "raw": "great_building_fort_level_tier_4",
+        "value": 13,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26171,16 +26294,16 @@
             "line": 314,
             "key": "great_fort_level_scale_addition_per_tier"
           }
-        ],
-        "key": "fort_level",
-        "raw": "great_building_fort_level_tier_4",
-        "value": 13
+        ]
       },
       {
-        "line": 5033,
+        "line": 5043,
         "resolution": "scalar-alias",
         "name": "民政税",
         "scope": "province_modifier",
+        "key": "monthly_civic_tax",
+        "raw": "poor_building_tax_halved_tier_8",
+        "value": 0.4,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26267,13 +26390,10 @@
             "line": 29,
             "key": "poor_tax_scale_addition_per_tier"
           }
-        ],
-        "key": "monthly_civic_tax",
-        "raw": "poor_building_tax_halved_tier_8",
-        "value": 0.4
+        ]
       },
       {
-        "line": 5034,
+        "line": 5044,
         "resolution": "literal",
         "name": "补给上限",
         "scope": "province_modifier",
@@ -26282,23 +26402,23 @@
         "value": 0.2
       },
       {
-        "line": 5036,
+        "line": 5046,
         "resolution": "scalar-alias",
-        "name": "聚居地规模基准值",
+        "name": "聚落规模基准",
         "scope": "province_modifier",
+        "key": "province_size_baseline_add",
+        "raw": "castle_primary_province_size_baseline_tier_4",
+        "value": 20,
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 87,
-            "key": "holding_primary_province_size_baseline_tier_4"
+            "line": 92,
+            "key": "castle_primary_province_size_baseline_tier_4"
           }
-        ],
-        "key": "province_size_baseline_add",
-        "raw": "holding_primary_province_size_baseline_tier_4",
-        "value": 25
+        ]
       },
       {
-        "line": 5037,
+        "line": 5047,
         "resolution": "literal",
         "name": "旅行危险",
         "scope": "province_modifier",
@@ -26307,10 +26427,13 @@
         "value": -20
       },
       {
-        "line": 5038,
+        "line": 5048,
         "resolution": "scalar-alias",
         "name": "驻扎兵士坚韧",
         "scope": "province_modifier",
+        "key": "stationed_maa_toughness_mult",
+        "raw": "low_maa_toughness_tier_5",
+        "value": 0.125,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26320,7 +26443,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 847,
-            "key": "@low_maa_toughness_tier_5"
+            "key": "low_maa_toughness_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1120,
+            "key": "low_maa_toughness_tier_4"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26329,13 +26457,28 @@
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1119,
+            "key": "low_maa_toughness_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 845,
             "key": "low_maa_toughness_tier_3"
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1118,
+            "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 844,
             "key": "low_maa_toughness_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1117,
+            "key": "low_maa_toughness_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26367,16 +26510,16 @@
             "line": 150,
             "key": "low_toughness_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_toughness_mult",
-        "raw": "low_maa_toughness_tier_5",
-        "value": 0.125
+        ]
       },
       {
-        "line": 5039,
+        "line": 5049,
         "resolution": "scalar-alias",
         "name": "驻扎兵士伤害",
         "scope": "province_modifier",
+        "key": "stationed_maa_damage_mult",
+        "raw": "low_maa_damage_tier_5",
+        "value": 0.125,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26386,7 +26529,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 807,
-            "key": "@low_maa_damage_tier_5"
+            "key": "low_maa_damage_tier_5"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1080,
+            "key": "low_maa_damage_tier_4"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26395,13 +26543,28 @@
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1079,
+            "key": "low_maa_damage_tier_3"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 805,
             "key": "low_maa_damage_tier_3"
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1078,
+            "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 804,
             "key": "low_maa_damage_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1077,
+            "key": "low_maa_damage_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26433,16 +26596,16 @@
             "line": 137,
             "key": "low_damage_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_maa_damage_mult",
-        "raw": "low_maa_damage_tier_5",
-        "value": 0.125
+        ]
       },
       {
-        "line": 5040,
+        "line": 5050,
         "resolution": "scalar-alias",
         "name": "驻扎的攻城武器",
         "scope": "province_modifier",
+        "key": "stationed_siege_weapon_siege_value_mult",
+        "raw": "normal_maa_siege_value_tier_4",
+        "value": 0.25,
         "source": [
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26452,7 +26615,12 @@
           {
             "path": "common/script_values/00_building_values.txt",
             "line": 976,
-            "key": "@normal_maa_siege_value_tier_4"
+            "key": "normal_maa_siege_value_tier_4"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1267,
+            "key": "normal_maa_siege_value_tier_3"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26461,8 +26629,18 @@
           },
           {
             "path": "common/script_values/00_building_values.txt",
+            "line": 1266,
+            "key": "normal_maa_siege_value_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
             "line": 974,
             "key": "normal_maa_siege_value_tier_2"
+          },
+          {
+            "path": "common/script_values/00_building_values.txt",
+            "line": 1265,
+            "key": "normal_maa_siege_value_tier_1"
           },
           {
             "path": "common/script_values/00_building_values.txt",
@@ -26489,22 +26667,919 @@
             "line": 224,
             "key": "normal_siege_value_mult_addition_per_tier"
           }
-        ],
-        "key": "stationed_siege_weapon_siege_value_mult",
-        "raw": "normal_maa_siege_value_tier_4",
-        "value": 0.25
+        ]
       },
       {
-        "line": 5041,
+        "line": 5051,
         "resolution": "literal",
         "name": "驻扎兵士控制力",
         "scope": "province_modifier",
         "key": "stationed_maa_control_value_add",
         "raw": "5",
         "value": 5
+      },
+      {
+        "line": 5052,
+        "resolution": "literal",
+        "name": "控制力基准",
+        "scope": "province_modifier",
+        "key": "control_baseline_add",
+        "raw": "5",
+        "value": 5
       }
     ],
     "extra": [
+      {
+        "effects": [
+          {
+            "line": 5802,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_culture_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "20",
+            "value": 20
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_fortifications_increase",
+            "l": 5801,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 5800,
+        "key": "province_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5807,
+            "resolution": "literal",
+            "name": "威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_prestige",
+            "raw": "0.05",
+            "value": 0.05
+          },
+          {
+            "line": 5808,
+            "resolution": "literal",
+            "name": "宗族威望",
+            "scope": "character_culture_modifier",
+            "key": "monthly_dynasty_prestige",
+            "raw": "0.04",
+            "value": 0.04
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_grant_prestige",
+            "l": 5806,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 5805,
+        "key": "character_culture_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5814,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "market_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          },
+          {
+            "line": 5815,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "guild_district_district_build_gold_cost",
+            "raw": "-0.1",
+            "value": -0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "maritime_mercantilism_coastal_districts",
+            "l": 5812,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 5813,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 5811,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5821,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "additional_fort_level",
+            "raw": "4",
+            "value": 4
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_holding_fort_level_in_jungle_bonus",
+            "l": 5819,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 5820,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5818,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5827,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "5",
+            "value": 5
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "coastal_holdings_give_defensive_bonus",
+            "l": 5825,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "yes",
+            "l": 5826,
+            "k": "is_coastal",
+            "o": "="
+          }
+        ],
+        "line": 5824,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5832,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1809,
+                "key": "poor_building_tax_halved_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 395,
+                "key": "poor_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_4",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 5830,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "forest",
+            "l": 5831,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5829,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5837,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1809,
+                "key": "poor_building_tax_halved_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 395,
+                "key": "poor_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_4",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 5835,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "jungle",
+            "l": 5836,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5834,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5842,
+            "resolution": "scalar-alias",
+            "name": "宗教税",
+            "scope": "province_terrain_modifier",
+            "source": [
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 1809,
+                "key": "poor_building_tax_halved_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 395,
+                "key": "poor_tax_tier_4"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 394,
+                "key": "poor_tax_tier_3"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 393,
+                "key": "poor_tax_tier_2"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 392,
+                "key": "poor_tax_tier_1"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 19,
+                "key": "poor_tax_base"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              },
+              {
+                "path": "common/script_values/00_building_values.txt",
+                "line": 29,
+                "key": "poor_tax_scale_addition_per_tier"
+              }
+            ],
+            "key": "monthly_religious_tax",
+            "raw": "poor_building_tax_halved_tier_4",
+            "value": 0.2
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "sacred_groves_holding_religious_tax",
+            "l": 5840,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "taiga",
+            "l": 5841,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5839,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5847,
+            "resolution": "literal",
+            "name": null,
+            "scope": "province_terrain_modifier",
+            "key": "defender_holding_advantage",
+            "raw": "8",
+            "value": 8
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountaineer_ruralism_castle_defender",
+            "l": 5845,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 5846,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5844,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5852,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_skirmishing_castle_skirmisher_control",
+            "l": 5850,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 5851,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5849,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5857,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 5855,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "mountains",
+            "l": 5856,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5854,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5862,
+            "resolution": "literal",
+            "name": "驻扎散兵控制力",
+            "scope": "province_terrain_modifier",
+            "key": "stationed_skirmishers_control_value_add",
+            "raw": "1",
+            "value": 1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "mountain_herding_castle_skirmisher_control",
+            "l": 5860,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "desert_mountains",
+            "l": 5861,
+            "k": "terrain",
+            "o": "="
+          }
+        ],
+        "line": 5859,
+        "key": "province_terrain_modifier"
+      },
+      {
+        "effects": [
+          {
+            "line": 5868,
+            "resolution": "literal",
+            "name": "每级奉献等级使民政税",
+            "scope": "province_rite_modifier",
+            "key": "civic_tax_per_piety_level",
+            "raw": "0.1",
+            "value": 0.1
+          }
+        ],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tenet_tax_increase_per_piety_level",
+            "l": 5867,
+            "k": "parameter",
+            "o": "="
+          }
+        ],
+        "line": 5866,
+        "key": "province_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "textiles_in_demand",
+            "l": 5901,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "0.01",
+            "l": 5902,
+            "k": "trade_good_textiles_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5900,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "vegetarianism_no_meat_buildings",
+            "l": 5905,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "holding_diet_no_fish_sell_price_mult",
+            "l": 5906,
+            "k": "trade_good_fish_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5904,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "diet_needs_comforts",
+            "l": 5909,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "holding_diet_no_fish_sell_price_mult",
+            "l": 5910,
+            "k": "trade_good_fish_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5908,
+        "key": "market_rite_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "fur_trimmed_finery",
+            "l": 5914,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "fur_finery_price_mult",
+            "l": 5915,
+            "k": "trade_good_furs_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5913,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "spiced_cuisine",
+            "l": 5929,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 5930,
+            "k": "trade_good_spices_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5928,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_war_horses",
+            "l": 5943,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 5944,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5942,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_wine_imports",
+            "l": 5961,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 5962,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5960,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "northern_beer_imports",
+            "l": 5977,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 5978,
+            "k": "trade_good_beer_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5976,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_gold_minting",
+            "l": 5993,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 5994,
+            "k": "trade_good_gold_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 5992,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "silver_ingot_currency",
+            "l": 6008,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6009,
+            "k": "trade_good_silver_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6007,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "imported_porcelain_display",
+            "l": 6023,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6024,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6022,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "saharan_cloth_imports",
+            "l": 6038,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6039,
+            "k": "trade_good_textiles_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6037,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "cattle_wealth",
+            "l": 6053,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6054,
+            "k": "trade_good_cattle_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6052,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "tiefutu_iron_armor",
+            "l": 6068,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6069,
+            "k": "trade_good_iron_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6067,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_administrative",
+            "l": 6084,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6085,
+            "k": "trade_good_medicaments_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6083,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "government_is_japan_feudal",
+            "l": 6099,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6100,
+            "k": "trade_good_ceramics_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6098,
+        "key": "market_government_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "castle_wine_demand",
+            "l": 6114,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6115,
+            "k": "trade_good_wine_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6113,
+        "key": "market_culture_modifier"
+      },
+      {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "training_grounds_cavalry_horse_need",
+            "l": 6130,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 6131,
+            "k": "trade_good_horses_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 6129,
+        "key": "market_culture_modifier"
+      },
       {
         "effects": [
           {
@@ -32484,656 +33559,51 @@
       {
         "effects": [
           {
-            "line": 5802,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_culture_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "20",
-            "value": 20
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_fortifications_increase",
-            "l": 5801,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 5800,
-        "key": "province_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5807,
-            "resolution": "literal",
-            "name": "威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_prestige",
-            "raw": "0.05",
-            "value": 0.05
-          },
-          {
-            "line": 5808,
-            "resolution": "literal",
-            "name": "宗族威望",
-            "scope": "character_culture_modifier",
-            "key": "monthly_dynasty_prestige",
-            "raw": "0.04",
-            "value": 0.04
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_grant_prestige",
-            "l": 5806,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 5805,
-        "key": "character_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5814,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "market_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          },
-          {
-            "line": 5815,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "guild_district_district_build_gold_cost",
-            "raw": "-0.1",
-            "value": -0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "maritime_mercantilism_coastal_districts",
-            "l": 5812,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 5813,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 5811,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5821,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "additional_fort_level",
-            "raw": "4",
-            "value": 4
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_holding_fort_level_in_jungle_bonus",
-            "l": 5819,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 5820,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5818,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5827,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "5",
-            "value": 5
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "coastal_holdings_give_defensive_bonus",
-            "l": 5825,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "yes",
-            "l": 5826,
-            "k": "is_coastal",
-            "o": "="
-          }
-        ],
-        "line": 5824,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5832,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1809,
-                "key": "poor_building_tax_halved_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 395,
-                "key": "poor_tax_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_4",
-            "value": 0.2
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 5830,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "forest",
-            "l": 5831,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5829,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5837,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1809,
-                "key": "poor_building_tax_halved_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 395,
-                "key": "poor_tax_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_4",
-            "value": 0.2
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 5835,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "jungle",
-            "l": 5836,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5834,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5842,
-            "resolution": "scalar-alias",
-            "name": "宗教税",
-            "scope": "province_terrain_modifier",
-            "source": [
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 1809,
-                "key": "poor_building_tax_halved_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 395,
-                "key": "poor_tax_tier_4"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 394,
-                "key": "poor_tax_tier_3"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 393,
-                "key": "poor_tax_tier_2"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 392,
-                "key": "poor_tax_tier_1"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 19,
-                "key": "poor_tax_base"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              },
-              {
-                "path": "common/script_values/00_building_values.txt",
-                "line": 29,
-                "key": "poor_tax_scale_addition_per_tier"
-              }
-            ],
-            "key": "monthly_religious_tax",
-            "raw": "poor_building_tax_halved_tier_4",
-            "value": 0.2
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "sacred_groves_holding_religious_tax",
-            "l": 5840,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "taiga",
-            "l": 5841,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5839,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5847,
-            "resolution": "literal",
-            "name": null,
-            "scope": "province_terrain_modifier",
-            "key": "defender_holding_advantage",
-            "raw": "8",
-            "value": 8
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountaineer_ruralism_castle_defender",
-            "l": 5845,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 5846,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5844,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5852,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_skirmishing_castle_skirmisher_control",
-            "l": 5850,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 5851,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5849,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5857,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 5855,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "mountains",
-            "l": 5856,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5854,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5862,
-            "resolution": "literal",
-            "name": "驻扎散兵控制力",
-            "scope": "province_terrain_modifier",
-            "key": "stationed_skirmishers_control_value_add",
-            "raw": "1",
-            "value": 1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "mountain_herding_castle_skirmisher_control",
-            "l": 5860,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "desert_mountains",
-            "l": 5861,
-            "k": "terrain",
-            "o": "="
-          }
-        ],
-        "line": 5859,
-        "key": "province_terrain_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5868,
-            "resolution": "literal",
-            "name": "每级奉献等级使民政税",
-            "scope": "province_rite_modifier",
-            "key": "civic_tax_per_piety_level",
-            "raw": "0.1",
-            "value": 0.1
-          }
-        ],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tenet_tax_increase_per_piety_level",
-            "l": 5867,
-            "k": "parameter",
-            "o": "="
-          }
-        ],
-        "line": 5866,
-        "key": "province_rite_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "textiles_in_demand",
-            "l": 5901,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "0.01",
-            "l": 5902,
-            "k": "trade_good_textiles_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5900,
-        "key": "market_rite_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "vegetarianism_no_meat_buildings",
-            "l": 5905,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "holding_diet_no_fish_sell_price_mult",
-            "l": 5906,
-            "k": "trade_good_fish_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5904,
-        "key": "market_culture_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "diet_needs_comforts",
-            "l": 5909,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "holding_diet_no_fish_sell_price_mult",
-            "l": 5910,
-            "k": "trade_good_fish_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5908,
-        "key": "market_rite_modifier"
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "fur_trimmed_finery",
-            "l": 5914,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "fur_finery_price_mult",
-            "l": 5915,
-            "k": "trade_good_furs_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5913,
-        "key": "market_culture_modifier"
-      },
-      {
-        "effects": [
-          {
-            "line": 5924,
+            "line": 5936,
             "resolution": "scalar-alias",
             "name": "威望",
             "scope": "character_modifier",
+            "key": "monthly_prestige",
+            "raw": "fur_finery_prestige",
+            "value": 0.02,
             "source": [
               {
                 "path": "common/script_values/00_resource_building_values.txt",
                 "line": 43,
                 "key": "fur_finery_prestige"
               }
-            ],
-            "key": "monthly_prestige",
-            "raw": "fur_finery_prestige",
-            "value": 0.02
+            ]
           }
         ],
-        "line": 5917,
+        "line": 5928,
         "tests": [
           {
             "v": "trade_good_furs",
-            "l": 5918,
+            "l": 5929,
             "k": "trade_good",
             "o": "="
           },
           {
             "v": "fur_finery_need",
-            "l": 5919,
+            "l": 5930,
             "k": "amount",
             "o": "="
           },
           {
             "v": "fur_trimmed_finery",
-            "l": 5920,
+            "l": 5931,
             "k": "culture_parameter",
             "o": "="
           },
           {
+            "v": "leather_forbidden",
+            "l": 5932,
+            "k": "not_rite_parameter",
+            "o": "="
+          },
+          {
             "v": "4",
-            "l": 5921,
+            "l": 5933,
             "k": "can_be_filled_multiple_times",
             "o": "="
           }
@@ -33142,7 +33612,7 @@
           "毛皮"
         ],
         "times": {
-          "line": 5921,
+          "line": 5933,
           "resolution": "literal",
           "name": null,
           "scope": "supply",
@@ -33158,10 +33628,13 @@
         "kind": "供货",
         "scale_kind": null,
         "need": {
-          "line": 5919,
+          "line": 5930,
           "resolution": "scalar-alias",
           "name": null,
           "scope": "supply",
+          "key": "amount",
+          "raw": "fur_finery_need",
+          "value": 5,
           "source": [
             {
               "path": "common/script_values/00_resource_building_values.txt",
@@ -33173,33 +33646,10 @@
               "line": 32,
               "key": "holding_district_resource_need"
             }
-          ],
-          "key": "amount",
-          "raw": "fur_finery_need",
-          "value": 5
+          ]
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "spiced_cuisine",
-            "l": 5929,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 5930,
-            "k": "trade_good_spices_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5928,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -33275,26 +33725,6 @@
         },
         "scale": null,
         "total_amount": null
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_war_horses",
-            "l": 5943,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 5944,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5942,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -33434,26 +33864,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_wine_imports",
-            "l": 5961,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 5962,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5960,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 5972,
@@ -33547,26 +33957,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "northern_beer_imports",
-            "l": 5977,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 5978,
-            "k": "trade_good_beer_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5976,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -33664,26 +34054,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_gold_minting",
-            "l": 5993,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 5994,
-            "k": "trade_good_gold_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 5992,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 6003,
@@ -33771,26 +34141,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "silver_ingot_currency",
-            "l": 6008,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6009,
-            "k": "trade_good_silver_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6007,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -33882,26 +34232,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "imported_porcelain_display",
-            "l": 6023,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6024,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6022,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 6033,
@@ -33989,26 +34319,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "saharan_cloth_imports",
-            "l": 6038,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6039,
-            "k": "trade_good_textiles_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6037,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -34100,26 +34410,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "cattle_wealth",
-            "l": 6053,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6054,
-            "k": "trade_good_cattle_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6052,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
             "line": 6063,
@@ -34207,26 +34497,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "tiefutu_iron_armor",
-            "l": 6068,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6069,
-            "k": "trade_good_iron_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6067,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -34334,26 +34604,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_administrative",
-            "l": 6084,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6085,
-            "k": "trade_good_medicaments_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6083,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 6094,
@@ -34443,26 +34693,6 @@
         "total_amount": 20
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "government_is_japan_feudal",
-            "l": 6099,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6100,
-            "k": "trade_good_ceramics_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6098,
-        "key": "market_government_modifier"
-      },
-      {
         "effects": [
           {
             "line": 6109,
@@ -34550,26 +34780,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "castle_wine_demand",
-            "l": 6114,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6115,
-            "k": "trade_good_wine_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6113,
-        "key": "market_culture_modifier"
       },
       {
         "effects": [
@@ -34665,26 +34875,6 @@
         },
         "scale": null,
         "total_amount": 20
-      },
-      {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "training_grounds_cavalry_horse_need",
-            "l": 6130,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 6131,
-            "k": "trade_good_horses_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 6129,
-        "key": "market_culture_modifier"
       }
     ],
     "warnings": [],

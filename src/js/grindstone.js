@@ -1,5 +1,5 @@
 (() => {
-  const levels = /* @json spaced versions/27064095/grindstone-levels.json */ null;
+  const levels = /* @json spaced versions/27406151/grindstone-levels.json */ null;
   const target = r => r?.chain === 'grindstone_maker_1' && r.district === 'stone_district';
   const govGroup = '伯爵领持有者政体';
   const tribal = new Set(['county-government:tribal_government','county-government:wanua_government']);
@@ -50,7 +50,7 @@
     const gates='<section class="mw-build"><h2>'+(r.n===1?'首建条件':'升级条件')+'</h2><p><b>采石区划 ≥ '+v.district+' 级</b> · '+(r.n===1?'有 1 个空余附属槽':'已有磨轮匠 '+rom[r.n-1]+' 级')+'</p><p>有地产持有者时，须为非部落、非村社政体。</p></section>';
     const cards='<div class="mw-cards"><section class="mw-card" data-mw-tax>'+taxCard(v)+'</section><section class="mw-card" data-mw-supply>'+supplyCard(v)+quick(v)+'</section></div>';
     const details='<details class="mw-details" '+(rules?'open':'')+'><summary>采石区划的设立与生效条件</summary><p>设立：所属伯爵领具备石料生产潜力。生效：地块为伯爵领首府。</p><p>采石区划允许替换；磨轮匠失效后仍显示。</p></details>';
-    return head+stat+tabs+'<div class="mw-sheet">'+(r.focus?generalHitOrigin(r):'')+gates+cards+details+'<p class="mw-version">磨轮匠 I–V · Build 27064095 · Florin 1.21.1</p></div>';
+    return head+stat+tabs+'<div class="mw-sheet">'+(r.focus?generalHitOrigin(r):'')+gates+cards+details+'<p class="mw-version">磨轮匠 I–V · Build 27406151 · Florin 1.21.2</p></div>';
   };
   function linkGrade(r,v){
     return '<a class="pill" href="#'+esc(publicAlias.encode(generalRoute(r.district,r.chain,v.level,r.section)))+'" aria-current="'+(r.n===v.level?'page':'false')+'" aria-label="磨轮匠 '+rom[v.level]+' 级">'+rom[v.level]+'</a>';

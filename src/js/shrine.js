@@ -86,7 +86,7 @@
     const root = dom.content;
     root.querySelector('.r45-banner')?.remove();
     const footer = root.querySelector('.versionNote');
-    if (footer) footer.textContent='宗教圣迹样本 · Build 27064095；其他页面沿用第一批修订 1 的数据范围。';
+    if (footer) footer.textContent='宗教圣迹 · CK3 1.21.2 · Build 27406151';
     const heading = root.querySelector('.workhead h1');
     heading.textContent = levels[n-1].name + ' ';
     const number = document.createElement('i'); number.textContent=rom[n]; heading.append(number);

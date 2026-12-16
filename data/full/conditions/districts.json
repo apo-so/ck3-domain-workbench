@@ -1073,13 +1073,26 @@
         "sourceField": "unlocked_by",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 7,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "market_district": {
     "name": "市场区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 71,
+    "line": 76,
     "conditions": [
       {
         "op": "=",
@@ -1106,13 +1119,26 @@
         "sourceField": "unlocked_by",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 79,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "port_district": {
     "name": "港口区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 149,
+    "line": 156,
     "conditions": [
       {
         "op": "=",
@@ -1273,19 +1299,6 @@
       },
       {
         "op": "=",
-        "rawValue": "urban_housing_district",
-        "phase": "前置区划",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "需要先有住宅区",
-        "line": 206,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "unlocked_by",
-        "ast": null,
-        "scriptedEvidence": []
-      },
-      {
-        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -1296,13 +1309,52 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 159,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有住宅区或部落地产区。",
+        "line": 215,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": [
+          {
+            "k": "urban_housing_district",
+            "v": "",
+            "line": 216,
+            "op": ""
+          },
+          {
+            "k": "tribal_holding_district",
+            "v": "",
+            "line": 217,
+            "op": ""
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "border_forts_district": {
     "name": "边境堡垒区",
     "path": "common/districts/regular_districts.txt",
-    "line": 222,
+    "line": 234,
     "conditions": [
       {
         "op": "=",
@@ -1345,48 +1397,47 @@
       },
       {
         "op": "=",
+        "rawValue": "villages_district",
+        "phase": "前置区划",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "需要先有村庄区。",
+        "line": 307,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "unlocked_by",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "{",
         "phase": "建造资格",
         "scope": "当前地块；括注切换检查对象",
-        "text": "该地块所属伯爵领：当前检查对象不等于地产持有者最高领主的首府伯爵领；至少一个相邻伯爵领同时满足：存在：持有者；持有者的最高领主不等于地产持有者的最高领主",
-        "line": 288,
+        "text": "地产须为城堡或神殿城塞。",
+        "line": 300,
         "complete": true,
         "unknownKeys": [],
         "sourceField": "can_construct_potential",
         "ast": [
           {
+            "k": "OR",
+            "v": "{",
+            "line": 301,
+            "op": "=",
             "c": [
               {
-                "k": "this",
-                "v": "scope:holder.top_liege.capital_county",
-                "line": 290,
-                "op": "!="
+                "k": "has_holding_type",
+                "v": "castle_holding",
+                "line": 302,
+                "op": "="
               },
               {
-                "c": [
-                  {
-                    "k": "exists",
-                    "v": "holder",
-                    "line": 292,
-                    "op": "="
-                  },
-                  {
-                    "k": "holder.top_liege",
-                    "v": "scope:holder.top_liege",
-                    "line": 293,
-                    "op": "!="
-                  }
-                ],
-                "k": "any_neighboring_county",
-                "v": "{",
-                "line": 291,
+                "k": "has_holding_type",
+                "v": "temple_citadel_holding",
+                "line": 303,
                 "op": "="
               }
-            ],
-            "k": "county",
-            "v": "{",
-            "line": 289,
-            "op": "="
+            ]
           }
         ],
         "scriptedEvidence": []
@@ -1396,7 +1447,7 @@
   "walls_district": {
     "name": "城墙区",
     "path": "common/districts/regular_districts.txt",
-    "line": 310,
+    "line": 321,
     "conditions": [
       {
         "op": "=",
@@ -1489,7 +1540,7 @@
   "bureaucratic_district": {
     "name": "官僚区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 414,
+    "line": 425,
     "conditions": [
       {
         "op": "=",
@@ -1506,200 +1557,6 @@
       },
       {
         "op": "=",
-        "rawValue": "{",
-        "phase": "持续生效",
-        "scope": "当前地块及地产持有者",
-        "text": "当前地块须为地产持有者的领国首都，且该持有者拥有至少王国级头衔；附庸国王也可。若地产所有者不是行政制，则地块文化还须解锁分类账簿。失去这些条件将不再满足区划的持续生效要求。",
-        "line": 460,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "is_enabled",
-        "ast": [
-          {
-            "k": "bureaucratic_district_trigger",
-            "v": "yes",
-            "line": 461,
-            "op": "="
-          },
-          {
-            "c": [
-              {
-                "k": "text",
-                "v": "bureaucratic_district_ledger_or_administrative_trigger",
-                "line": 463,
-                "op": "="
-              },
-              {
-                "c": [
-                  {
-                    "c": [
-                      {
-                        "c": [
-                          {
-                            "c": [
-                              {
-                                "k": "government_has_flag",
-                                "v": "government_is_administrative",
-                                "line": 466,
-                                "op": "="
-                              }
-                            ],
-                            "k": "NOT",
-                            "v": "{",
-                            "line": 466,
-                            "op": "="
-                          }
-                        ],
-                        "k": "province_owner",
-                        "v": "{",
-                        "line": 466,
-                        "op": "="
-                      }
-                    ],
-                    "k": "limit",
-                    "v": "{",
-                    "line": 465,
-                    "op": "="
-                  },
-                  {
-                    "c": [
-                      {
-                        "k": "has_innovation",
-                        "v": "innovation_ledger",
-                        "line": 468,
-                        "op": "="
-                      }
-                    ],
-                    "k": "culture",
-                    "v": "{",
-                    "line": 468,
-                    "op": "="
-                  }
-                ],
-                "k": "trigger_if",
-                "v": "{",
-                "line": 464,
-                "op": "="
-              }
-            ],
-            "k": "custom_tooltip",
-            "v": "{",
-            "line": 462,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": [
-          {
-            "path": "common/governments/00_government_types.txt",
-            "line": 647,
-            "trigger": "administrative_government:government_is_administrative"
-          },
-          {
-            "path": "common/scripted_triggers/district_triggers.txt",
-            "line": 2,
-            "trigger": "bureaucratic_district_trigger"
-          }
-        ]
-      },
-      {
-        "op": "=",
-        "rawValue": "{",
-        "phase": "首建菜单可见；升级未达时提示",
-        "scope": "当前地块及地产持有者",
-        "text": "当前地块须为地产持有者的领国首都，且该持有者拥有至少王国级头衔；附庸国王也可。若地产所有者不是行政制，则地块文化还须解锁分类账簿。失去这些条件将不再满足区划的持续生效要求。",
-        "line": 474,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_potential",
-        "ast": [
-          {
-            "k": "bureaucratic_district_trigger",
-            "v": "yes",
-            "line": 475,
-            "op": "="
-          },
-          {
-            "c": [
-              {
-                "k": "text",
-                "v": "bureaucratic_district_ledger_or_administrative_trigger",
-                "line": 477,
-                "op": "="
-              },
-              {
-                "c": [
-                  {
-                    "c": [
-                      {
-                        "c": [
-                          {
-                            "c": [
-                              {
-                                "k": "government_has_flag",
-                                "v": "government_is_administrative",
-                                "line": 480,
-                                "op": "="
-                              }
-                            ],
-                            "k": "NOT",
-                            "v": "{",
-                            "line": 480,
-                            "op": "="
-                          }
-                        ],
-                        "k": "province_owner",
-                        "v": "{",
-                        "line": 480,
-                        "op": "="
-                      }
-                    ],
-                    "k": "limit",
-                    "v": "{",
-                    "line": 479,
-                    "op": "="
-                  },
-                  {
-                    "c": [
-                      {
-                        "k": "has_innovation",
-                        "v": "innovation_ledger",
-                        "line": 482,
-                        "op": "="
-                      }
-                    ],
-                    "k": "culture",
-                    "v": "{",
-                    "line": 482,
-                    "op": "="
-                  }
-                ],
-                "k": "trigger_if",
-                "v": "{",
-                "line": 478,
-                "op": "="
-              }
-            ],
-            "k": "custom_tooltip",
-            "v": "{",
-            "line": 476,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": [
-          {
-            "path": "common/governments/00_government_types.txt",
-            "line": 647,
-            "trigger": "administrative_government:government_is_administrative"
-          },
-          {
-            "path": "common/scripted_triggers/district_triggers.txt",
-            "line": 2,
-            "trigger": "bureaucratic_district_trigger"
-          }
-        ]
-      },
-      {
-        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -1710,13 +1567,185 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块须为持有者的领国首都，持有者至少为国王。地产所有者不具备行政机制时，地块文化还须解锁「分类账簿」。",
+        "line": 471,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "bureaucratic_district_trigger",
+            "v": "yes",
+            "line": 472,
+            "op": "="
+          },
+          {
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 473,
+            "op": "=",
+            "c": [
+              {
+                "k": "text",
+                "v": "bureaucratic_district_ledger_or_administrative_trigger",
+                "line": 474,
+                "op": "="
+              },
+              {
+                "k": "trigger_if",
+                "v": "{",
+                "line": 475,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "limit",
+                    "v": "{",
+                    "line": 476,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "province_owner",
+                        "v": "{",
+                        "line": 477,
+                        "op": "=",
+                        "c": [
+                          {
+                            "k": "NOT",
+                            "v": "{",
+                            "line": 477,
+                            "op": "=",
+                            "c": [
+                              {
+                                "k": "government_has_mechanic",
+                                "v": "administrative",
+                                "line": 477,
+                                "op": "="
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "k": "culture",
+                    "v": "{",
+                    "line": 479,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "has_innovation",
+                        "v": "innovation_ledger",
+                        "line": 479,
+                        "op": "="
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块须为持有者的领国首都，持有者至少为国王。地产所有者不具备行政机制时，地块文化还须解锁「分类账簿」。",
+        "line": 485,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "bureaucratic_district_trigger",
+            "v": "yes",
+            "line": 486,
+            "op": "="
+          },
+          {
+            "k": "custom_tooltip",
+            "v": "{",
+            "line": 487,
+            "op": "=",
+            "c": [
+              {
+                "k": "text",
+                "v": "bureaucratic_district_ledger_or_administrative_trigger",
+                "line": 488,
+                "op": "="
+              },
+              {
+                "k": "trigger_if",
+                "v": "{",
+                "line": 489,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "limit",
+                    "v": "{",
+                    "line": 490,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "province_owner",
+                        "v": "{",
+                        "line": 491,
+                        "op": "=",
+                        "c": [
+                          {
+                            "k": "NOT",
+                            "v": "{",
+                            "line": 491,
+                            "op": "=",
+                            "c": [
+                              {
+                                "k": "government_has_mechanic",
+                                "v": "administrative",
+                                "line": 491,
+                                "op": "="
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "k": "culture",
+                    "v": "{",
+                    "line": 493,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "has_innovation",
+                        "v": "innovation_ledger",
+                        "line": 493,
+                        "op": "="
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "household_district": {
     "name": "王城区",
     "path": "common/districts/regular_districts.txt",
-    "line": 505,
+    "line": 516,
     "conditions": [
       {
         "op": "=",
@@ -1911,7 +1940,7 @@
   "temple_district": {
     "name": "宗教区",
     "path": "common/districts/regular_districts.txt",
-    "line": 631,
+    "line": 642,
     "conditions": [
       {
         "op": "=",
@@ -2045,13 +2074,26 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 645,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "religious_community_district": {
     "name": "宗教社区",
     "path": "common/districts/regular_districts.txt",
-    "line": 769,
+    "line": 782,
     "conditions": [
       {
         "op": "=",
@@ -2078,13 +2120,26 @@
         "sourceField": "unlocked_by",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "rural",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "乡村路线",
+        "line": 785,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "mandala_district": {
     "name": "曼荼罗区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 864,
+    "line": 879,
     "conditions": [
       {
         "op": "=",
@@ -2209,7 +2264,7 @@
   "patrician_district": {
     "name": "贵族区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 906,
+    "line": 921,
     "conditions": [
       {
         "op": "=",
@@ -2275,13 +2330,26 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 924,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "entertainment_district": {
     "name": "娱乐区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 969,
+    "line": 986,
     "conditions": [
       {
         "op": "=",
@@ -2347,13 +2415,26 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 989,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "urban_housing_district": {
     "name": "住宅区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1072,
+    "line": 1091,
     "conditions": [
       {
         "op": "=",
@@ -2406,13 +2487,26 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "urban",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "城市路线",
+        "line": 1094,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "manor_houses_district": {
     "name": "庄园宅邸区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1176,
+    "line": 1197,
     "conditions": [
       {
         "op": "=",
@@ -2465,13 +2559,26 @@
         "sourceField": "unlocked_by",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "rural",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "乡村路线",
+        "line": 1200,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "villages_district": {
     "name": "村庄区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1248,
+    "line": 1271,
     "conditions": [
       {
         "op": "=",
@@ -2485,13 +2592,26 @@
         "sourceField": "can_be_replaced",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "rural",
+        "phase": "区划类型",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "乡村路线",
+        "line": 1274,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_track",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "tribal_economy_prestige_district": {
     "name": "宴会大厅区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1337,
+    "line": 1362,
     "conditions": [
       {
         "op": "=",
@@ -2589,7 +2709,7 @@
   "tribal_military_district": {
     "name": "战争营地区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1425,
+    "line": 1450,
     "conditions": [
       {
         "op": "=",
@@ -2682,7 +2802,7 @@
   "tribal_wanua_district": {
     "name": "万蒂兰区",
     "path": "common/districts/regular_districts.txt",
-    "line": 1469,
+    "line": 1494,
     "conditions": [
       {
         "op": "=",
@@ -2812,13 +2932,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 39,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 40,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "grain_district": {
     "name": "小麦种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 96,
+    "line": 100,
     "conditions": [
       {
         "op": "=",
@@ -2860,13 +3000,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 111,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 112,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "wool_district": {
     "name": "绵羊养殖区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 176,
+    "line": 184,
     "conditions": [
       {
         "op": "=",
@@ -2908,13 +3068,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 195,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 196,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "cattle_district": {
     "name": "牲畜养殖区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 251,
+    "line": 263,
     "conditions": [
       {
         "op": "=",
@@ -2956,13 +3136,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 274,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 275,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "cotton_district": {
     "name": "棉花种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 322,
+    "line": 338,
     "conditions": [
       {
         "op": "=",
@@ -3004,13 +3204,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 349,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 350,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "stone_district": {
     "name": "采石区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 394,
+    "line": 414,
     "conditions": [
       {
         "op": "=",
@@ -3052,13 +3272,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 425,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 426,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "fish_district": {
     "name": "渔业区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 464,
+    "line": 488,
     "conditions": [
       {
         "op": "=",
@@ -3100,13 +3340,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 507,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 508,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "wine_district": {
     "name": "葡萄种植区",
     "path": "common/districts/resource_districts.txt",
-    "line": 543,
+    "line": 571,
     "conditions": [
       {
         "op": "=",
@@ -3176,13 +3436,33 @@
             "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
           }
         ]
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 582,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 583,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "oil_district": {
     "name": "橄榄种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 613,
+    "line": 645,
     "conditions": [
       {
         "op": "=",
@@ -3224,13 +3504,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 656,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 657,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "rice_district": {
     "name": "水稻种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 681,
+    "line": 717,
     "conditions": [
       {
         "op": "=",
@@ -3272,13 +3572,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 728,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 729,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "millet_district": {
     "name": "粟米种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 762,
+    "line": 802,
     "conditions": [
       {
         "op": "=",
@@ -3320,13 +3640,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 813,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 814,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "mine_district": {
     "name": "矿业区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 839,
+    "line": 883,
     "conditions": [
       {
         "op": "=",
@@ -3488,13 +3828,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 894,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 895,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "salt_district": {
     "name": "盐业区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 933,
+    "line": 981,
     "conditions": [
       {
         "op": "=",
@@ -3558,13 +3918,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1020,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1021,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "amber_district": {
     "name": "琥珀采集区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1029,
+    "line": 1081,
     "conditions": [
       {
         "op": "=",
@@ -3606,13 +3986,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1092,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1093,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "silk_district": {
     "name": "桑蚕养殖区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1096,
+    "line": 1152,
     "conditions": [
       {
         "op": "=",
@@ -3654,13 +4054,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1163,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1164,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "furs_district": {
     "name": "毛皮加工区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1165,
+    "line": 1225,
     "conditions": [
       {
         "op": "=",
@@ -3702,13 +4122,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1236,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1237,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "spices_district": {
     "name": "香料种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1237,
+    "line": 1301,
     "conditions": [
       {
         "op": "=",
@@ -3750,13 +4190,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1312,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1313,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "tea_district": {
     "name": "茶叶种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1305,
+    "line": 1373,
     "conditions": [
       {
         "op": "=",
@@ -3798,13 +4258,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1384,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1385,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "dyes_district": {
     "name": "染料加工区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1372,
+    "line": 1444,
     "conditions": [
       {
         "op": "=",
@@ -3846,13 +4326,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1455,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1456,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "ivory_district": {
     "name": "象牙狩猎区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1439,
+    "line": 1515,
     "conditions": [
       {
         "op": "=",
@@ -3894,13 +4394,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1526,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1527,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "sugar_district": {
     "name": "糖料种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1505,
+    "line": 1585,
     "conditions": [
       {
         "op": "=",
@@ -3942,13 +4462,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1596,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1597,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "incense_district": {
     "name": "熏香采集区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1574,
+    "line": 1658,
     "conditions": [
       {
         "op": "=",
@@ -3990,13 +4530,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1669,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1670,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "medicaments_district": {
     "name": "药材采集区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1641,
+    "line": 1729,
     "conditions": [
       {
         "op": "=",
@@ -4038,13 +4598,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1779,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1780,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "ceramics_district": {
     "name": "陶瓷制造区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1748,
+    "line": 1840,
     "conditions": [
       {
         "op": "=",
@@ -4086,13 +4666,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1879,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1880,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "hemp_district": {
     "name": "线麻种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1845,
+    "line": 1941,
     "conditions": [
       {
         "op": "=",
@@ -4134,13 +4734,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 1952,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 1953,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "flax_district": {
     "name": "亚麻种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1913,
+    "line": 2013,
     "conditions": [
       {
         "op": "=",
@@ -4182,13 +4802,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 2024,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 2025,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "honey_district": {
     "name": "养蜂区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 1984,
+    "line": 2088,
     "conditions": [
       {
         "op": "=",
@@ -4230,13 +4870,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 2110,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 2111,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "fruit_district": {
     "name": "水果种植区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 2062,
+    "line": 2170,
     "conditions": [
       {
         "op": "=",
@@ -4278,13 +4938,33 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 2189,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 2190,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "horses_district": {
     "name": "马匹养殖区划",
     "path": "common/districts/resource_districts.txt",
-    "line": 2143,
+    "line": 2255,
     "conditions": [
       {
         "op": "=",
@@ -4322,6 +5002,26 @@
             "k": "county",
             "v": "{",
             "line": 2155,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须为伯爵领首府。",
+        "line": 2266,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "is_county_capital",
+            "v": "yes",
+            "line": 2267,
             "op": "="
           }
         ],
@@ -5948,7 +6648,7 @@
   "military_district": {
     "name": "军事区划",
     "path": "common/districts/regular_districts.txt",
-    "line": 372,
+    "line": 383,
     "conditions": [
       {
         "op": "=",

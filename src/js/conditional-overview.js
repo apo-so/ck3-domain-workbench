@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const NEW_GATES = /* @json spaced versions/27064095/district-gates.json */ null;
+  const NEW_GATES = /* @json spaced versions/27406151/district-gates.json */ null;
   const NEW_GATE_CHAINS = new Set(['amber_oil_maker_1','artillery_works_1','bowyers_workshop_1','comfit_maker_1','communal_bread_ovens_1','cooper_workshop_1','dyehouse_1','firewood_collection_1','fish_saltery_1','fodder_stores_1','forestry_resource_building_1','grain_stores_1','harness_forge_1','hemp_thatching_1','horse_studfarm_1','ivory_carvers_1','ivory_labor_elephants_1','luxury_ceramics_workshops_1','military_elephant_compound_1','mine_tier_1','pan_smith_1','quilting_workshop_1','sacred_elephant_compound_1','salt_resource_building_1','sorghum_stalk_builder_1','stone_masons_1','stone_statue_workshop_1','straw_weavery_1','tea_resource_building_1','trackers_lodge_1','tunnelers_guild_1','warhorse_training_1']);
   const SKIP = new Set(['grindstone_maker_1', 'oath_faithful_building_01']);
   const GOV_ROLE = '伯爵领持有者政体';
@@ -66,7 +66,7 @@
     if (NEW_GATE_CHAINS.has(chain) && Number.isInteger(n) && n > 0) {
       const newText = '所处区划至少达到 ' + n + ' 级';
       const old = gate && /至少达到\s*(\d+)\s*级/.exec(gate.text || '');
-      if (old && Number(old[1]) !== n) return newText + '（Build 27064095；旧版页面标注 ' + old[1] + ' 级）';
+      if (old && Number(old[1]) !== n) return newText + '（Build 27406151；旧版页面标注 ' + old[1] + ' 级）';
       return newText;
     }
     if (gate && gate.text) return gate.text;

@@ -8,8 +8,8 @@ let castleLevel=1;
 function isCharcoal(r){return !!(r&&String(r.chain||'').startsWith('charcoal_production'));}
 function isSpice(r){return !!(r&&String(r.chain||'').startsWith('entrepot_aromatic_market'));}
 function isCastlePage(){return view==='castle'||view==='court'||!!(D.annex&&D.annex[view]);}
-function batchBanner(){return '<div class="r45-banner"><b>本批三场景按 Build 27064095 核对</b><span>其余页面沿用 r44（Build 26928163）</span></div>';}
-function versionNote(){return '<p class="versionNote">原版 Florin 1.21.1 · 游戏构建 27064095 · 本批三场景已按新版核对；其余页面沿用 r44（26928163）。</p>';}
+function batchBanner(){return '<div class="r45-banner"><b>CK3 1.21.2 · Florin</b><span>Build 27406151 · 离线试算</span></div>';}
+function versionNote(){return '<p class="versionNote">原版 Florin 1.21.2 · 游戏构建 27406151 · 当前试算不读取存档。</p>';}
 function money(v){
   const a=Math.abs(v);
   const r3=Math.round(a*1000)/1000;
@@ -251,11 +251,7 @@ window.buildingSheet=function(){
   const html=r45OrigBuildingSheet();
   return isCastlePage()&&view!==tgKey?batchBanner()+html:html;
 };
-const r45OrigSource=source;
-window.source=function(){
-  const html=r45OrigSource.apply(this,arguments);
-  return isCastlePage()?html.replace('游戏构建 '+D.build,'游戏构建 27064095 · 本批三场景按新版核对'):html;
-};
+
 const r45OrigFilters=filters;
 window.filters=function(){
   let html=r45OrigFilters();

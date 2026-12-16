@@ -2,13 +2,23 @@
 
 ## 当前发行范围
 
+当前版本为 **v0.2.1 · CK3 1.21.2 Florin · Build 27406151**。此处的版本对应原版输入和离线试算。页面不访问正在运行的游戏。
+
 | 工作台版本 | 可以复现的内容 | 游戏资料范围 |
 |---|---|---|
 | v0.1.0 | 历史轻量单文件，保留作玩家使用和回归对照 | CK3 1.21.1 Florin，基础 Build 26928163，部分机制已核至 27064095 |
 | v0.1.1 | 从本标签源码运行一次构建，生成完整版、轻量版及 SHA-256 清单 | 沿用已经验收的修订 2 数据和玩法口径；这次发布补齐可重建源码与维护工具 |
 | v0.2.0 | 全量建筑共用条件入口，支持从效果定位条件、撤销和供货对照 | 沿用 v0.1.1 数据范围，训练场 I–V 另按 Build 27144411 核对 |
+| v0.2.1 | 新增三条行会建筑链，更新区划、生效条件、工期、产量和供货 | 1.21.2，Build 27406151 |
 
-游戏版本号、Steam Build ID 和工作台标签要分别记录。26928163 与 27064095 都显示 1.21.1，规则仍可能改变。基础目录在 [data/game.json](data/game.json)，专项新版数据在 [data/versions/27064095](data/versions/27064095)。缺少原版明确上限时，工作台会注明试算假设。
+游戏版本号、Steam Build ID 和工作台标签要分别记录。26928163 与 27064095 都显示 1.21.1，规则仍可能改变。基础目录在 [data/game.json](data/game.json)。[本版专项数据](data/versions/27406151)包括城堡、磨轮匠、烧炭厂、香料货栈及固定区划等级。旧快照保留在仓库历史中。缺少原版明确上限时，工作台会注明试算假设。
+
+## 区划、建筑与数值
+
+- 与最初的 26928163 快照逐个比较 96 份区划与建筑来源，70 份文件发生变化。按原版定义重建归属，352 个区划共 2,041 个主附属关系，去重后是 909 条链。3,618 个建筑等级中，3,609 个能从区划进入，另外 9 个仅保留登记。不能把同一等级的不同入口相加当作新建筑。
+- 根据建筑键和各自的作用域核对直接效果、6,295 条用货规则及其产出、工期、区划等级和脚本数值引用。固定区划等级可从专项表读取。动态条件仍按相应建筑的条件文本判断。别名取数覆盖间接影响，例如资源产量和聚落规模惩罚。供货需求与市场售价分别核算。
+- 漆匠、陶工、药师行会各有五级。泥炭采掘公地增加圩田传统来源，仍保留地形限制。城堡专用页同步修订城堡法庭供货和大厅的民众好感。未验证的存档动态、AI 选择和完成事件不会因刷新资料而自动成为实机结论。
+- 读回原版时先看相对路径、定义键和语义结构。部分不变规则的嵌套行号是历史定位标识，由专用适配器引用，不宜将其用作新版文件的绝对行号。各来源的文件散列可从 [区划建筑](data/full/graph/source_hashes.json)、[效果与数值](data/full/effects/source_hashes.json) 和 [条件](data/full/conditions/source_hashes.json) 核对。
 
 ## 一个实际例子：城堡的毛皮供货
 
@@ -16,7 +26,7 @@
 
 **查原版。** 在所核游戏 Build 的 `game/common/buildings/holding_buildings/00_castle_buildings.txt` 中，分别定位城堡 I–IV 的毛皮供货块。27064095 的四个等级在 `trade_good_furs` 和文化条件 `fur_trimmed_finery` 之外增加了 `not_rite_parameter = leather_forbidden`。再查 `game/common/religion/doctrine_types/40_doctrines_special.txt`，`special_doctrine_nothing_of_the_slain`（禁止杀生）提供该参数。市场售价写在独立文化修正中，作用范围与毛皮供货不同。以键和外层规则定位，行号会随 Build 变化。
 
-**找工作台入口。** [城堡基础快照](data/catalog/castle.json) 保留 26928163 的四级记录。城堡专用页从这里读各等级的 `extra` 和条件。当前版本在 [castle-requirements.js](src/js/castle-requirements.js) 给“毛皮”供货行增加排除测试，同时更新条件文字，并在必要时重建效果反查索引。全量适配器使用 [建筑效果分片](data/full/effects/common/buildings/holding_buildings/00_castle_buildings.json) 与 [建筑条件分片](data/full/conditions/common/buildings/holding_buildings/00_castle_buildings.json)。接手时先确认目标页面实际走哪个入口。以后遇到新的教义提供相同参数，也要核对提供者集合。
+**找工作台入口。** [城堡基础快照](data/catalog/castle.json) 已更新为 27406151 的四级记录。城堡专用页从这里读各等级的 `extra` 和条件。当前版本在 [castle-requirements.js](src/js/castle-requirements.js) 给“毛皮”供货行增加排除测试，同时更新条件文字，并在必要时重建效果反查索引。全量适配器使用 [建筑效果分片](data/full/effects/common/buildings/holding_buildings/00_castle_buildings.json) 与 [建筑条件分片](data/full/conditions/common/buildings/holding_buildings/00_castle_buildings.json)。接手时先确认目标页面实际走哪个入口。以后遇到新的教义提供相同参数，也要核对提供者集合。
 
 **验证反例。** 下表是城堡 I、法兰西、首次满配时的页面预期。威望合计还包含葡萄酒 +0.02／月。
 

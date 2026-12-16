@@ -6,8 +6,8 @@ const ROM=['','I','II','III','IV','V'];
 const FUR_BAN='special_doctrine_nothing_of_the_slain';
 let castleLevel=1;
 
-function batchBanner(){return '<div class="r45-banner"><b>本批三场景按 Build 27064095 核对</b><span>其余页面沿用 r44（Build 26928163）</span></div>';}
-function versionNote(){return '<p class="versionNote">原版 Florin 1.21.1 · 游戏构建 27064095 · 本批三场景已按新版核对；其余页面沿用 r44（26928163）。</p>';}
+function batchBanner(){return '<div class="r45-banner"><b>CK3 1.21.2 · Florin</b><span>Build 27406151 · 离线试算</span></div>';}
+function versionNote(){return '<p class="versionNote">原版 Florin 1.21.2 · 游戏构建 27406151 · 当前试算不读取存档。</p>';}
 function chainName(id,fallback){return String(id).startsWith('castle_training_grounds')?'训练场':fallback;}
 
 /* 1) 新版城堡四级毛皮供货条件：not_rite_parameter = leather_forbidden

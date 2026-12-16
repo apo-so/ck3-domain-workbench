@@ -101,7 +101,7 @@ function tgContent(d,n){
  '<div class="tgGrid">'+tgTotals(d,s)+tgSupplies(d,s)+'</div>'+tgPrice(d,s)+tgBreakdown(d,s)+tgCompare(d,n,s)+
  '<div class="tgAll">'+annexCompare()+'</div>';
  return g+content+
- '<details id="tgAbout" class="tgExp"><summary>游戏数据与计算方法</summary><p>训练场 I–V 级按本机游戏 Build 27144411 核对。驻扎数值只计这栋建筑，通用与兵种专属修正按加法试算，未读取存档。铁、马、象牙的售价修正按市场列出。</p><p>切换等级前未调过的需求默认满配。手调后保留份数，降级超出上限时截断。切换马的条件只改变收益，不增加需求。象牙停用时不计用货，重新启用会沿用此前设置。</p><p>其他页面保留 v0.1.1 数据范围，Build 26928163 和部分 27064095。</p></details>'
+ '<details id="tgAbout" class="tgExp"><summary>游戏数据与计算方法</summary><p>训练场 I–V 级按 CK3 1.21.2（Build 27406151）核对。驻扎数值只计这栋建筑，通用与兵种专属修正按加法试算，未读取存档。铁、马、象牙的售价修正按市场列出。</p><p>切换等级前未调过的需求默认满配。手调后保留份数，降级超出上限时截断。切换马的条件只改变收益，不增加需求。象牙停用时不计用货，重新启用会沿用此前设置。</p></details>'
 }
 function tgSheet(header,d,n){
  header=header.replace('基础造价',n===1?'首建造价':'本次升级').replace('宿主 <b>城堡地产区</b>','最低宿主 <b>城堡 I 级</b>').replace('<h1>','<h1>'+tgImg('训练场'));

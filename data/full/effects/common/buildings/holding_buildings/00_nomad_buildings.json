@@ -81,7 +81,7 @@
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 89,
+            "line": 104,
             "key": "nomadic_holding_province_size_baseline_penalty"
           }
         ],
@@ -792,6 +792,26 @@
         "key": "market_culture_modifier"
       },
       {
+        "effects": [],
+        "kind": "条件效果",
+        "tests": [
+          {
+            "v": "steppe_sable_finery",
+            "l": 214,
+            "k": "parameter",
+            "o": "="
+          },
+          {
+            "v": "regional_demand_price_mult",
+            "l": 215,
+            "k": "trade_good_furs_sell_price_mult",
+            "o": "="
+          }
+        ],
+        "line": 213,
+        "key": "market_culture_modifier"
+      },
+      {
         "effects": [
           {
             "line": 199,
@@ -932,42 +952,22 @@
         "total_amount": null
       },
       {
-        "effects": [],
-        "kind": "条件效果",
-        "tests": [
-          {
-            "v": "steppe_sable_finery",
-            "l": 214,
-            "k": "parameter",
-            "o": "="
-          },
-          {
-            "v": "regional_demand_price_mult",
-            "l": 215,
-            "k": "trade_good_furs_sell_price_mult",
-            "o": "="
-          }
-        ],
-        "line": 213,
-        "key": "market_culture_modifier"
-      },
-      {
         "effects": [
           {
-            "line": 223,
+            "line": 224,
             "resolution": "scalar-alias",
             "name": "威望",
             "scope": "character_modifier",
+            "key": "monthly_prestige",
+            "raw": "steppe_sable_prestige",
+            "value": 0.02,
             "source": [
               {
                 "path": "common/script_values/00_resource_building_values.txt",
                 "line": 68,
                 "key": "steppe_sable_prestige"
               }
-            ],
-            "key": "monthly_prestige",
-            "raw": "steppe_sable_prestige",
-            "value": 0.02
+            ]
           }
         ],
         "line": 217,
@@ -989,6 +989,12 @@
             "l": 220,
             "k": "culture_parameter",
             "o": "="
+          },
+          {
+            "v": "leather_forbidden",
+            "l": 221,
+            "k": "not_rite_parameter",
+            "o": "="
           }
         ],
         "good_names": [
@@ -1007,16 +1013,16 @@
           "resolution": "scalar-alias",
           "name": null,
           "scope": "supply",
+          "key": "amount",
+          "raw": "steppe_sable_need",
+          "value": 15,
           "source": [
             {
               "path": "common/script_values/00_resource_building_values.txt",
               "line": 65,
               "key": "steppe_sable_need"
             }
-          ],
-          "key": "amount",
-          "raw": "steppe_sable_need",
-          "value": 15
+          ]
         },
         "scale": null,
         "total_amount": null
@@ -1049,7 +1055,7 @@
   },
   "herder_camp_01": {
     "path": "common/buildings/holding_buildings/00_nomad_buildings.txt",
-    "line": 233,
+    "line": 234,
     "name": "牧民围栏",
     "costs": [
       {
@@ -1120,7 +1126,7 @@
         "source": [
           {
             "path": "common/script_values/district_values.txt",
-            "line": 89,
+            "line": 104,
             "key": "nomadic_holding_province_size_baseline_penalty"
           }
         ],

@@ -128,66 +128,6 @@
     "conditions": [
       {
         "op": "=",
-        "rawValue": "{",
-        "phase": "建造资格",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "该分支不成立",
-        "line": 203,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_potential",
-        "ast": [
-          {
-            "k": "always",
-            "v": "no",
-            "line": 204,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": []
-      },
-      {
-        "op": "=",
-        "rawValue": "{",
-        "phase": "持续生效",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "持续生效须同时满足两项：地产持有者使用基督教的灵性满足体系，且其政体是原版的教会制（或以相同规则标识的政体）。这里只查类型和政体，不查地块信仰，也不要求持有者的灵性满足达到某个数值。",
-        "line": 207,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "is_enabled",
-        "ast": [
-          {
-            "c": [
-              {
-                "k": "has_spiritual_fulfillment_type",
-                "v": "christian_fulfillment",
-                "line": 209,
-                "op": "="
-              },
-              {
-                "k": "government_has_flag",
-                "v": "government_is_ecclesiastical",
-                "line": 210,
-                "op": "="
-              }
-            ],
-            "k": "scope:holder",
-            "v": "{",
-            "line": 208,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": [
-          {
-            "path": "common/governments/02_theocratic_government_types.txt",
-            "line": 122,
-            "trigger": "ecclesiastical_government:government_is_ecclesiastical"
-          }
-        ]
-      },
-      {
-        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -240,30 +180,67 @@
           }
         ],
         "scriptedEvidence": []
-      }
-    ]
-  },
-  "great_project_cathedral_03": {
-    "name": "火焰式尖顶大座堂",
-    "path": "common/buildings/pam_buildings.txt",
-    "line": 275,
-    "conditions": [
+      },
       {
         "op": "=",
         "rawValue": "{",
-        "phase": "建造资格",
+        "phase": "持续生效",
         "scope": "当前地块；括注切换检查对象",
-        "text": "该分支不成立",
-        "line": 309,
+        "text": "大座堂不处于升级期间时，持有者须采用基督教灵性体系且为教会制。",
+        "line": 207,
         "complete": true,
         "unknownKeys": [],
-        "sourceField": "can_construct_potential",
+        "sourceField": "is_enabled",
         "ast": [
           {
-            "k": "always",
-            "v": "no",
-            "line": 310,
-            "op": "="
+            "k": "trigger_if",
+            "v": "{",
+            "line": 208,
+            "op": "=",
+            "c": [
+              {
+                "k": "limit",
+                "v": "{",
+                "line": 209,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 210,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "has_variable",
+                        "v": "upgrading_grand_cathedral",
+                        "line": 210,
+                        "op": "="
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "k": "scope:holder",
+                "v": "{",
+                "line": 212,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "has_spiritual_fulfillment_type",
+                    "v": "christian_fulfillment",
+                    "line": 213,
+                    "op": "="
+                  },
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_ecclesiastical",
+                    "line": 214,
+                    "op": "="
+                  }
+                ]
+              }
+            ]
           }
         ],
         "scriptedEvidence": []
@@ -271,43 +248,30 @@
       {
         "op": "=",
         "rawValue": "{",
-        "phase": "持续生效",
+        "phase": "建造资格",
         "scope": "当前地块；括注切换检查对象",
-        "text": "持续生效须同时满足两项：地产持有者使用基督教的灵性满足体系，且其政体是原版的教会制（或以相同规则标识的政体）。这里只查类型和政体，不查地块信仰，也不要求持有者的灵性满足达到某个数值。",
-        "line": 313,
+        "text": "须已建有上一级大座堂。",
+        "line": 203,
         "complete": true,
         "unknownKeys": [],
-        "sourceField": "is_enabled",
+        "sourceField": "can_construct_potential",
         "ast": [
           {
-            "c": [
-              {
-                "k": "has_spiritual_fulfillment_type",
-                "v": "christian_fulfillment",
-                "line": 315,
-                "op": "="
-              },
-              {
-                "k": "government_has_flag",
-                "v": "government_is_ecclesiastical",
-                "line": 316,
-                "op": "="
-              }
-            ],
-            "k": "scope:holder",
-            "v": "{",
-            "line": 314,
+            "k": "has_building",
+            "v": "great_project_cathedral_01",
+            "line": 204,
             "op": "="
           }
         ],
-        "scriptedEvidence": [
-          {
-            "path": "common/governments/02_theocratic_government_types.txt",
-            "line": 122,
-            "trigger": "ecclesiastical_government:government_is_ecclesiastical"
-          }
-        ]
-      },
+        "scriptedEvidence": []
+      }
+    ]
+  },
+  "great_project_cathedral_03": {
+    "name": "火焰式尖顶大座堂",
+    "path": "common/buildings/pam_buildings.txt",
+    "line": 280,
+    "conditions": [
       {
         "op": "=",
         "rawValue": "yes",
@@ -362,13 +326,97 @@
           }
         ],
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "持续生效",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "大座堂不处于升级期间时，持有者须采用基督教灵性体系且为教会制。",
+        "line": 318,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "is_enabled",
+        "ast": [
+          {
+            "k": "trigger_if",
+            "v": "{",
+            "line": 319,
+            "op": "=",
+            "c": [
+              {
+                "k": "limit",
+                "v": "{",
+                "line": 320,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "NOT",
+                    "v": "{",
+                    "line": 321,
+                    "op": "=",
+                    "c": [
+                      {
+                        "k": "has_variable",
+                        "v": "upgrading_grand_cathedral",
+                        "line": 321,
+                        "op": "="
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "k": "scope:holder",
+                "v": "{",
+                "line": 323,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "has_spiritual_fulfillment_type",
+                    "v": "christian_fulfillment",
+                    "line": 324,
+                    "op": "="
+                  },
+                  {
+                    "k": "government_has_flag",
+                    "v": "government_is_ecclesiastical",
+                    "line": 325,
+                    "op": "="
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "须已建有上一级大座堂。",
+        "line": 314,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "has_building",
+            "v": "great_project_cathedral_02",
+            "line": 315,
+            "op": "="
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "pam_abbey_of_st_gall_01": {
     "name": "圣加仑修道院",
     "path": "common/buildings/pam_buildings.txt",
-    "line": 383,
+    "line": 393,
     "conditions": [
       {
         "op": "=",
@@ -470,7 +518,7 @@
   "pam_palais_de_papes_01": {
     "name": "教宗宫",
     "path": "common/buildings/pam_buildings.txt",
-    "line": 456,
+    "line": 466,
     "conditions": [
       {
         "op": "=",
@@ -600,7 +648,7 @@
   "pam_lateran_basilica_01": {
     "name": "拉特朗圣若望大殿",
     "path": "common/buildings/pam_buildings.txt",
-    "line": 528,
+    "line": 538,
     "conditions": [
       {
         "op": "=",
@@ -728,7 +776,7 @@
   "pam_reims_cathedral_01": {
     "name": "兰斯大教堂",
     "path": "common/buildings/pam_buildings.txt",
-    "line": 619,
+    "line": 629,
     "conditions": [
       {
         "op": "=",

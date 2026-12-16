@@ -1312,6 +1312,19 @@
     "conditions": [
       {
         "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 899,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "{",
         "phase": "建造资格",
         "scope": "当前地块；括注切换检查对象",
@@ -1418,21 +1431,8 @@
   "rice_winery_2": {
     "name": "米酒酿酒坊 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 979,
+    "line": 980,
     "conditions": [
-      {
-        "op": "=",
-        "rawValue": "2",
-        "phase": "所需区划等级",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "所处区划至少达到 2 级",
-        "line": 981,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "district_level_requirement",
-        "ast": null,
-        "scriptedEvidence": []
-      },
       {
         "op": "=",
         "rawValue": "{",
@@ -1474,6 +1474,19 @@
             "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
           }
         ]
+      },
+      {
+        "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 982,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
       },
       {
         "op": "=",
@@ -1541,7 +1554,7 @@
   "rice_winery_3": {
     "name": "米酒酿酒坊 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1065,
+    "line": 1066,
     "conditions": [
       {
         "op": "=",
@@ -1664,7 +1677,7 @@
   "rice_winery_4": {
     "name": "米酒酿酒坊 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1153,
+    "line": 1154,
     "conditions": [
       {
         "op": "=",
@@ -1678,54 +1691,6 @@
         "sourceField": "district_level_requirement",
         "ast": null,
         "scriptedEvidence": []
-      },
-      {
-        "op": "=",
-        "rawValue": "{",
-        "phase": "建造资格",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）；已建有该建筑等级或更高等级：麦田",
-        "line": 1157,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_potential",
-        "ast": [
-          {
-            "c": [
-              {
-                "c": [
-                  {
-                    "k": "rite_has_parameter",
-                    "v": "alcohol_forbidden_strict",
-                    "line": 1158,
-                    "op": "="
-                  }
-                ],
-                "k": "rite",
-                "v": "{",
-                "line": 1158,
-                "op": "="
-              }
-            ],
-            "k": "NOT",
-            "v": "{",
-            "line": 1158,
-            "op": "="
-          },
-          {
-            "k": "has_building_or_higher",
-            "v": "grain_resource_building_1",
-            "line": 1159,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": [
-          {
-            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
-            "line": 339,
-            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
-          }
-        ]
       },
       {
         "op": "=",
@@ -1787,6 +1752,42 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前礼仪不能设有严格禁酒。",
+        "line": 1158,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "NOT",
+            "v": "{",
+            "line": 1159,
+            "op": "=",
+            "c": [
+              {
+                "k": "rite",
+                "v": "{",
+                "line": 1159,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1159,
+                    "op": "="
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
@@ -1807,54 +1808,6 @@
         "sourceField": "district_level_requirement",
         "ast": null,
         "scriptedEvidence": []
-      },
-      {
-        "op": "=",
-        "rawValue": "{",
-        "phase": "建造资格",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "不满足（此对象的信仰礼仪：所检查的信仰礼仪实行严格禁酒（不准酿造，也不准建造相关建筑）；来源：禁止酒精）；已建有该建筑等级或更高等级：麦田",
-        "line": 1247,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_potential",
-        "ast": [
-          {
-            "c": [
-              {
-                "c": [
-                  {
-                    "k": "rite_has_parameter",
-                    "v": "alcohol_forbidden_strict",
-                    "line": 1248,
-                    "op": "="
-                  }
-                ],
-                "k": "rite",
-                "v": "{",
-                "line": 1248,
-                "op": "="
-              }
-            ],
-            "k": "NOT",
-            "v": "{",
-            "line": 1248,
-            "op": "="
-          },
-          {
-            "k": "has_building_or_higher",
-            "v": "grain_resource_building_1",
-            "line": 1249,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": [
-          {
-            "path": "common/religion/doctrine_types/40_doctrines_special.txt",
-            "line": 339,
-            "trigger": "special_doctrine_alcohol_forbidden:alcohol_forbidden_strict"
-          }
-        ]
       },
       {
         "op": "=",
@@ -1916,13 +1869,49 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造资格",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "当前礼仪不能设有严格禁酒。",
+        "line": 1247,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_potential",
+        "ast": [
+          {
+            "k": "NOT",
+            "v": "{",
+            "line": 1248,
+            "op": "=",
+            "c": [
+              {
+                "k": "rite",
+                "v": "{",
+                "line": 1248,
+                "op": "=",
+                "c": [
+                  {
+                    "k": "rite_has_parameter",
+                    "v": "alcohol_forbidden_strict",
+                    "line": 1248,
+                    "op": "="
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "scriptedEvidence": []
       }
     ]
   },
   "rice_straw_weaving_1": {
     "name": "稻草编织",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1335,
+    "line": 1334,
     "conditions": [
       {
         "op": "=",
@@ -2047,7 +2036,7 @@
   "rice_straw_weaving_3": {
     "name": "稻草编织 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1492,
+    "line": 1493,
     "conditions": [
       {
         "op": "=",
@@ -2116,7 +2105,7 @@
   "rice_straw_weaving_4": {
     "name": "稻草编织 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1574,
+    "line": 1576,
     "conditions": [
       {
         "op": "=",
@@ -2185,7 +2174,7 @@
   "rice_straw_weaving_5": {
     "name": "稻草编织 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1656,
+    "line": 1659,
     "conditions": [
       {
         "op": "=",
@@ -2254,7 +2243,7 @@
   "rice_thatching_1": {
     "name": "苫草匠工坊",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1739,
+    "line": 1743,
     "conditions": [
       {
         "op": "=",
@@ -2294,6 +2283,19 @@
       },
       {
         "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1745,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -2310,21 +2312,8 @@
   "rice_thatching_2": {
     "name": "苫草匠工坊 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1782,
+    "line": 1787,
     "conditions": [
-      {
-        "op": "=",
-        "rawValue": "2",
-        "phase": "所需区划等级",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "所处区划至少达到 2 级",
-        "line": 1785,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "district_level_requirement",
-        "ast": null,
-        "scriptedEvidence": []
-      },
       {
         "op": "=",
         "rawValue": "{",
@@ -2363,6 +2352,19 @@
       },
       {
         "op": "=",
+        "rawValue": "3",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 3 级",
+        "line": 1790,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -2379,7 +2381,7 @@
   "rice_thatching_3": {
     "name": "苫草匠工坊 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1828,
+    "line": 1833,
     "conditions": [
       {
         "op": "=",
@@ -2448,7 +2450,7 @@
   "rice_thatching_4": {
     "name": "苫草匠工坊 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1874,
+    "line": 1879,
     "conditions": [
       {
         "op": "=",
@@ -2517,7 +2519,7 @@
   "rice_thatching_5": {
     "name": "苫草匠工坊 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1920,
+    "line": 1925,
     "conditions": [
       {
         "op": "=",
@@ -2586,7 +2588,7 @@
   "rice_bran_mill_1": {
     "name": "碾米坊",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 1965,
+    "line": 1970,
     "conditions": [
       {
         "op": "=",
@@ -2642,7 +2644,7 @@
   "rice_bran_mill_2": {
     "name": "碾米坊 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2006,
+    "line": 2011,
     "conditions": [
       {
         "op": "=",
@@ -2711,7 +2713,7 @@
   "rice_bran_mill_3": {
     "name": "碾米坊 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2047,
+    "line": 2052,
     "conditions": [
       {
         "op": "=",
@@ -2780,7 +2782,7 @@
   "rice_bran_mill_4": {
     "name": "碾米坊 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2088,
+    "line": 2093,
     "conditions": [
       {
         "op": "=",
@@ -2849,7 +2851,7 @@
   "rice_bran_mill_5": {
     "name": "碾米坊 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2129,
+    "line": 2134,
     "conditions": [
       {
         "op": "=",
@@ -2918,7 +2920,7 @@
   "husk_warehouse_1": {
     "name": "稻壳仓库",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2170,
+    "line": 2175,
     "conditions": [
       {
         "op": "=",
@@ -2968,27 +2970,27 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2178,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "husk_warehouse_2": {
     "name": "稻壳仓库 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2208,
+    "line": 2214,
     "conditions": [
-      {
-        "op": "=",
-        "rawValue": "2",
-        "phase": "所需区划等级",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "所处区划至少达到 2 级",
-        "line": 2211,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "district_level_requirement",
-        "ast": null,
-        "scriptedEvidence": []
-      },
       {
         "op": "=",
         "rawValue": "{",
@@ -3037,13 +3039,26 @@
         "sourceField": "show_disabled",
         "ast": null,
         "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 2217,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
       }
     ]
   },
   "husk_warehouse_3": {
     "name": "稻壳仓库 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2246,
+    "line": 2252,
     "conditions": [
       {
         "op": "=",
@@ -3112,7 +3127,7 @@
   "husk_warehouse_4": {
     "name": "稻壳仓库 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2284,
+    "line": 2290,
     "conditions": [
       {
         "op": "=",
@@ -3181,7 +3196,7 @@
   "husk_warehouse_5": {
     "name": "稻壳仓库 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2322,
+    "line": 2328,
     "conditions": [
       {
         "op": "=",
@@ -3250,7 +3265,7 @@
   "fine_flour_mills_1": {
     "name": "精粉磨坊",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2359,
+    "line": 2365,
     "conditions": [
       {
         "op": "=",
@@ -3319,7 +3334,7 @@
   "fine_flour_mills_2": {
     "name": "精粉磨坊 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2402,
+    "line": 2409,
     "conditions": [
       {
         "op": "=",
@@ -3388,7 +3403,7 @@
   "fine_flour_mills_3": {
     "name": "精粉磨坊 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2446,
+    "line": 2454,
     "conditions": [
       {
         "op": "=",
@@ -3457,7 +3472,7 @@
   "fine_flour_mills_4": {
     "name": "精粉磨坊 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2490,
+    "line": 2499,
     "conditions": [
       {
         "op": "=",
@@ -3526,7 +3541,7 @@
   "fine_flour_mills_5": {
     "name": "精粉磨坊 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2534,
+    "line": 2544,
     "conditions": [
       {
         "op": "=",
@@ -3595,7 +3610,7 @@
   "rice_confectionary_1": {
     "name": "米点作坊",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2577,
+    "line": 2588,
     "conditions": [
       {
         "op": "=",
@@ -3664,7 +3679,7 @@
   "rice_confectionary_2": {
     "name": "米点作坊 II",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2626,
+    "line": 2637,
     "conditions": [
       {
         "op": "=",
@@ -3733,7 +3748,7 @@
   "rice_confectionary_3": {
     "name": "米点作坊 III",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2676,
+    "line": 2687,
     "conditions": [
       {
         "op": "=",
@@ -3802,7 +3817,7 @@
   "rice_confectionary_4": {
     "name": "米点作坊 IV",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2726,
+    "line": 2737,
     "conditions": [
       {
         "op": "=",
@@ -3871,7 +3886,7 @@
   "rice_confectionary_5": {
     "name": "米点作坊 V",
     "path": "common/buildings/resource_district_buildings/rice_district_buildings.txt",
-    "line": 2776,
+    "line": 2787,
     "conditions": [
       {
         "op": "=",

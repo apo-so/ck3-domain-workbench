@@ -74,26 +74,6 @@
     "conditions": [
       {
         "op": "=",
-        "rawValue": "{",
-        "phase": "建造／升级（游戏显示未达条件）",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "已建有该建筑等级或更高等级：盐场 V",
-        "line": 58,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_showing_failures_only",
-        "ast": [
-          {
-            "k": "has_building_or_higher",
-            "v": "salt_resource_building_5",
-            "line": 59,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": []
-      },
-      {
-        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -103,6 +83,26 @@
         "unknownKeys": [],
         "sourceField": "show_disabled",
         "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造或升级门槛",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化已解锁革新「勘探」。",
+        "line": 58,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_early_medieval_trigger",
+            "v": "yes",
+            "line": 59,
+            "op": "="
+          }
+        ],
         "scriptedEvidence": []
       }
     ]
@@ -114,26 +114,6 @@
     "conditions": [
       {
         "op": "=",
-        "rawValue": "{",
-        "phase": "建造／升级（游戏显示未达条件）",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "已建有该建筑等级或更高等级：盐场 IX",
-        "line": 103,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "can_construct_showing_failures_only",
-        "ast": [
-          {
-            "k": "has_building_or_higher",
-            "v": "salt_resource_building_9",
-            "line": 104,
-            "op": "="
-          }
-        ],
-        "scriptedEvidence": []
-      },
-      {
-        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -143,6 +123,26 @@
         "unknownKeys": [],
         "sourceField": "show_disabled",
         "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
+        "rawValue": "{",
+        "phase": "建造或升级门槛",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "地块文化已解锁革新「先进磨坊」。",
+        "line": 103,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "can_construct_showing_failures_only",
+        "ast": [
+          {
+            "k": "building_mineral_high_medieval_trigger",
+            "v": "yes",
+            "line": 104,
+            "op": "="
+          }
+        ],
         "scriptedEvidence": []
       }
     ]
@@ -1342,6 +1342,19 @@
     "conditions": [
       {
         "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1266,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "{",
         "phase": "建造资格",
         "scope": "当前地块；括注切换检查对象",
@@ -1394,21 +1407,8 @@
   "salt_taxation_office_2": {
     "name": "盐税署 II",
     "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
-    "line": 1322,
+    "line": 1323,
     "conditions": [
-      {
-        "op": "=",
-        "rawValue": "2",
-        "phase": "所需区划等级",
-        "scope": "当前地块；括注切换检查对象",
-        "text": "所处区划至少达到 2 级",
-        "line": 1337,
-        "complete": true,
-        "unknownKeys": [],
-        "sourceField": "district_level_requirement",
-        "ast": null,
-        "scriptedEvidence": []
-      },
       {
         "op": "=",
         "rawValue": "{",
@@ -1447,6 +1447,19 @@
       },
       {
         "op": "=",
+        "rawValue": "5",
+        "phase": "所需区划等级",
+        "scope": "当前地块；括注切换检查对象",
+        "text": "所处区划至少达到 5 级",
+        "line": 1338,
+        "complete": true,
+        "unknownKeys": [],
+        "sourceField": "district_level_requirement",
+        "ast": null,
+        "scriptedEvidence": []
+      },
+      {
+        "op": "=",
         "rawValue": "yes",
         "phase": "失效后显示",
         "scope": "当前地块；括注切换检查对象",
@@ -1463,7 +1476,7 @@
   "salt_taxation_office_3": {
     "name": "盐税署 III",
     "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
-    "line": 1382,
+    "line": 1383,
     "conditions": [
       {
         "op": "=",
@@ -1532,7 +1545,7 @@
   "salt_taxation_office_4": {
     "name": "盐税署 IV",
     "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
-    "line": 1442,
+    "line": 1443,
     "conditions": [
       {
         "op": "=",
@@ -1601,7 +1614,7 @@
   "salt_taxation_office_5": {
     "name": "盐税署 V",
     "path": "common/buildings/resource_district_buildings/salt_district_buildings.txt",
-    "line": 1502,
+    "line": 1503,
     "conditions": [
       {
         "op": "=",

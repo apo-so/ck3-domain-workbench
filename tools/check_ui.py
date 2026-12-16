@@ -119,7 +119,7 @@ def run(page, file):
     expect(title).to_have_text("城堡法庭 I")
     expect(page.locator(".tgNeed select")).to_have_value("1")
     expect(page.locator(".tgNeed select option")).to_have_count(2)
-    expect(page.locator("#currentGain")).to_have_text("+0.5")
+    expect(page.locator("#currentGain")).to_have_text(re.compile(r"^\+1(?:\.0+)?$"))
     expect(page.locator(".spUsed")).to_contain_text("5")
 
     open_route("#v1/general-detail/k0hbxxeo0szkauk/k0y95gjp1k190op/1/rules")
